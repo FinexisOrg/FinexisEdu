@@ -18,7 +18,7 @@
       "personal": 555
     },
     "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-    "lastVerified": "2026-10-15",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The university's own monthly estimate of rent, food, transport and personal costs, based on a national student survey, for 12 months a year. Excludes health costs and tuition.",
     "notes": "HSG 'Cost of living: expenses for Bachelor's students per month' (source: Federal Statistical Office SSEE 2024 survey): accommodation incl. utilities CHF 795; food CHF 440; transport CHF 195; personal = communication CHF 45 + clothing CHF 130 + leisure CHF 210 + other (insurance, taxes, gifts) CHF 170. Excludes health (CHF 190) and tuition. HSG's own total is CHF 2,175 a month and it recommends budgeting CHF 25,000-30,000 a year. Fix 2026-10-15: re-read https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/ on 2026-10-15; the page still gives the same 'Cost of living: expenses for Bachelor's students per month' table (accommodation CHF 795, food 440, transport 195, communication 45, clothing 130, leisure 210, other 170; source Federal Statistical Office SSEE 2024 survey), so the lines and year are unchanged."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "HSG's foreign-student bachelor's rate of CHF 3,343.50 per semester x 2 from autumn 2026 (same for every bachelor's); CHF 268 application fee once.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "HSG's foreign-student master's rate of CHF 3,557.50 per semester x 2 from autumn 2026 (same for every master's); CHF 268 application fee once.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "HSG's foreign-student master's rate of CHF 3,557.50 per semester x 2 from autumn 2026 (same for every master's); CHF 268 application fee once.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "HSG's foreign-student bachelor's rate of CHF 3,343.50 per semester x 2 from autumn 2026 (same for every bachelor's); CHF 268 application fee once.",
@@ -205,7 +205,7 @@
         }
       },
       "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "HSG's foreign-student master's rate of CHF 3,557.50 per semester x 2 from autumn 2026 (same for every master's); CHF 268 application fee once.",
@@ -252,7 +252,7 @@
         }
       },
       "sourceUrl": "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "St Gallen's autumn 2026 international (foreign national) master's tuition of CHF 3,557.50 per semester, doubled for a year. The same rate applies to all HSG master's programmes.",

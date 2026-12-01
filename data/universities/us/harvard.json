@@ -18,7 +18,7 @@
       "personal": 388.89
     },
     "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance",
-    "lastVerified": "2026-10-15",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "Harvard College's own estimate of on-campus housing, food, books and personal costs for a 9-month year. Travel (up to US$5,000), tuition, fees and health insurance are extra.",
     "notes": "Harvard College 2026-2027 cost of attendance (on-campus, 9-month academic year). Yearly: housing $14,250, food $8,942, personal = estimated personal expenses $2,500 + estimated books $1,000 = $3,500. Transport 0: 'Estimated transportation costs $0-$5,000' depends on home location. Excludes tuition, fees and health insurance ($4,954). Fix 2026-10-15: source repointed to the 'How aid works' page's Cost of Attendance section (the old URL redirects there); 2026-2027 housing $14,250, food $8,942, personal $2,500 and books $1,000 unchanged. Source: https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance (read 2026-10-15)."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard College's 2026-27 tuition and fees, which are the same for every concentration.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard College's 2026-27 tuition and fees, which are the same for every concentration.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard College's 2026-27 tuition and fees, which are the same for every concentration.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard College's 2026-27 tuition and fees, which are the same for every concentration.",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://hsph.harvard.edu/tuition-and-financial-aid/tuition-fees-and-annual-cost-of-attendance/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard Chan's 2026-27 yearly tuition for the 2-year, 80-credit SM (same for all 80-credit SM fields), plus the student health fee; the one-year 42.5-credit SM costs US$72,936.",
@@ -318,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.hbs.edu/mba/financial-aid/tuition-assistance/cost-of-attendance",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "HBS's published 2026-27 MBA tuition (US$84,760) for a single student, plus the student health fee.",
@@ -358,7 +358,7 @@
         }
       },
       "sourceUrl": "https://www.hks.harvard.edu/admissions-aid/funding-your-education/funding-your-masters-education/tuition-fees",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard Kennedy School's published 2026-27 MPP tuition (US$64,340), plus course materials, activity and health fees.",
@@ -398,7 +398,7 @@
         }
       },
       "sourceUrl": "https://hls.harvard.edu/sfs/financial-aid/financial-aid-policy/cost-of-attendance/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard Law School's 2026-27 standard JD budget tuition (US$84,400), plus the mandatory health fee.",
@@ -492,7 +492,7 @@
         }
       },
       "sourceUrl": "https://college.harvard.edu/financial-aid/how-aid-works#cost-of-attendance",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Harvard College's 2026-27 tuition and fees, which are the same for every concentration.",

@@ -18,7 +18,7 @@
       "personal": 380.67
     },
     "sourceUrl": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "MIT's own estimate of on-campus housing, food, books and personal costs for a 9-month year. Excludes travel, tuition, the student life fee and health insurance.",
     "notes": "Cost of attendance for the 2026-2027 academic year (on campus; all first-years live on campus); taken as 9 months. Yearly: housing $14,090; food $8,104; personal $3,426 (books, course materials, supplies & equipment $930 + personal expenses $2,496). Transport 0: MIT adds a travel allowance based on where the student lives but publishes no figure. Excludes tuition, student life fee and health insurance."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/undergraduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's single 2026-27 full-time tuition (US$33,360 per term, two terms), the same for every major, plus the student life fee.",
@@ -76,7 +76,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/undergraduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's single 2026-27 full-time tuition (US$33,360 per term, two terms), the same for every major, plus the student life fee.",
@@ -114,7 +114,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/undergraduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's single 2026-27 full-time tuition (US$33,360 per term, two terms), the same for every major, plus the student life fee.",
@@ -152,7 +152,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/undergraduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's single 2026-27 full-time tuition (US$33,360 per term, two terms), the same for every major, plus the student life fee.",
@@ -190,7 +190,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/undergraduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's single 2026-27 full-time tuition (US$33,360 per term, two terms), the same for every major, plus the student life fee.",
@@ -228,7 +228,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's standard 2026-27 full-time graduate tuition (US$33,360 per term, two terms), which this department charges, plus the student life fee.",
@@ -266,7 +266,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's standard 2026-27 full-time graduate tuition (US$33,360 per term, two terms), which this department charges, plus the student life fee.",
@@ -304,7 +304,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/sloan-school-management",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT Sloan's own 2026-27 MBA tuition (US$91,892, including the mandatory US$2,200 Sloan programme fee), plus the student life fee.",
@@ -342,7 +342,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's standard 2026-27 full-time graduate tuition (US$33,360 per term, two terms), which this department charges, plus the student life fee.",
@@ -380,7 +380,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's standard 2026-27 full-time graduate tuition (US$33,360 per term, two terms), which this department charges, plus the student life fee.",
@@ -418,7 +418,7 @@
         }
       },
       "sourceUrl": "https://registrar.mit.edu/registration-academics/tuition-fees/undergraduate",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "MIT's single 2026-27 full-time tuition (US$33,360 per term, two terms), the same for every major, plus the student life fee.",

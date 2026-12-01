@@ -18,7 +18,7 @@
       "personal": 487.5
     },
     "sourceUrl": "https://www.studentlife.utoronto.ca/task/living-costs-in-toronto/",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The university's own monthly estimate for a student renting off campus, over an 8-month academic year: rent and utilities, food, transport, phone, clothing, entertainment and books.",
     "notes": "U of T Student Life 'Living costs in Toronto' 2026 monthly estimates for a student renting off campus (not specific to international students); ranges taken at their midpoint. Housing = rent $1,220-$2,700 (1,960) + hydro $65+ (65) + internet $60-$115 (87.50) + tenant's insurance $30-$50 (40). Food & grocery $350+ (350). Transportation $0-$150 (75). Personal = phone $50-$100 (75) + clothing & shoes $50-$100 (75) + entertainment & other $200 + books & supplies $550/semester (2 semesters over 8 months = 137.50). Months = 8-month academic year (Sep-Apr, two semesters; the page gives monthly figures only). One-off $550 emergency fund excluded."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://firstyear.engineering.utoronto.ca/finances/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T Engineering's 2026-27 full-time international BASc programme fee (C$72,860), plus incidental fees.",
@@ -77,7 +77,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=UG&residency=INT&campus=UTSG&faculty=LAW-UG&program=21",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T Law's 2026-27 international JD programme fee (C$72,790 a year), plus Year 1 incidental fees.",
@@ -123,7 +123,7 @@
         }
       },
       "sourceUrl": "https://planningandbudget.utoronto.ca/wp-content/uploads/2026/04/2026-27-Tuition-Fee-Report_FINAL.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T's 2026-27 international MD tuition (C$100,270) from its Tuition Fee Report, plus St. George campus incidental and ancillary fees.",
@@ -170,7 +170,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=UG&residency=INT&campus=UTSG&faculty=ARTSC-UG&college=UC&program=207",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T Arts & Science's 2026-27 international programme fee (C$66,110), one fee for every admission stream and charged in all four years, plus incidental fees.",
@@ -208,7 +208,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=UG&residency=INT&campus=UTSG&faculty=ARTSC-UG&college=UC&program=207",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "First year at U of T Arts & Science's 2026-27 international fee (C$66,110); Rotman Commerce Years 2-4 are charged a higher C$75,150 a year.",
@@ -252,7 +252,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=UG&residency=INT&campus=UTSG&faculty=ARTSC-UG&college=UC&program=207",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "First year at U of T Arts & Science's 2026-27 international fee (C$66,110); Computer Science Years 2-4 are charged a higher C$69,030 a year.",
@@ -296,7 +296,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=UG&residency=INT&campus=UTSG&faculty=ARTSC-UG&college=UC&program=207",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T Arts & Science's 2026-27 international programme fee (C$66,110), one fee for every admission stream and charged in all four years, plus incidental fees.",
@@ -334,7 +334,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTSG&faculty=ARTSC-G&program=4",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T's 2026-27 international fee for St. George research-stream MA/MSc programmes (C$33,460 a year), which this programme pays, plus incidental fees.",
@@ -372,7 +372,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTSG&faculty=MGT-G&program=98",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Rotman's 2026-27 international Full-Time MBA fee for 2026 entrants (C$71,670 a year); Rotman estimates C$144,770 for both years.",
@@ -410,7 +410,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTSG&faculty=ARTSC-G&program=139",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T MScAC: the 2026-27 Fall-Winter fee (C$50,070) plus a final Fall term (C$25,035), divided by the 16-month (1.33-year) length, plus a one-off C$2,200 pre-programme fee.",
@@ -449,7 +449,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTSG&faculty=APSC-G&program=103",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T's 2026-27 international full-time MEng programme fee (C$72,850) for the 12-month programme, plus incidental fees.",
@@ -487,7 +487,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTSG&faculty=ARTSC-G&program=63",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T's 2026-27 international fee for St. George research-stream MA/MSc programmes (C$33,460 a year), which this programme pays, plus incidental fees.",
@@ -525,7 +525,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=UG&residency=INT&campus=UTSG&faculty=ARTSC-UG&college=UC&program=207",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "U of T Arts & Science's 2026-27 international programme fee (C$66,110), one fee for every admission stream and charged in all four years, plus incidental fees.",
@@ -563,7 +563,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTSG&faculty=OISET-G&program=100",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "OISE's 2026-27 international MEd fee for new students (C$51,040 a year), one fee for all OISE MEd programmes, charged for two years.",
@@ -601,7 +601,7 @@
         }
       },
       "sourceUrl": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&sessionType=1&studyLevel=G&residency=INT&campus=UTM&faculty=ERIN-G&program=129",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Toronto's 2026-27 international fee for the Mississauga MMPA, from its Tuition Explorer, plus incidental and system access fees. Health insurance is excluded. The fee is for a year; year 2 is projected.",

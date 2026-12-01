@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=ENG&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 international rate for new Engineering students (US$47,800, fixed for 4 years); base-rate majors pay US$36,970-38,576.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=ENG&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 international rate for new Engineering students (US$47,800, fixed for 4 years), which Computer Science pays; base-rate majors pay US$36,970-38,576.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=BUS&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 international rate for new Gies Business students (US$47,800, fixed for 4 years), the same for all Gies majors.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=CHEML&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 international Chemistry & Life Sciences rate for new students (US$43,950, fixed for 4 years), which lists this major.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=BASE&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 base international rate for Liberal Arts & Sciences students (US$38,576, fixed for 4 years), since English has no extra charge.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=BASE&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 base international rate for Liberal Arts & Sciences students (US$38,576, fixed for 4 years), since Psychology is not on any higher-rate list.",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://registrar.illinois.edu/g-tuition-rates-2627/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Illinois's 2026-27 international graduate rate for Engineering programmes (US$40,444 a year), plus campus fees without health insurance.",
@@ -317,7 +317,7 @@
         }
       },
       "sourceUrl": "https://registrar.illinois.edu/g-tuition-rates-2627/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Illinois's 2026-27 international graduate rate for Engineering programmes (US$40,444 a year), which the on-campus MCS pays, plus campus fees.",
@@ -356,7 +356,7 @@
         }
       },
       "sourceUrl": "https://registrar.illinois.edu/g-tuition-rates-2627/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Illinois's own 2026-27 international rate for the MS in Management (US$43,026), plus campus fees without health insurance.",
@@ -395,7 +395,7 @@
         }
       },
       "sourceUrl": "https://cost.illinois.edu/Home/UgradBase?DiffCode=BUS&TermCode=120268&TableType=1",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Illinois's 2026-27 international tuition for Gies College of Business (US$47,800), which applies to all Gies majors and is guaranteed for 4 years, plus campus fees excluding waivable health insurance.",

@@ -18,7 +18,7 @@
       "personal": 391.08
     },
     "sourceUrl": "https://www.anu.edu.au/students/program-administration/fees-payments/estimated-cost-of-living-in-canberra",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "ANU's own estimate of rent, utilities, food, transport and personal costs in Canberra for 12 months, using the middle of its ranges. Excludes doctor visits and childcare.",
     "notes": "ANU 'Estimated Cost of Living in Canberra' (2026), weekly figures x 52/12, range midpoints. Housing: accommodation $312 (share) to $673 (not sharing) + utilities $22-$71 per week. Food: groceries $146-$204/wk. Transport: $5-$30/wk. Personal: phone and internet $18-$26/wk, textbooks $1,531-$1,595/yr, clothing $214-$1,000 and shoes $60-$100 per 6 months, haircut $20-$82/month. Excludes GP visits and childcare. ANU's headline is AU$33,000-$39,000 a year (AU$634-$750/wk), or AU$24,000-$28,500 for the Feb-Nov academic year."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/AENGI",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$56,120 for the Bachelor of Engineering (Honours), for a full-time year of 48 units, plus the A$373 services fee.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/AACOM",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$56,120 for the Bachelor of Advanced Computing (Honours), for 48 units, plus the A$373 services fee.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/BCOMM",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's single 2026 annual indicative international fee of A$56,120 for the Bachelor of Commerce degree (48 units a year), plus the A$373 services fee.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/BSC",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's single 2026 annual indicative international fee of A$56,120 for the Bachelor of Science degree (48 units a year), plus the A$373 services fee.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/BARTS",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's single 2026 annual indicative international fee of A$49,820 for the Bachelor of Arts degree (48 units a year), plus the A$373 services fee.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/ALLB",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$53,110 for the Bachelor of Laws (Honours), for 48 units, plus the A$373 services fee.",
@@ -285,7 +285,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/NELENG",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative fee of A$56,120 for the Master of Engineering in its Electrical Engineering specialisation (ANU only offers it in named specialisations).",
@@ -325,7 +325,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/7706XMCOMP",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$56,120 for the Master of Computing, for 48 units, plus the A$373 services fee.",
@@ -365,7 +365,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/MBUSA",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$56,120 for its one-year MBA, plus the A$373 services fee.",
@@ -405,7 +405,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/NSCBS",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative fee of A$56,120 for the Master of Science in Biological Sciences (ANU only offers this master's in named specialisations).",
@@ -445,7 +445,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/MINTR",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$56,120 for the Master of International Relations, plus the A$373 services fee.",
@@ -485,7 +485,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/MJD",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$62,440 for the Juris Doctor, for 48 units, plus the A$373 services fee.",
@@ -532,7 +532,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/8950XMCHD",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$99,650 for the Doctor of Medicine and Surgery; ANU quotes this one figure for all four years.",
@@ -579,7 +579,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/BSPSY",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$56,120 for the Bachelor of Science (Psychology), the same as the general Bachelor of Science.",
@@ -619,7 +619,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/7601XMCPSY",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 annual indicative international fee of A$59,270 for the Master of Clinical Psychology; its Master of Professional Psychology shows the same fee.",
@@ -659,7 +659,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/BACCT",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 'annual indicative fee for international students' on the Bachelor of Accounting page (A$56,120). The 2027 page shows a higher A$57,640, but 2026 is used.",
@@ -699,7 +699,7 @@
         }
       },
       "sourceUrl": "https://programsandcourses.anu.edu.au/2026/program/7414XMACCT",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "ANU's 2026 'annual indicative fee for international students' on the Master of Accounting page (A$56,120). The 2027 page shows a higher A$57,640. The Advanced version, a PhD pathway, was not used.",

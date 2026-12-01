@@ -18,7 +18,7 @@
       "personal": 20000
     },
     "sourceUrl": "https://www.studyinjapan.go.jp/ja/_mt/2026/09/re_Seikatsu2023zittai.pdf",
-    "lastVerified": "2026-10-15",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "Waseda publishes only a rough total, so this uses the national survey average for international students in Tokyo: housing, food, transport and personal costs, 12 months a year.",
     "notes": "Waseda publishes only a total (about ¥1,000,000-¥2,000,000 a year for accommodation and living expenses, SILS applicants page), not a breakdown. Figures are JASSO 2023 Lifestyle Survey of Privately-Financed International Students (令和5年度私費外国人留学生生活実態調査, table 7-4), Tokyo average monthly spending in ¥1,000s: housing 57 + utilities 7, food 37, commuting 6, personal = hobbies/leisure 10 + other daily costs 10. Excludes study/research costs (56, includes tuition) and insurance/medical (3). Fix 2026-10-15: re-read https://www.studyinjapan.go.jp/ja/_mt/2026/09/re_Seikatsu2023zittai.pdf on 2026-10-15; JASSO's survey index (studyinjapan.go.jp/ja/statistics/daily-life/) still lists the 令和5年度 (2023) survey as the latest (the survey is biennial and no 令和7年度 results are published), so the Tokyo lines and year are unchanged."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/qnr1rlnhkrb9zf61yxpoipc87sfpj86y",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 fee row for the School of Fundamental Science and Engineering: ¥1,784,000/yr (year-1 tuition plus ¥200,000 admission equals later-year tuition) plus ¥63,000 lab and health fees.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/qnr1rlnhkrb9zf61yxpoipc87sfpj86y",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 School of Law fee row: ¥1,240,000/yr (year-1 tuition plus ¥200,000 admission equals later-year tuition) plus small library/society fees.",
@@ -125,7 +125,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/kuhkvtu87ksfqsxjgpgqrzemim1ezgf8",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 fee row for the Law School (Legal Practice): ¥1,443,000/yr (year-1 tuition plus ¥300,000 admission equals later-year tuition) plus ¥125,000 seminar and other fees.",
@@ -172,7 +172,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/qnr1rlnhkrb9zf61yxpoipc87sfpj86y",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 School of Political Science and Economics row: ¥1,281,000/yr (admission fee folded into year 1) plus ¥8,900 small fees; English-based tracks pay the same (SILS is dearer).",
@@ -212,7 +212,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/qnr1rlnhkrb9zf61yxpoipc87sfpj86y",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 School of Commerce fee row: ¥1,251,000/yr (year-1 tuition plus ¥200,000 admission equals later-year tuition) plus ¥14,600 small fees.",
@@ -252,7 +252,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/qnr1rlnhkrb9zf61yxpoipc87sfpj86y",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 School of Advanced Science and Engineering row: ¥1,784,000/yr (admission fee folded into year 1) plus ¥103,000 lab and health fees; the same for its science departments.",
@@ -292,7 +292,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/kuhkvtu87ksfqsxjgpgqrzemim1ezgf8",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 fee row for the Graduate School of Asia-Pacific Studies: ¥1,706,000/yr (year-1 tuition plus ¥300,000 admission equals year-2 tuition) plus ¥3,000 health fee.",
@@ -332,7 +332,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/kuhkvtu87ksfqsxjgpgqrzemim1ezgf8",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 row for the full-time 2-year MBA course: ¥2,065,000/yr (admission fee folded into year 1). The 1-year MBA (¥3,278,000) and evening MBA (¥1,877,000) cost differently.",
@@ -372,7 +372,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/kuhkvtu87ksfqsxjgpgqrzemim1ezgf8",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 master's row: ¥1,291,000/yr tuition (admission folded in), the same across the school, plus this department's own ¥96,000 lab fee and ¥3,000 health fee.",
@@ -412,7 +412,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/kuhkvtu87ksfqsxjgpgqrzemim1ezgf8",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 master's row: ¥1,291,000/yr tuition (admission folded in) plus Modern Mechanical Engineering's ¥94,000 lab fee (architecture ¥96,000, civil ¥90,000) and ¥3,000 health fee.",
@@ -452,7 +452,7 @@
         }
       },
       "sourceUrl": "https://waseda.box.com/s/kuhkvtu87ksfqsxjgpgqrzemim1ezgf8",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Waseda's 2026 master's row: ¥1,382,000/yr tuition (admission folded in) plus Physics' ¥79,500 lab fee (chemistry and life science ¥89,500-109,500) and ¥3,000 health fee.",

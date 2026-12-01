@@ -18,7 +18,7 @@
       "personal": 450
     },
     "sourceUrl": "https://www.sydney.edu.au/study/fees-and-loans/other-costs/living-costs.html",
-    "lastVerified": "2026-10-14",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The University of Sydney's own monthly budget for accommodation, food, transport, phone, lifestyle and gym over 12 months, using the low end of each of its ranges; the page itself says a single student needs at least A$2,042 a month.",
     "notes": "University of Sydney 'General living costs' table (monthly AUD, figures from the Study Australia cost-of-living calculator; the page gives no year, 2026 is the year it was read), low end of each range (midpoints until 2026-10-14). Housing: accommodation $980-$3,500. Food: food and groceries $1,000-$2,500. Transport: $130-$800. Personal: mobile phone $30-$100 + lifestyle $350-$650 + gym $70-$100. The page also cites the older Home Affairs visa minimum of $24,505/yr. Second look 2026-10-14: the page https://www.sydney.edu.au/study/fees-and-loans/other-costs/living-costs.html was re-read on 2026-10-14 (curl, HTTP 200; the 'General living costs' table is unchanged). The range midpoints summed to A$5,105 a month (A$61,260 a year), two and a half times the page's own headline ('a single student living away from home will require at least $2,042 per month for accommodation, food, utilities and entertainment', from the A$24,505-a-year Home Affairs figure it quotes), so each line now uses the low end of the university's range: accommodation 980, food and groceries 1,000, transport 130, personal = mobile phone 30 + lifestyle 350 + gym 70 = 450; total A$2,560 a month = A$30,720 a year, the closest itemisation of the page to its headline (no itemised row goes below these). OSHC is a visa cost and is excluded. The scraper targets for this page in scrapers/registry.yaml capture the low end of each range (changed 2026-10-14), matching this basis. Fix 2026-10-15: the opening sentence said 'range midpoints' and the maintainer note said the scraper still used midpoints; both now say low ends, which is what the figures and the registry patterns use. Source: https://www.sydney.edu.au/study/fees-and-loans/other-costs/living-costs.html."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/content/dam/corporate/documents/study/how-to-apply/international-admission-guide-2026.pdf",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2026 indicative Year 1 international fee of A$60,600 for the Bachelor of Engineering Honours, from its International Admission Guide.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/content/dam/corporate/documents/study/how-to-apply/international-admission-guide-2026.pdf",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2026 indicative Year 1 international fee of A$60,600 for the Bachelor of Advanced Computing, from its International Admission Guide.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce0.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$59,100 for the Bachelor of Commerce as a whole, from the course page and admission guide; no per-major fee is used.",
@@ -166,7 +166,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-science.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$63,600 for the Bachelor of Science as a whole, from the course page.",
@@ -214,7 +214,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-arts.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$55,100 for the Bachelor of Arts as a whole, from the course page.",
@@ -262,7 +262,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/content/dam/corporate/documents/study/how-to-apply/international-admission-guide-2026.pdf",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2026 indicative Year 1 fee of A$56,300 for Arts/Laws; Law is only offered as a double degree, and Commerce, Economics and Science with Laws cost the same.",
@@ -309,7 +309,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-engineering-civil-engineering.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 fee of A$60,800 for the Master of Professional Engineering (Civil); every MPE specialisation carries the same rate.",
@@ -356,7 +356,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$60,800 for the Master of Computer Science, from the course page.",
@@ -403,7 +403,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-commerce0.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$64,800 for the Master of Commerce, counted over 1.5 years full-time.",
@@ -451,7 +451,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-data-science0.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$60,800 for the Master of Data Science, counted over 1.5 years full-time.",
@@ -498,7 +498,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-international-relations.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$56,800 for the Master of International Relations, from the course page.",
@@ -538,7 +538,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/juris-doctor.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$64,200 for the Juris Doctor, from the course page.",
@@ -595,7 +595,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/doctor-of-medicine0.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$100,500 for the graduate-entry Doctor of Medicine, from the course page.",
@@ -650,7 +650,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-psychology.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$63,600 for the Bachelor of Psychology, from the course page.",
@@ -698,7 +698,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-clinical-psychology.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 indicative Year 1 international fee of A$64,800 for the Master of Clinical Psychology, from the course page.",
@@ -730,7 +730,7 @@
         }
       },
       "sourceUrl": "https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting-and-business-performance.coredata.json",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Sydney's 2027 international full-fee-paying rate for year 1 of this new 2-year degree, read from the course page's fee data. It matches the Master of Commerce rate.",

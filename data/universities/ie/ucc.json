@@ -18,7 +18,7 @@
       "personal": 270
     },
     "sourceUrl": "https://www.ucc.ie/en/international/studentinfohub/beforeyouarrive/costofliving/",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "UCC's own estimate of monthly costs (on-campus housing, bills, food, bus travel, phone and personal spending) for the 9-month academic year, September to May.",
     "notes": "UCC International Office 'Cost of Living' monthly ranges (page updated 8 July 2026), taken at midpoints: housing = on-campus accommodation EUR 800-1,030 (option 1; private complexes EUR 800-2,222, house share EUR 700-900 excl. bills) plus utilities EUR 120; food EUR 120-240; travel (bus with Leap Card) EUR 26-30; personal = mobile phone EUR 20 plus personal expenses (social/sports) EUR 200-300. UCC's overall range is EUR 1,181-2,923 a month. Academic year runs September to May (9 months)."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BSc (Hons) Computer Science (CK401) row in UCC's official 2026/27 fee schedule: €27,000 a year, plus the €210 student capitation fee.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BComm (Hons) Commerce (CK201) row in UCC's official 2026/27 fee schedule: €21,700 a year, plus the €210 student capitation fee.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BE (Hons) Engineering (CK600) row in UCC's official 2026/27 fee schedule: €27,000 a year, plus the €210 student capitation fee.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BSc (Hons) Biological and Chemical Sciences (CK402) row in UCC's official 2026/27 fee schedule: €27,000 a year, plus the €210 student capitation fee.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BA (Hons) Arts (CK101) row in UCC's official 2026/27 fee schedule: €18,500 a year, plus the €210 student capitation fee.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €28,000 non-EU full-time fee for MSc Computing Science in UCC's 2026/27 schedule, plus the €210 capitation fee, for the one-year course.",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €19,700 non-EU fee for MSc Finance (Corporate Finance) in UCC's 2026/27 schedule plus €210 capitation; most UCC business MScs are €19,700, Business Analytics €22,300.",
@@ -318,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €28,000 non-EU full-time fee for the one-year MEngSc in UCC's 2026/27 schedule, plus the €210 capitation fee (no lab fee).",
@@ -358,7 +358,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €27,000 non-EU full-time fee for MSc Biotechnology in UCC's 2026/27 schedule, plus €210 capitation and a €1,000 lab (bench) fee.",
@@ -398,7 +398,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €18,500 non-EU full-time fee for the one-year MA History in UCC's 2026/27 schedule, plus the €210 capitation fee.",
@@ -438,7 +438,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BCL (Hons) Law (Pathways) (CK301) row in UCC's official 2026/27 fee schedule: €21,700 a year, plus the €210 student capitation fee.",
@@ -485,7 +485,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €52,100 non-EU fee for Medicine (CK701) in UCC's 2026/27 schedule, plus €210 capitation, charged in each of the five years.",
@@ -532,7 +532,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €56,100 non-EU fee for Graduate-Entry Medicine (CK791) in UCC's 2026/27 schedule, plus €210 capitation, for each of the four years.",
@@ -579,7 +579,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €19,700 non-EU fee for the general LLM in UCC's 2026/27 schedule, plus €210 capitation; UCC's specialised LLMs cost the same.",
@@ -626,7 +626,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU full-time fee for the BA (Hons) Applied Psychology (CK120) row in UCC's official 2026/27 fee schedule: €24,000 a year, plus the €210 student capitation fee.",
@@ -666,7 +666,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €23,500 non-EU fee for the MA Applied Psychology in UCC's 2026/27 schedule plus €210 capitation; its other strands and related MAs cost the same.",
@@ -706,7 +706,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202627/",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UCC's 2026/27 international undergraduate fee schedule: non-EU full-time fee for BSc Accounting (CK202), plus the EUR 210 capitation fee. A 4-year degree with a placement.",
@@ -748,7 +748,7 @@
         }
       },
       "sourceUrl": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UCC's 2026/27 postgraduate schedule: non-EU full-time fee for the Master of Accounting (MACC), plus the EUR 210 capitation fee. A similar MSc in Accounting and Performance Analytics costs the same.",

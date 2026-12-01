@@ -16,12 +16,24 @@
       "durationYears": 4,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 7860, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "pr": { "annualTuition": 13500, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "international": { "annualTuition": 22301.4, "annualCompulsoryFees": 365.1, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 7860,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 22301.4,
+          "annualCompulsoryFees": 365.1,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-03/SIT_Undergraduate_Tuition%20Fees_AY2026_1.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "SIT's AY2026 per-credit rate times 60 credits a year, plus misc fees. Singaporeans pay a subsidised rate, PRs a higher subsidised rate, internationals the highest (incl. GST); SC/PR exclude GST.",
@@ -29,12 +41,54 @@
       "summary": "Yearly tuition plus compulsory fees, fixed for your intake. Citizens and PRs pay the Ministry of Education (MOE) Tuition Grant rate; the international rate includes 9% GST.",
       "notes": "SIT charges per credit, fixed for the AY2026 intake cohort: SC S$131.00, PR S$225.00, international (non-ASEAN, MOE Tuition Grant) S$371.69 per credit (ASEAN S$324.82; non-subsidised S$575.52). Annual figure = per-credit fee x 60 credits (240-credit, 4-year programme). SC/PR fees exclude GST (subsidised by MOE); international fees include 9% GST. 2025 history: AY2025 schedule (SC S$130.00, PR S$225.00, IS S$371.69 per credit). 2024 history from the AY2024 schedule (SC S$127.50, PR S$225.00, IS S$366.24 per credit). Compulsory fees = AY2026 miscellaneous fees of S$88.50 per trimester (SC/PR) or S$121.70 per trimester (international), both incl. 9% GST, x 3 trimesters a year (full-time programme rate on SIT's undergraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official undergraduate tuition-fees page singaporetech.edu.sg/admissions/undergraduate/tuition-fees, 'Miscellaneous Fees' table, 'FULL-TIME PROGRAMMES' column ('Full-time programme rates apply to students in the Undergraduate degrees, except for the CSM Pathway'): Singapore Citizens S$80.00 / S$87.20 incl 9% GST, Singapore PRs S$80.00 / S$87.20, International Students S$110.00 / S$119.90 per trimester. AY2024: Common Crawl capture 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); SIT's CSM tuition-fees page captures of 2024-07-24 and 2024-10-03 label the identical non-full-time column (S$49.05 / S$76.30) 'AY2024 TRIMESTER RATE', confirming the table is the AY2024 schedule. AY2025: Wayback captures of the same page 20251204083621 and 20260303100759 (inside AY2025, Sep 2025-Aug 2026) show the same S$87.20 / S$119.90; the page changed to S$88.50 / S$121.70 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 87.20 x 3 = S$261.60; international 119.90 x 3 = S$359.70.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 7650, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 13500, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 21974.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 7800, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 13500, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 22301.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 7650,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 21974.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 7800,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 22301.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        }
       ]
     },
     {
@@ -44,12 +98,24 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 7860, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "pr": { "annualTuition": 13500, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "international": { "annualTuition": 22301.4, "annualCompulsoryFees": 365.1, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 7860,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 22301.4,
+          "annualCompulsoryFees": 365.1,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-03/SIT_Undergraduate_Tuition%20Fees_AY2026_1.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "SIT's AY2026 per-credit rate times 60 credits a year, plus miscellaneous fees. Singaporeans and PRs pay MOE-subsidised rates, internationals a higher rate (incl. GST); SC/PR figures exclude GST.",
@@ -57,12 +123,54 @@
       "summary": "Yearly tuition plus compulsory fees, fixed for your intake. Citizens and PRs pay the Ministry of Education (MOE) Tuition Grant rate; the international rate includes 9% GST.",
       "notes": "Per-credit fees fixed for the AY2026 intake cohort: SC S$131.00, PR S$225.00, international (non-ASEAN, MOE Tuition Grant) S$371.69 per credit (ASEAN S$324.82; non-subsidised S$575.52). Annual figure = per-credit fee x 60 credits (180-credit, 3-year direct-honours programme per MOE CourseFinder). SC/PR fees exclude GST; international fees include 9% GST. 2025 history from the AY2025 schedule. 2024 history from the AY2024 schedule (SC S$127.50, PR S$225.00, IS S$366.24 per credit). Compulsory fees = AY2026 miscellaneous fees of S$88.50 per trimester (SC/PR) or S$121.70 per trimester (international), both incl. 9% GST, x 3 trimesters a year (full-time programme rate on SIT's undergraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official undergraduate tuition-fees page singaporetech.edu.sg/admissions/undergraduate/tuition-fees, 'Miscellaneous Fees' table, 'FULL-TIME PROGRAMMES' column ('Full-time programme rates apply to students in the Undergraduate degrees, except for the CSM Pathway'): Singapore Citizens S$80.00 / S$87.20 incl 9% GST, Singapore PRs S$80.00 / S$87.20, International Students S$110.00 / S$119.90 per trimester. AY2024: Common Crawl capture 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); SIT's CSM tuition-fees page captures of 2024-07-24 and 2024-10-03 label the identical non-full-time column (S$49.05 / S$76.30) 'AY2024 TRIMESTER RATE', confirming the table is the AY2024 schedule. AY2025: Wayback captures of the same page 20251204083621 and 20260303100759 (inside AY2025, Sep 2025-Aug 2026) show the same S$87.20 / S$119.90; the page changed to S$88.50 / S$121.70 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 87.20 x 3 = S$261.60; international 119.90 x 3 = S$359.70.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 7650, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 13500, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 21974.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 7800, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 13500, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 22301.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 7650,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 21974.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 7800,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 22301.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        }
       ]
     },
     {
@@ -72,12 +180,24 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 9360, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "pr": { "annualTuition": 14160, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "international": { "annualTuition": 24525, "annualCompulsoryFees": 365.1, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 9360,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 14160,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 24525,
+          "annualCompulsoryFees": 365.1,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-03/SIT_Undergraduate_Tuition%20Fees_AY2026_1.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "SIT's AY2026 Accountancy per-credit rate times 60 credits a year, plus misc fees. Singaporeans and PRs pay MOE-subsidised rates, internationals a higher rate (incl. GST); SC/PR figures exclude GST.",
@@ -85,12 +205,54 @@
       "summary": "Yearly tuition plus compulsory fees, fixed for your intake. Citizens and PRs pay the Ministry of Education (MOE) Tuition Grant rate; the international rate includes 9% GST.",
       "notes": "Per-credit fees fixed for the AY2026 intake cohort: SC S$156.00, PR S$236.00, international (non-ASEAN, MOE Tuition Grant) S$408.75 per credit (ASEAN S$364.06; non-subsidised S$653.46). Annual figure = per-credit fee x 60 credits (180-credit, 3-year direct-honours programme per MOE CourseFinder). SC/PR fees exclude GST; international fees include 9% GST. 2025 history from the AY2025 schedule (SC S$155.00, PR S$236.00, IS S$408.75 per credit). 2024 history from the AY2024 schedule (SC S$155.00, PR S$236.00, IS S$408.75 per credit), where the 180-credit programme was listed under its previous name 'Bachelor of Accountancy with Honours'. Compulsory fees = AY2026 miscellaneous fees of S$88.50 per trimester (SC/PR) or S$121.70 per trimester (international), both incl. 9% GST, x 3 trimesters a year (full-time programme rate on SIT's undergraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official undergraduate tuition-fees page singaporetech.edu.sg/admissions/undergraduate/tuition-fees, 'Miscellaneous Fees' table, 'FULL-TIME PROGRAMMES' column ('Full-time programme rates apply to students in the Undergraduate degrees, except for the CSM Pathway'): Singapore Citizens S$80.00 / S$87.20 incl 9% GST, Singapore PRs S$80.00 / S$87.20, International Students S$110.00 / S$119.90 per trimester. AY2024: Common Crawl capture 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); SIT's CSM tuition-fees page captures of 2024-07-24 and 2024-10-03 label the identical non-full-time column (S$49.05 / S$76.30) 'AY2024 TRIMESTER RATE', confirming the table is the AY2024 schedule. AY2025: Wayback captures of the same page 20251204083621 and 20260303100759 (inside AY2025, Sep 2025-Aug 2026) show the same S$87.20 / S$119.90; the page changed to S$88.50 / S$121.70 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 87.20 x 3 = S$261.60; international 119.90 x 3 = S$359.70.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 9300, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 14160, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 24525, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 9300, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 14160, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 24525, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 9300,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 14160,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 24525,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 9300,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 14160,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 24525,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        }
       ]
     },
     {
@@ -100,12 +262,24 @@
       "durationYears": 4,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 7860, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "pr": { "annualTuition": 13500, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "international": { "annualTuition": 22301.4, "annualCompulsoryFees": 365.1, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 7860,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 22301.4,
+          "annualCompulsoryFees": 365.1,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-03/SIT_Undergraduate_Tuition%20Fees_AY2026_1.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "SIT's AY2026 per-credit rate times 60 credits a year, plus miscellaneous fees. Singaporeans and PRs pay MOE-subsidised rates, internationals a higher rate (incl. GST); SC/PR figures exclude GST.",
@@ -113,12 +287,54 @@
       "summary": "Yearly tuition plus compulsory fees, fixed for your intake. Citizens and PRs pay the Ministry of Education (MOE) Tuition Grant rate; the international rate includes 9% GST.",
       "notes": "Per-credit fees fixed for the AY2026 intake cohort: SC S$131.00, PR S$225.00, international (non-ASEAN, MOE Tuition Grant) S$371.69 per credit (ASEAN S$324.82; non-subsidised S$575.52). Annual figure = per-credit fee x 60 credits (240-credit, 4-year direct-honours programme per MOE CourseFinder). SC/PR fees exclude GST; international fees include 9% GST. 2025 history from the AY2025 schedule. 2024 history from the AY2024 schedule (SC S$127.50, PR S$225.00, IS S$366.24 per credit). Compulsory fees = AY2026 miscellaneous fees of S$88.50 per trimester (SC/PR) or S$121.70 per trimester (international), both incl. 9% GST, x 3 trimesters a year (full-time programme rate on SIT's undergraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official undergraduate tuition-fees page singaporetech.edu.sg/admissions/undergraduate/tuition-fees, 'Miscellaneous Fees' table, 'FULL-TIME PROGRAMMES' column ('Full-time programme rates apply to students in the Undergraduate degrees, except for the CSM Pathway'): Singapore Citizens S$80.00 / S$87.20 incl 9% GST, Singapore PRs S$80.00 / S$87.20, International Students S$110.00 / S$119.90 per trimester. AY2024: Common Crawl capture 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); SIT's CSM tuition-fees page captures of 2024-07-24 and 2024-10-03 label the identical non-full-time column (S$49.05 / S$76.30) 'AY2024 TRIMESTER RATE', confirming the table is the AY2024 schedule. AY2025: Wayback captures of the same page 20251204083621 and 20260303100759 (inside AY2025, Sep 2025-Aug 2026) show the same S$87.20 / S$119.90; the page changed to S$88.50 / S$121.70 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 87.20 x 3 = S$261.60; international 119.90 x 3 = S$359.70.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 7650, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 13500, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 21974.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 7800, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 13500, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 22301.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 7650,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 21974.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 7800,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 13500,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 22301.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        }
       ]
     },
     {
@@ -128,12 +344,24 @@
       "durationYears": 4,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 10890, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "pr": { "annualTuition": 16800, "annualCompulsoryFees": 265.5, "oneOffFees": 0 },
-        "international": { "annualTuition": 28841.4, "annualCompulsoryFees": 365.1, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 10890,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 16800,
+          "annualCompulsoryFees": 265.5,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 28841.4,
+          "annualCompulsoryFees": 365.1,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-03/SIT_Undergraduate_Tuition%20Fees_AY2026_1.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The DigiPen-at-SIT AY2026 per-credit rate times 60 credits a year, plus misc fees. Singaporeans and PRs pay MOE-subsidised rates, internationals a higher rate (incl. GST); SC/PR figures exclude GST.",
@@ -141,12 +369,54 @@
       "summary": "Yearly tuition plus compulsory fees, fixed for your intake. Run with DigiPen Institute of Technology. Citizens and PRs pay the subsidised rate; the international rate includes 9% GST.",
       "notes": "DigiPen Institute of Technology Singapore Overseas Universities Programme hosted at SIT (listed in SIT's fee schedule). Per-credit fees fixed for the AY2026 intake cohort: SC S$181.50, PR S$280.00, international (non-ASEAN, MOE Tuition Grant) S$480.69 per credit (ASEAN S$428.37; non-subsidised S$709.59). Annual figure = per-credit fee x 60 credits (240-credit, 4-year programme per the SIT programme page, read via a reader proxy because the HTML is bot-protected). SC/PR fees exclude GST; international fees include 9% GST. 2025 history from the AY2025 schedule (SC S$180.50, PR S$280.00, IS S$480.69 per credit). 2024 history from the AY2024 schedule (SC S$180.50, PR S$280.00, IS S$480.69 per credit). Compulsory fees = AY2026 miscellaneous fees of S$88.50 per trimester (SC/PR) or S$121.70 per trimester (international), both incl. 9% GST, x 3 trimesters a year (full-time programme rate on SIT's undergraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official undergraduate tuition-fees page singaporetech.edu.sg/admissions/undergraduate/tuition-fees, 'Miscellaneous Fees' table, 'FULL-TIME PROGRAMMES' column ('Full-time programme rates apply to students in the Undergraduate degrees, except for the CSM Pathway'): Singapore Citizens S$80.00 / S$87.20 incl 9% GST, Singapore PRs S$80.00 / S$87.20, International Students S$110.00 / S$119.90 per trimester. AY2024: Common Crawl capture 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); SIT's CSM tuition-fees page captures of 2024-07-24 and 2024-10-03 label the identical non-full-time column (S$49.05 / S$76.30) 'AY2024 TRIMESTER RATE', confirming the table is the AY2024 schedule. AY2025: Wayback captures of the same page 20251204083621 and 20260303100759 (inside AY2025, Sep 2025-Aug 2026) show the same S$87.20 / S$119.90; the page changed to S$88.50 / S$121.70 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 87.20 x 3 = S$261.60; international 119.90 x 3 = S$359.70.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 10830, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 16800, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 28841.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 10830, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 16800, "annualCompulsoryFees": 261.6, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 28841.4, "annualCompulsoryFees": 359.7, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 10830,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 16800,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 28841.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 10830,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 16800,
+          "annualCompulsoryFees": 261.6,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 28841.4,
+          "annualCompulsoryFees": 359.7,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Undergraduate_Tuition%20Fees_AY2025.pdf"
+        }
       ]
     },
     {
@@ -156,12 +426,24 @@
       "durationYears": 2,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 4695, "annualCompulsoryFees": 149.4, "oneOffFees": 0 },
-        "pr": { "annualTuition": 9540, "annualCompulsoryFees": 149.4, "oneOffFees": 0 },
-        "international": { "annualTuition": 19244.1, "annualCompulsoryFees": 232.2, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 4695,
+          "annualCompulsoryFees": 149.4,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 9540,
+          "annualCompulsoryFees": 149.4,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 19244.1,
+          "annualCompulsoryFees": 232.2,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-06/SIT_Postgraduate_Tuition%20Fees_AY2026.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "SIT's AY2026 postgraduate per-credit rate times 30 credits a year over 2 years, plus misc fees. Singaporeans and PRs pay MOE-subsidised rates; internationals pay the higher non-subsidised rate (incl. GST).",
@@ -169,12 +451,54 @@
       "summary": "Yearly tuition plus compulsory fees over a 2-year evening programme, fixed for your intake. Citizens and PRs pay the government-subsidised rate; international students pay the full fee including 9% GST.",
       "notes": "Per-credit fees fixed for the AY2026 postgraduate intake cohort: SC S$156.50 and PR S$318.00 (MOE-subsidised, excl. GST); international students pay the non-subsidised rate of S$641.47 per credit incl. 9% GST. Annual figure = per-credit fee x 30 credits (60-credit programme, 2-year normal candidature per the SIT programme page; classes on weekday evenings). The AY2026 postgraduate schedule lists only Health Sciences, Civil, Electrical and Electronic, and Mechanical Engineering master's by coursework; SIT has no computing, business or arts master's. 2025 history from the AY2025 postgraduate schedule (SC S$156.50, PR S$313.00, non-subsidised S$628.93 per credit); 2024 history from the AY2024 schedule (SC S$152.50, PR S$308.00, non-subsidised S$613.13 per credit). Compulsory fees = AY2026 miscellaneous fees of S$49.80 per trimester (SC/PR) or S$77.40 per trimester (international), both incl. 9% GST, at the non-full-time rate SIT applies to postgraduate degrees, x 3 trimesters a year (SIT's postgraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official 'Miscellaneous Fees' table, 'NON FULL-TIME PROGRAMMES' column ('Non full-time programme rates apply to students in the CSM Pathway, Postgraduate degrees (by coursework or by research), and Postgraduate Diploma'): Singapore Citizens and PRs S$45.00 / S$49.05 incl 9% GST, International Students S$70.00 / S$76.30 per trimester. AY2024: undergraduate tuition-fees page Common Crawl captures 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); the CSM tuition-fees page (captures 2024-07-24, 2024-10-03) labels the same S$49.05 / S$76.30 'AY2024 TRIMESTER RATE'. (The postgraduate tuition-fees page itself said 'can be found in the Student Intranet' in its Aug 2024 captures, and carried the table from Jan 2025.) AY2025: Wayback captures of singaporetech.edu.sg/admissions/postgraduate/tuition-fees 20250920083438 and 20251129044316, and of the undergraduate page 20251204083621 and 20260303100759 (all inside AY2025), show the same S$49.05 / S$76.30; the rates changed to S$49.80 / S$77.40 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 49.05 x 3 = S$147.15; international 76.30 x 3 = S$228.90.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 4575, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 9240, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 18393.9, "annualCompulsoryFees": 228.9, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 4695, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 9390, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 18867.9, "annualCompulsoryFees": 228.9, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 4575,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 9240,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 18393.9,
+          "annualCompulsoryFees": 228.9,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 4695,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 9390,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 18867.9,
+          "annualCompulsoryFees": 228.9,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf"
+        }
       ]
     },
     {
@@ -184,12 +508,24 @@
       "durationYears": 2,
       "feeYear": 2026,
       "fees": {
-        "citizen": { "annualTuition": 5400, "annualCompulsoryFees": 149.4, "oneOffFees": 0 },
-        "pr": { "annualTuition": 11400, "annualCompulsoryFees": 149.4, "oneOffFees": 0 },
-        "international": { "annualTuition": 22154.4, "annualCompulsoryFees": 232.2, "oneOffFees": 0 }
+        "citizen": {
+          "annualTuition": 5400,
+          "annualCompulsoryFees": 149.4,
+          "oneOffFees": 0
+        },
+        "pr": {
+          "annualTuition": 11400,
+          "annualCompulsoryFees": 149.4,
+          "oneOffFees": 0
+        },
+        "international": {
+          "annualTuition": 22154.4,
+          "annualCompulsoryFees": 232.2,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2026-06/SIT_Postgraduate_Tuition%20Fees_AY2026.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "SIT's AY2026 postgraduate per-credit rate times 30 credits a year over 2 years, plus misc fees. Singaporeans and PRs pay MOE-subsidised rates; internationals pay the higher non-subsidised rate (incl. GST).",
@@ -197,12 +533,54 @@
       "summary": "Yearly tuition plus compulsory fees over a 2-year part-time programme for health professionals. Citizens and PRs pay the subsidised rate; international students pay the full fee including 9% GST.",
       "notes": "Per-credit fees fixed for the AY2026 postgraduate intake cohort (SIT 'cohort-based fee system'): SC S$180.00 and PR S$380.00 (MOE-subsidised, excl. GST); international students pay the non-subsidised rate of S$738.48 per credit incl. 9% GST, as the coursework table has no separate subsidised international column. Annual figure = per-credit fee x 30 credits (60-credit programme, 2-year duration per the SIT programme page, read via a reader proxy because the HTML is bot-protected; normal candidature is 3 trimesters in year 1 and 2 in year 2). Part-time programme for practising allied health professionals and nurses, delivered as stackable micro-credentials from AY2026. 2025 history from the AY2025 postgraduate schedule (SC S$180.00, PR S$360.00, non-subsidised S$723.76 per credit); 2024 history from the AY2024 schedule (SC S$170.00, PR S$340.00, non-subsidised S$683.43 per credit). Compulsory fees = AY2026 miscellaneous fees of S$49.80 per trimester (SC/PR) or S$77.40 per trimester (international), both incl. 9% GST, at the non-full-time rate SIT applies to postgraduate degrees, x 3 trimesters a year (SIT's postgraduate tuition-fees page, read via a reader proxy on 2026-10-01 because the HTML is bot-protected); the fee schedule PDF itself lists tuition only. History rows carry tuition only; the current miscellaneous fee is applied to them. Second sweep 2026-10-06: AY2024 and AY2025 miscellaneous fees found, so the 2024/2025 rows now carry them (tuition unchanged from the AY2024/AY2025 schedules). Source: SIT's official 'Miscellaneous Fees' table, 'NON FULL-TIME PROGRAMMES' column ('Non full-time programme rates apply to students in the CSM Pathway, Postgraduate degrees (by coursework or by research), and Postgraduate Diploma'): Singapore Citizens and PRs S$45.00 / S$49.05 incl 9% GST, International Students S$70.00 / S$76.30 per trimester. AY2024: undergraduate tuition-fees page Common Crawl captures 2024-08-13 (CC-MAIN-2024-33) and 2024-12-05 (CC-MAIN-2024-51); the CSM tuition-fees page (captures 2024-07-24, 2024-10-03) labels the same S$49.05 / S$76.30 'AY2024 TRIMESTER RATE'. (The postgraduate tuition-fees page itself said 'can be found in the Student Intranet' in its Aug 2024 captures, and carried the table from Jan 2025.) AY2025: Wayback captures of singaporetech.edu.sg/admissions/postgraduate/tuition-fees 20250920083438 and 20251129044316, and of the undergraduate page 20251204083621 and 20260303100759 (all inside AY2025), show the same S$49.05 / S$76.30; the rates changed to S$49.80 / S$77.40 only in the AY2026 capture 20260815015125. Annual = per-trimester rate incl. GST x 3 trimesters: SC/PR 49.05 x 3 = S$147.15; international 76.30 x 3 = S$228.90.",
       "feeHistory": [
-        { "feeYear": 2024, "tier": "citizen", "annualTuition": 5100, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "pr", "annualTuition": 10200, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 20502.9, "annualCompulsoryFees": 228.9, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf" },
-        { "feeYear": 2025, "tier": "citizen", "annualTuition": 5400, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf" },
-        { "feeYear": 2025, "tier": "pr", "annualTuition": 10800, "annualCompulsoryFees": 147.15, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf" },
-        { "feeYear": 2025, "tier": "international", "annualTuition": 21712.8, "annualCompulsoryFees": 228.9, "oneOffFees": 0, "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf" }
+        {
+          "feeYear": 2024,
+          "tier": "citizen",
+          "annualTuition": 5100,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "pr",
+          "annualTuition": 10200,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 20502.9,
+          "annualCompulsoryFees": 228.9,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2024.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "citizen",
+          "annualTuition": 5400,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "pr",
+          "annualTuition": 10800,
+          "annualCompulsoryFees": 147.15,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 21712.8,
+          "annualCompulsoryFees": 228.9,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.singaporetech.edu.sg/sites/default/files/2025-05/SIT_Postgraduate_Tuition%20Fees_AY2025_0.pdf"
+        }
       ]
     }
   ]

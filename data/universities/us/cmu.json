@@ -18,7 +18,7 @@
       "personal": 255.56
     },
     "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "Carnegie Mellon's own budget for on-campus housing, food, books and personal costs over a 9-month year. Excludes travel, tuition, fees and health insurance.",
     "notes": "2026-27 undergraduate cost of attendance, first-years entering fall 2026, resident (on campus); academic year taken as 9 months. Yearly: housing $11,700; food $7,950; transportation allowance $0 for residents (varies by home state; the billed $302 transportation fee is excluded as a fee); personal $2,300 (books, course materials, supplies, equipment $1,000 + miscellaneous personal $1,300). Excludes tuition, fees, loan fees and health insurance."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "CMU's single 2026-27 undergraduate tuition, the same for every major, plus standard yearly fees and the one-off first-year fee.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "CMU's single 2026-27 undergraduate tuition, the same for every major, plus standard yearly fees and the one-off first-year fee.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "CMU's single 2026-27 undergraduate tuition, the same for every major, plus standard yearly fees and the one-off first-year fee.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "CMU's single 2026-27 undergraduate tuition, the same for every major, plus standard yearly fees and the one-off first-year fee.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "CMU's single 2026-27 undergraduate tuition, the same for every major, plus standard yearly fees and the one-off first-year fee.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/graduate/scs.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The 2026-27 master's tuition rate CMU publishes for the college offering the MS in Computer Science, plus standard graduate fees.",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/graduate/cit.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The 2026-27 master's tuition rate CMU publishes for the college offering the MS in Mechanical Engineering, plus standard graduate fees.",
@@ -318,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/graduate/mcs.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The 2026-27 Mellon College of Science master's tuition rate, plus standard graduate fees.",
@@ -358,7 +358,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/graduate/dc.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The 2026-27 master's tuition rate CMU publishes for the college offering the MA in Professional Writing, plus standard graduate fees.",
@@ -398,7 +398,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/graduate/tepper/full-accel-mba.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Tepper's 2026-27 full-time MBA tuition of US$42,093 per semester for two semesters, plus standard graduate fees.",
@@ -438,7 +438,7 @@
         }
       },
       "sourceUrl": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "CMU's single 2026-27 undergraduate tuition, the same for every major, plus standard yearly fees and the one-off first-year fee.",

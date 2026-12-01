@@ -18,7 +18,7 @@
       "personal": 20000
     },
     "sourceUrl": "https://www.u-tokyo.ac.jp/adm/inbound/en/finance-living.html",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "UTokyo's own rent (utilities not included) and food figures, with transport and personal costs from the national survey average for Tokyo, for 12 months a year.",
     "notes": "UTokyo 'Living Expenses' page gives only rent and food: a one-room apartment typically ¥80,000-¥100,000/month (midpoint used; rent only, utilities not included) and food ¥50,000-¥60,000/month (midpoint). Transport and personal are not given by UTokyo, so they are JASSO 2023 Lifestyle Survey of Privately-Financed International Students (table 7-4) Tokyo averages: commuting ¥6,000; personal = hobbies/leisure ¥10,000 + other daily costs ¥10,000 (https://www.studyinjapan.go.jp/ja/_mt/2026/09/re_Seikatsu2023zittai.pdf)."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025 (fixed by entry year), plus the ¥282,000 admission fee; every faculty and programme pays the same.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025 (fixed by entry year), plus the ¥282,000 admission fee; every faculty and programme pays the same.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025, plus the ¥282,000 admission fee; all engineering departments pay the same.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025, plus the ¥282,000 admission fee; the same for every department.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025, plus the ¥282,000 admission fee; the same for every department.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the same for every graduate school (a rise applies only from 2029 entrants).",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the same for every graduate school (a rise applies only from 2029 entrants).",
@@ -318,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the same for every graduate school (a rise applies only from 2029 entrants).",
@@ -358,7 +358,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the same for every graduate school (a rise applies only from 2029 entrants).",
@@ -398,7 +398,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the same for every graduate school (a rise applies only from 2029 entrants).",
@@ -438,7 +438,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025, plus the ¥282,000 admission fee; Law pays the same as every other faculty.",
@@ -485,7 +485,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025, for all six years of Medicine, plus the ¥282,000 admission fee; no medical surcharge.",
@@ -532,7 +532,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the professional Law School (JD) has its own separate rate.",
@@ -579,7 +579,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UTokyo's single undergraduate tuition, ¥642,960/yr for entrants from 2025, plus the ¥282,000 admission fee; Psychology pays the same as every other course.",
@@ -619,7 +619,7 @@
         }
       },
       "sourceUrl": "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UTokyo's standard master's tuition, ¥535,800/yr, plus the ¥282,000 admission fee; the same for every master's course including Psychology.",

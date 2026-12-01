@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$61,500 for the Bachelor of Engineering (Honours), for a full 48-unit year.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-information-technology",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$63,000 for the Master of Information Technology.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year fee (A$62,000) for this 1.5-year degree. The final half year is costed at A$68,000 a year so the whole degree totals the page's A$96,000.",
@@ -170,16 +170,16 @@
       "field": "law",
       "name": "Bachelor of Laws (combined degree, e.g. Bachelor of Arts / Bachelor of Laws)",
       "durationYears": 5,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 52500,
+          "annualTuition": 56880,
           "annualCompulsoryFees": 372,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/student/managing-your-studies/fees/international",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Year 1 uses UNSW's A$52,500 indicative first-year fee for Arts/Law (mostly Arts courses); years 2-5 use the law rate of A$1,185 per unit x 48 units, about A$56,880.",
@@ -214,6 +214,14 @@
               "annualTuition": 53760
             }
           ]
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 52500,
+          "annualCompulsoryFees": 372,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.unsw.edu.au/student/managing-your-studies/fees/international"
         }
       ],
       "laterYears": [
@@ -244,7 +252,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/juris-doctor",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$60,500 for the Juris Doctor (A$193,500 in total over 3 years).",
@@ -291,7 +299,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medical-studies-doctor-of-medicine",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year fee of A$95,500 for Medicine; later years grow at UNSW's yearly rise, close to its quoted A$647,000 total for 6 years.",
@@ -338,7 +346,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-computer-science",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$61,000 for the Bachelor of Computer Science (A$192,500 in total over 3 years).",
@@ -378,7 +386,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$56,500 for the Bachelor of Commerce as a whole (A$180,500 total over 3 years); no per-major fee is used.",
@@ -418,7 +426,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-science",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$61,000 for the Bachelor of Science as a whole (A$194,000 total over 3 years).",
@@ -458,7 +466,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$51,000 for the Bachelor of Arts as a whole (A$160,000 total over 3 years).",
@@ -498,7 +506,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-engineering",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$61,000 for the Master of Engineering (A$127,000 total over 2 years).",
@@ -538,7 +546,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-data-science-and-decisions",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$62,000 for the Master of Data Science and Decisions (A$128,000 total over 2 years).",
@@ -578,7 +586,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-international-relations",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$47,000 for the Master of International Relations (A$98,500 total over 2 years).",
@@ -618,7 +626,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-psychology-honours",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year fee of A$61,000 for the 4-year Bachelor of Psychology (Honours); the 3-year Psychological Science degree is A$58,500.",
@@ -658,7 +666,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-psychology-clinical",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year international fee of A$58,500 for the Master of Psychology (Clinical) (A$122,000 total over 2 years).",
@@ -698,7 +706,7 @@
         }
       },
       "sourceUrl": "https://www.unsw.edu.au/study/postgraduate/master-of-professional-accounting",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UNSW's 2026 indicative first-year fee (A$62,000) for this 1.5-year degree. The final half year is costed at A$68,000 a year so the whole degree totals the page's A$96,000.",

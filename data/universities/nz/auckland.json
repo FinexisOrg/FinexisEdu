@@ -29,16 +29,16 @@
       "field": "arts",
       "name": "Bachelor of Arts",
       "durationYears": 3,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 48133,
+          "annualTuition": 51020,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-arts-ba.html",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Top of Auckland's 2026 BA range of NZ$40,225-48,133 a year; standard arts courses cost less, performance and science-based courses cost this much.",
@@ -59,6 +59,14 @@
           "annualTuition": 45841,
           "annualCompulsoryFees": 1108.8,
           "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-arts-ba.html"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 48133,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-arts-ba.html"
         }
       ]
     },
@@ -76,7 +84,7 @@
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/assets/study/international-students/agent-resources/publications/Programme-List-2026-WEB.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 estimated LLB fee of NZ$47,218 a year (8 law courses at NZ$5,902.20); year 1 mixes in another degree's courses and may be up to about 9% lower.",
@@ -121,7 +129,7 @@
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/assets/study/fees-and-money-matters/tuition-fees/fees-by-faculty/2026-fees/2026-Fees-Law-International.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 rate for 120 points of master's-level law courses, NZ$48,595 (8 x NZ$6,074.40), for the one-year LLM.",
@@ -166,7 +174,7 @@
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/assets/study/international-students/agent-resources/publications/Programme-List-2026-WEB.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Year 1 uses Auckland's 2026 estimated fee of NZ$42,818 for the shared first year; years 2-6 use the medical programme rate of about NZ$86,561 a year (year 3 about NZ$75,740).",
@@ -216,16 +224,16 @@
       "field": "business",
       "name": "Bachelor of Commerce",
       "durationYears": 3,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 48133,
+          "annualTuition": 51020,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-commerce-bcom.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 indicative fee of NZ$48,133 for a 120-point BCom year (8 business courses at NZ$6,016.65), the same for all majors as standard business courses.",
@@ -247,6 +255,14 @@
           "annualCompulsoryFees": 1065.6,
           "oneOffFees": 0,
           "sourceUrl": "https://www.auckland.ac.nz/assets/study/fees-and-money-matters/tuition-fees/fees-by-faculty/2024fees/Website_Fees_B&E_International.pdf"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 48133,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-commerce-bcom.html"
         }
       ]
     },
@@ -255,16 +271,16 @@
       "field": "engineering",
       "name": "Bachelor of Engineering (Honours)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 58009,
+          "annualTuition": 60910,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 indicative fee of NZ$58,009 for a 120-point first year of the BE (Honours) (8 engineering courses at NZ$7,251.15).",
@@ -285,6 +301,14 @@
           "annualTuition": 55246.8,
           "annualCompulsoryFees": 1108.8,
           "sourceUrl": "https://www.auckland.ac.nz/assets/study/fees-and-money-matters/tuition-fees/fees-by-faculty/2025-fees/Website_Fees_Engineering_International.pdf"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 58009,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html"
         }
       ]
     },
@@ -293,16 +317,16 @@
       "field": "sciences",
       "name": "Bachelor of Science",
       "durationYears": 3,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 58009,
+          "annualTuition": 60910,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Top of Auckland's 2026 BSc range of NZ$47,221-58,009 a year; standard science courses cost less, laboratory-heavy majors cost up to this. Computer Science is the same degree.",
@@ -323,6 +347,14 @@
           "annualTuition": 55247,
           "annualCompulsoryFees": 1108.8,
           "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 58009,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html"
         }
       ]
     },
@@ -331,16 +363,16 @@
       "field": "arts",
       "name": "Master of Arts",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 55484,
+          "annualTuition": 58258,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-arts-ma.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Top of Auckland's 2026 MA range of NZ$43,674-55,484 a year across all subjects; standard arts subjects cost about NZ$44,970.",
@@ -361,6 +393,14 @@
           "annualTuition": 52842,
           "annualCompulsoryFees": 1108.8,
           "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-arts-ma.html"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 55484,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-arts-ma.html"
         }
       ]
     },
@@ -378,7 +418,7 @@
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/assets/study/fees-and-money-matters/tuition-fees/fees-by-faculty/2026-fees/2026-Fees-BE-International.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 MBA course rate (NZ$7,536 per 15 points) for 120 points a year, NZ$60,288; the 18-month MBA totals about NZ$90,432.",
@@ -408,16 +448,16 @@
       "field": "computing",
       "name": "Master of Information Technology",
       "durationYears": 1.5,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 55214,
+          "annualTuition": 57974,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-information-technology-minfotech.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 indicative international fee of NZ$55,214 per year for the 1.5-year Master of Information Technology, from its programme page.",
@@ -440,6 +480,14 @@
           "annualCompulsoryFees": 1108.8,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20250209144743/https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-information-technology-minfotech.html"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 55214,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-information-technology-minfotech.html"
         }
       ]
     },
@@ -448,16 +496,16 @@
       "field": "engineering",
       "name": "Master of Engineering Studies",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 55484,
+          "annualTuition": 58258,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-engineering-studies-mengst.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 indicative fee of NZ$55,484 for the one-year Master of Engineering Studies (8 master's-level engineering courses).",
@@ -478,6 +526,14 @@
           "annualTuition": 52842,
           "annualCompulsoryFees": 1108.8,
           "sourceUrl": "https://www.auckland.ac.nz/assets/study/fees-and-money-matters/tuition-fees/fees-by-faculty/2025-fees/Website_Fees_Engineering_International.pdf"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 55484,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-engineering-studies-mengst.html"
         }
       ]
     },
@@ -486,16 +542,16 @@
       "field": "sciences",
       "name": "Master of Science",
       "durationYears": 2,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 55484,
+          "annualTuition": 58258,
           "annualCompulsoryFees": 1132.8,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Auckland's 2026 indicative fee of NZ$55,484 a year for the 2-year Master of Science (8 master's-level science courses a year).",
@@ -516,6 +572,14 @@
           "annualTuition": 52842,
           "annualCompulsoryFees": 1108.8,
           "sourceUrl": "https://www.auckland.ac.nz/assets/study/fees-and-money-matters/tuition-fees/fees-by-faculty/2025-fees/Website_Fees_Science_International.pdf"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 55484,
+          "annualCompulsoryFees": 1132.8,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html"
         }
       ]
     },

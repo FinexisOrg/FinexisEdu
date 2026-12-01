@@ -18,7 +18,7 @@
       "personal": 0
     },
     "sourceUrl": "https://www.lse.ac.uk/student-life/london-life/london-on-a-budget",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The university's own single estimate for all living costs, including rent, food, travel, study and personal expenses, for a 9-month academic year.",
     "notes": "LSE publishes a single all-in estimate: 'students should allow £1,550 per month for all living expenses, including accommodation, travel, food, laundry, study costs, and other personal expenses'. It is not itemised, so the whole amount is recorded under housing (food, transport and personal are included in it, not additional). The same page indicates food alone at £150-£300 a month and private housing from about £650 a month. 9 months = the undergraduate academic year (October-June); the visa maintenance requirement also counts 9 months."
@@ -31,10 +31,14 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 32100, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 32100,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The £32,100 overseas fee for BSc Data Science in LSE's 2026/27 Table of Fees, fixed for the degree; used as LSE has no computer science degree.",
@@ -42,8 +46,18 @@
       "summary": "Annual tuition for international students, fixed for the whole degree at the rate in your first year. Covers registration, exams and Students' Union membership; no separate compulsory fees.",
       "notes": "Overseas fee for 2026/27 new entrants from LSE's Table of Fees 2026/27. LSE fixes overseas undergraduate fees at the year-of-entry level for the whole programme. The tuition fee covers registration, examination and Students' Union membership; no separate compulsory fees. LSE has no computer science degree; Data Science is the closest programme. History: 2025/26 Table of Fees (£29,200) and 2024/25 Table of Fees (£27,192).",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 29200, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 27192, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 29200,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 27192,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -53,10 +67,14 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 35700, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 35700,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The overseas fee for the BSc Management in LSE's official 2026/27 Table of Fees: £35,700 a year.",
@@ -64,8 +82,18 @@
       "summary": "Annual tuition for international students, fixed for the whole degree at the rate in your first year. Covers registration, exams and Students' Union membership; no separate compulsory fees.",
       "notes": "Overseas fee for 2026/27 new entrants from LSE's Table of Fees 2026/27; fixed at the year-of-entry level for the whole programme. No separate compulsory fees. History: 2025/26 Table of Fees (£34,000) and 2024/25 Table of Fees (£27,192).",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 34000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 27192, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 34000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 27192,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -75,10 +103,14 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 35700, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 35700,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The overseas fee for the BSc Mathematics and Economics in LSE's official 2026/27 Table of Fees: £35,700 a year.",
@@ -86,8 +118,18 @@
       "summary": "Annual tuition for international students, fixed for the whole degree at the rate in your first year. Covers registration, exams and Students' Union membership; no separate compulsory fees.",
       "notes": "Overseas fee for 2026/27 new entrants from LSE's Table of Fees 2026/27; fixed at the year-of-entry level for the whole programme. No separate compulsory fees. LSE offers no physics or biology; mathematics is its science programme. History: 2025/26 Table of Fees (£34,000) and 2024/25 Table of Fees (£27,192).",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 34000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 27192, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 34000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 27192,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -97,10 +139,14 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 39900, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 39900,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The overseas fee for the BSc Economics in LSE's official 2026/27 Table of Fees: £39,900 a year.",
@@ -108,8 +154,18 @@
       "summary": "Annual tuition for international students, fixed for the whole degree at the rate in your first year. Covers registration, exams and Students' Union membership; no separate compulsory fees.",
       "notes": "Overseas fee for 2026/27 new entrants from LSE's Table of Fees 2026/27; fixed at the year-of-entry level for the whole programme. No separate compulsory fees. History: 2025/26 Table of Fees (£34,000) and 2024/25 Table of Fees (£28,176).",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 34000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 28176, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 34000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 28176,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -119,10 +175,14 @@
       "durationYears": 1,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 39900, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 39900,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The overseas fee for the MSc Data Science in LSE's official 2026/27 Table of Fees: £39,900 a year.",
@@ -130,8 +190,18 @@
       "summary": "Tuition for the one-year programme for international students, the same as for UK students. No separate compulsory fees.",
       "notes": "Full-time overseas fee for 2026/27 from LSE's Table of Fees 2026/27 (same as the Home fee). One-year programme; LSE says fees normally rise each year. No separate compulsory fees. History: 2025/26 (£38,000) and 2024/25 (£36,168) Tables of Fees.",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 38000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 36168, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 38000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 36168,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -141,10 +211,14 @@
       "durationYears": 1,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 42900, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 42900,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The overseas fee for the MSc Management (12-Month Programme) in LSE's official 2026/27 Table of Fees: £42,900 a year.",
@@ -152,8 +226,18 @@
       "summary": "Tuition for the one-year programme for international students, the same as for UK students. Includes the compulsory international study trip. No separate compulsory fees.",
       "notes": "Full-time overseas fee for 2026/27 from LSE's Table of Fees 2026/27 (same as the Home fee); includes the compulsory international study trip. One-year programme; LSE says fees normally rise each year. No separate compulsory fees. History: 2025/26 (£41,000) and 2024/25 (£38,472) Tables of Fees.",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 41000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 38472, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 41000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 38472,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -163,10 +247,14 @@
       "durationYears": 1,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 30400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 30400,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The £30,400 overseas fee in LSE's 2026/27 Table of Fees for MSc Statistics (all streams except Financial Statistics, which cost £39,900).",
@@ -174,8 +262,18 @@
       "summary": "Tuition for the one-year programme for international students. The Financial Statistics streams cost more. No separate compulsory fees.",
       "notes": "Full-time overseas fee for 2026/27 from LSE's Table of Fees 2026/27 (Home fee £18,300). Financial Statistics streams cost more (£39,900). One-year programme; LSE says fees normally rise each year. No separate compulsory fees. History: 2025/26 (£28,900, 'all streams except Financial Statistics') and 2024/25 (£27,480) Tables of Fees.",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 28900, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 27480, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 28900,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 27480,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -185,10 +283,14 @@
       "durationYears": 1,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 41000, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 41000,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The £41,000 overseas fee for the one-year MSc Economics in LSE's 2026/27 Table of Fees (the two-year version is listed separately).",
@@ -196,8 +298,18 @@
       "summary": "Tuition for the one-year programme for international students, the same as for UK students. No separate compulsory fees.",
       "notes": "Full-time overseas fee for the one-year MSc Economics for 2026/27 from LSE's Table of Fees 2026/27 (same as the Home fee; the two-year MSc Economics is listed separately at £39,900 + £43,100). LSE says fees normally rise each year. No separate compulsory fees. History: 2025/26 (£39,000) and 2024/25 (£36,480) Tables of Fees.",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 39000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 36480, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 39000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 36480,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -207,10 +319,14 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 35700, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 35700,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The overseas fee for the LLB Bachelor of Laws in LSE's official 2026/27 Table of Fees: £35,700 a year.",
@@ -218,8 +334,18 @@
       "summary": "Annual tuition for international students, fixed for the whole degree at the rate in your first year. Covers registration, exams and Students' Union membership; no separate compulsory fees.",
       "notes": "Overseas fee for 2026/27 new entrants from LSE's Table of Fees 2026/27 ('LLB in Laws' row; Home £9,790); fixed at the year-of-entry level for the whole programme. No separate compulsory fees. History: 2025/26 Table of Fees (£34,000) and 2024/25 Table of Fees (£28,176).",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 34000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 28176, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 34000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 28176,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ],
       "sgRecognition": {
         "body": "SILE",
@@ -236,10 +362,14 @@
       "durationYears": 1,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 39900, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 39900,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The overseas fee for the LLM Master of Laws in LSE's official 2026/27 Table of Fees: £39,900 a year.",
@@ -247,8 +377,18 @@
       "summary": "Full-time tuition for the one-year programme for international students. No separate compulsory fees.",
       "notes": "Full-time overseas fee for 2026/27 from LSE's Table of Fees 2026/27 ('Master of Laws' row; Home £24,500; part-time £19,950 a year). One-year programme; LSE says fees normally rise each year. No separate compulsory fees. History: 2025/26 (£38,000) and 2024/25 (£36,168) Tables of Fees, where the row is labelled 'LLM'.",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 38000, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 36168, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 38000,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 36168,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ],
       "sgRecognition": {
         "body": "SILE",
@@ -265,10 +405,14 @@
       "durationYears": 3,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 30700, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 30700,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The overseas fee for the BSc Psychological and Behavioural Science in LSE's official 2026/27 Table of Fees: £30,700 a year.",
@@ -276,8 +420,22 @@
       "summary": "Annual tuition for international students, fixed for the whole degree at the rate in your first year. Covers registration, exams and Students' Union membership; no separate compulsory fees.",
       "notes": "Overseas fee for 2026/27 new entrants from LSE's Table of Fees 2026/27 ('BSc in Psychological and Behavioural Science', Home GBP 9,790, Overseas GBP 30,700); fixed at the year-of-entry level for the whole programme. Three-year degree run by the Department of Psychological and Behavioural Science. No separate compulsory fees. History: 2025/26 Table of Fees (GBP 29,200) and 2024/25 Table of Fees (GBP 26,184), same row.",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 29200, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 26184, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 29200,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 26184,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -287,10 +445,14 @@
       "durationYears": 1,
       "feeYear": 2026,
       "fees": {
-        "international": { "annualTuition": 30400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "international": {
+          "annualTuition": 30400,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0
+        }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The £30,400 overseas fee for MSc Social and Cultural Psychology in LSE's 2026/27 table; LSE's other psychology MScs cost £30,400–32,500.",
@@ -298,8 +460,22 @@
       "summary": "Tuition for the one-year programme for international students. No separate compulsory fees.",
       "notes": "Full-time overseas fee for 2026/27 from LSE's Table of Fees 2026/27 ('MSc in Social and Cultural Psychology', Home GBP 18,300, Overseas GBP 30,400; part-time GBP 15,200 a year). One-year taught MSc in the Department of Psychological and Behavioural Science, chosen as the department's long-running general psychology MSc (other options in the same table: Organisational and Social Psychology GBP 32,500, Societal and Environmental Psychology GBP 30,400, Behavioural Science GBP 30,400). LSE says fees normally rise each year. No separate compulsory fees. History: 2025/26 (GBP 28,900) and 2024/25 (GBP 27,480) Tables of Fees, same row (full-time Overseas column).",
       "feeHistory": [
-        { "feeYear": 2025, "tier": "international", "annualTuition": 28900, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 27480, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf" }
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 28900,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2025-26-Oct25.pdf"
+        },
+        {
+          "feeYear": 2024,
+          "tier": "international",
+          "annualTuition": 27480,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-fees-2024-25-03Jul24Updated.pdf"
+        }
       ]
     },
     {
@@ -316,7 +492,7 @@
         }
       },
       "sourceUrl": "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-2026-27-and-PGR-structure-combined-28Nov2025.pdf",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "LSE's Table of Fees 2026/27 overseas rate (GBP 35,700) for BSc Accounting and Finance, fixed at the year-of-entry level for the whole degree. The lower Home rate of GBP 9,790 does not apply to international students.",

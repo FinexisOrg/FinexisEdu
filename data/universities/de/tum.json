@@ -18,7 +18,7 @@
       "personal": 50
     },
     "sourceUrl": "https://www.gs.tum.de/en/gs/welcome-office/living-in-the-munich-metropolitan-region/cost-of-living/",
-    "lastVerified": "2026-10-15",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The university's own minimum estimate of rent, food, transport and phone costs in Munich for 12 months a year. Excludes health insurance.",
     "notes": "TUM Graduate School 'Cost of Living in Munich' (status October 2024), one-person household minimums: rent for shared living or studio incl. utilities at least EUR 800 (800-1,200); food at least EUR 300; local public transit EUR 29 (student ticket; 49 for the regular Deutschlandticket); personal = telecommunication/phone/internet/broadcasting fee EUR 50-60 (lower bound used). Health insurance (90-150) excluded. TUM's overall estimate: at least EUR 1,300 a month. Fix 2026-10-15: re-read https://www.gs.tum.de/en/gs/welcome-office/living-in-the-munich-metropolitan-region/cost-of-living/ on 2026-10-15; the TUM Graduate School 'Cost of living in Munich' page still carries 'Status of information on this website: October 2024' with the same one-person minimums (rent at least EUR 800, food at least 300, local transit 29, phone/internet 50-60; health insurance 90-150 excluded), so the lines and year are unchanged."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-bachelor-of-science-bsc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Informatics B.Sc. rate is EUR 3,000 per semester x 2 (range EUR 2,000-3,000 for the bachelor's here), plus the EUR 97 student services fee.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-bachelor-of-science-bsc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Management and Technology (TUM-BWL) B.Sc. rate is EUR 2,000 per semester x 2 (range EUR 2,000-3,000 for the bachelor's here), plus the EUR 97 student services fee.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-bachelor-of-science-bsc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Mechanical Engineering B.Sc. rate is EUR 3,000 per semester x 2 (range EUR 2,000-3,000 for the bachelor's here), plus the EUR 97 student services fee.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/physics-bachelor-of-science-bsc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Physics B.Sc. rate is EUR 3,000 per semester x 2 (range EUR 2,000-3,000 for the bachelor's here), plus the EUR 97 student services fee.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Informatics M.Sc. rate is EUR 6,000 per semester x 2 (range EUR 4,000-6,000 for the master's here), plus the EUR 97 student services fee.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/management-and-technology-tum-bwl-master-of-science-msc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Management and Technology (TUM-BWL) M.Sc. rate is EUR 4,000 per semester x 2 (range EUR 4,000-6,000 for the master's here), plus the EUR 97 student services fee.",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-master-of-science-msc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Mechanical Engineering M.Sc. rate is EUR 6,000 per semester x 2 (range EUR 4,000-6,000 for the master's here), plus the EUR 97 student services fee.",
@@ -318,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-master-of-science-msc",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "TUM sets a non-EU fee for each programme; this Mathematics M.Sc. rate is EUR 6,000 per semester x 2 (range EUR 4,000-6,000 for the master's here), plus the EUR 97 student services fee.",
@@ -358,7 +358,7 @@
         }
       },
       "sourceUrl": "https://www.tum.de/en/studies/degree-programs/detail/medicine-clinical-work-staatsexamen",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "State-exam medicine is exempt from TUM's non-EU tuition, so the figure is only the EUR 97 per semester student services fee x 2.",

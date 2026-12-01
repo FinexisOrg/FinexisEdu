@@ -18,7 +18,7 @@
       "personal": 27000
     },
     "sourceUrl": "https://www.sfc.keio.ac.jp/en/studentlife/housing.html",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "Keio's own sample monthly budget for an international student off campus near its Shonan Fujisawa campus, 12 months a year. Excludes insurance; central Tokyo campuses likely cost more.",
     "notes": "Keio SFC (Shonan Fujisawa Campus) housing page, 'Off-campus Housing Example (per month)' for international students, total ¥145,000: housing = rent ¥60,000 + utilities/internet ¥15,000; food ¥30,000; transport ¥10,000; personal = phone ¥5,000 + books ¥5,000 + hobbies ¥7,000 + others ¥10,000. Insurance ¥3,000 excluded. The page is undated (read 2026-09-30) and says students should budget about ¥120,000-150,000 a month; Mita/Yagami campuses in central Tokyo are likely dearer."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year fee row for the Faculty of Science and Technology: ¥1,440,000 tuition plus ¥453,350 registration/facilities/lab fees and a ¥200,000 admission fee; one row for all its departments.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year row for the SFC faculties (shared with Policy Management): ¥1,170,000 tuition plus ¥411,350 other yearly fees and a ¥200,000 admission fee.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year Faculty of Economics row (PEARL pays the same): ¥990,000 tuition plus ¥318,350 other yearly fees and a ¥200,000 admission fee.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year Faculty of Science and Technology row, the same for science and engineering departments: ¥1,440,000 tuition plus ¥453,350 other fees and ¥200,000 admission.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year Faculty of Letters row, the same for every major: ¥990,000 tuition plus ¥313,350 other yearly fees and a ¥200,000 admission fee.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/92446f38dc587a176fbe87b824d23c53619077cbfe934c78a675c4d4d0e0205c",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 master's fee row for the Graduate School of Science and Technology (2026 entrants): ¥1,160,000 tuition plus ¥72,600 registration and other fees; no admission fee.",
@@ -278,7 +278,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/92446f38dc587a176fbe87b824d23c53619077cbfe934c78a675c4d4d0e0205c",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 master's fee row for the Graduate School of Media and Governance (2026 entrants): ¥1,570,000 tuition plus ¥80,600 registration and other fees.",
@@ -318,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/92446f38dc587a176fbe87b824d23c53619077cbfe934c78a675c4d4d0e0205c",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 master's fee row for the Keio Business School MBA (2026 entrants): ¥2,150,000 tuition plus ¥77,600 registration and other fees.",
@@ -358,7 +358,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/92446f38dc587a176fbe87b824d23c53619077cbfe934c78a675c4d4d0e0205c",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 master's fee row for the Graduate School of Science and Technology (2026 entrants), the same for every major: ¥1,160,000 tuition plus ¥72,600 other fees.",
@@ -398,7 +398,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/92446f38dc587a176fbe87b824d23c53619077cbfe934c78a675c4d4d0e0205c",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 master's fee row for the Graduate School of Letters (2026 entrants): ¥1,070,000 tuition plus ¥76,700 registration and other fees.",
@@ -438,7 +438,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year Faculty of Law row (law and political science pay the same): ¥990,000 tuition plus ¥323,350 other yearly fees and a ¥200,000 admission fee.",
@@ -485,7 +485,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio's AY2026 first-year School of Medicine row: ¥3,040,000 tuition plus ¥713,350 facilities/lab and other fees and a ¥200,000 admission fee.",
@@ -532,7 +532,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/cfc02e52473045add5d32f128738db9eee08d2846146b15b5aa275b5c7a97efb",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Keio Law School's AY2026 fee row for 2026 entrants: ¥1,220,000 tuition plus ¥550,600 registration/facilities fees and a ¥100,000 admission fee.",
@@ -579,7 +579,7 @@
         }
       },
       "sourceUrl": "https://www.keio.ac.jp/files/74725a53d22ba2b1b26d1889f8567d82404785eb0003ebc298aa8ae44022f822",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Psychology students pay Keio's AY2026 Faculty of Letters first-year row: ¥990,000 tuition plus ¥313,350 other yearly fees and a ¥200,000 admission fee.",

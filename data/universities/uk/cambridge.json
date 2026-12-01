@@ -18,7 +18,7 @@
       "personal": 195
     },
     "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/fees-and-finance/living-costs",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The university's own estimate of rent, food, personal, social and study costs for a 9-month academic year. Transport is not counted, as most students walk or cycle.",
     "notes": "Cambridge 'Living costs' indicative monthly costs for 2027-28 (latest published; includes projected inflation): accommodation £880, food £255, personal items £75, social activities £85, study costs £10, miscellaneous £25; total £1,330/month, £11,970 for 9 months (£15,960 for 12). Personal = personal items + social + study + miscellaneous. Transport is not itemised (Cambridge says most students walk or cycle), so 0."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.jbs.cam.ac.uk/masters-degrees/mba/fees-funding/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Judge Business School's published £86,250 fee for the one-year Cambridge MBA (2027 entry), the same for UK and international students.",
@@ -82,7 +82,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for BA Law (£30,798 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",
@@ -134,7 +134,7 @@
         }
       },
       "sourceUrl": "https://2027.gaobase.admin.cam.ac.uk/api/courses/LWLWLLLL/financial_tracker.html?fee_status=O&children=0",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's official overseas fee for the Master of Law (LLM) starting October 2027: £48,252 for the course, College fee included.",
@@ -187,7 +187,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for Medicine (£70,554 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",
@@ -239,7 +239,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for BA Economics (£30,798 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",
@@ -284,7 +284,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for BA Computer Science (£46,872 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",
@@ -329,7 +329,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for MEng Engineering (£46,872 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",
@@ -374,7 +374,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for BA Natural Sciences (£46,872 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",
@@ -419,7 +419,7 @@
         }
       },
       "sourceUrl": "https://2027.gaobase.admin.cam.ac.uk/api/courses/ECECMPMEC/financial_tracker.html?fee_status=O&children=0",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's official overseas fee for the MPhil in Economics starting October 2027: £46,128 for the course, College fee included.",
@@ -465,7 +465,7 @@
         }
       },
       "sourceUrl": "https://2027.gaobase.admin.cam.ac.uk/api/courses/CSCSMPACS/financial_tracker.html?fee_status=O&children=0",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's official overseas fee for the MPhil in Advanced Computer Science starting October 2027: £51,084 for the course, College fee included.",
@@ -511,7 +511,7 @@
         }
       },
       "sourceUrl": "https://2027.gaobase.admin.cam.ac.uk/api/courses/EGEGMPMSL/financial_tracker.html?fee_status=O&children=0",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's official overseas fee for the MPhil in Machine Learning and Machine Intelligence starting October 2027: £51,084 for the course, College fee included.",
@@ -557,7 +557,7 @@
         }
       },
       "sourceUrl": "https://2027.gaobase.admin.cam.ac.uk/api/courses/PCPHASPHY/financial_tracker.html?fee_status=O&children=0",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's official overseas fee for the taught MASt in Physics (Part III) starting October 2027: £39,162, College fee included; used because the Physics MPhil is research-only.",
@@ -603,7 +603,7 @@
         }
       },
       "sourceUrl": "https://www.undergraduate.study.cam.ac.uk/sites/default/files/2026-09/undergraduate_tuition_fees_2027-28.pdf",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Cambridge's 2027-28 international tuition for BA Psychological and Behavioural Sciences (£46,872 a year) plus the highest College fee, £15,950, the top of the £12,500–£15,950 range across Colleges.",

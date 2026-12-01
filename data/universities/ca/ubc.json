@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international Arts rate (C$1,717.68/credit) times 30 credits, a full-time year, plus student fees; rises for new students are capped at 3% a year.",
@@ -78,7 +78,7 @@
         }
       },
       "sourceUrl": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international Science rate (C$1,769.40/credit) times 30 credits, a full-time year, plus student fees; rises for new students are capped at 3% a year.",
@@ -118,7 +118,7 @@
         }
       },
       "sourceUrl": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international Science (which Computer Science pays) rate (C$1,769.40/credit) times 30 credits, a full-time year, plus student fees; rises for new students are capped at 3% a year.",
@@ -158,7 +158,7 @@
         }
       },
       "sourceUrl": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international Engineering rate (C$1,789.18/credit) times 37 (the first-year load) credits, a full-time year, plus student fees; rises for new students are capped at 3% a year.",
@@ -198,7 +198,7 @@
         }
       },
       "sourceUrl": "https://students.ubc.ca/finances/tuition-fees/undergraduate-tuition-fees/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international Sauder Commerce rate (C$2,222.61/credit) times 30 credits, a full-time year, plus student fees; rises for new students are capped at 3% a year.",
@@ -238,7 +238,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/undergraduate",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international JD rate (C$1,520.25/credit) times the 32-credit first-year load; years 2-3 are 30 credits.",
@@ -291,7 +291,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/graduate/masters",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international fee for the 12-month MA in Economics: three instalments of C$10,797.91.",
@@ -331,7 +331,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/graduate/masters",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UBC Sauder's 2026-27 international MBA total (four instalments of C$27,105.19 = C$108,421) divided by the 16-month (1.33-year) length, plus one-off society and building fees.",
@@ -371,7 +371,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/graduate/masters",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "UBC's 2026-27 international fee for the 10-month Master of Data Science: three instalments of C$19,922.64 (C$59,768).",
@@ -411,7 +411,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/graduate/masters",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international full-time MEng rate: three instalments of C$9,139.78 a year.",
@@ -451,7 +451,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/graduate/masters",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 standard international master's fee (C$3,360.55 per instalment, three a year), which applies to all standard MSc/MA programmes.",
@@ -531,7 +531,7 @@
         }
       },
       "sourceUrl": "https://vancouver.calendar.ubc.ca/fees/tuition-fees/graduate/masters",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "UBC's 2026-27 international fee for the on-campus MEd in Counselling Psychology: three instalments of C$5,905.24 a year, charged each year (about 2 years).",

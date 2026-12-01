@@ -18,7 +18,7 @@
       "personal": 331
     },
     "sourceUrl": "https://www.imperial.ac.uk/study/fees-and-funding/living-costs/",
-    "lastVerified": "2026-09-23",
+    "lastVerified": "2026-12-01",
     "sourceType": "official",
     "summary": "The university's own estimate of rent, food, local transport and personal costs in London for a 9-month academic year. Excludes tuition, study materials, flights and insurance.",
     "notes": "Imperial 'Likely costs for living in London - 2026', monthly column. Housing = midpoint of College-run £1,084 and private-sector £1,156/month (9 months: £9,753 / £10,403). Food £286/month (£2,577 for 9 months), travel zones 1-2 £120 (£1,079), personal and leisure £331 (£2,982). Total £1,821-£1,893/month, £16,392-£17,042 for 9 months. Excludes tuition, study materials, flights and insurance."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-engineering/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee for the MEng Mechanical Engineering for students entering in 2026: £45,500 a year (later years rise with inflation).",
@@ -74,7 +74,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-engineering/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee for the MEng Computing for students entering in 2026: £45,500 a year (later years rise with inflation).",
@@ -110,7 +110,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-natural-sciences/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee for the BSc Physics for students entering in 2026: £45,500 a year (later years rise with inflation).",
@@ -146,7 +146,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/imperial-business-school/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee for the BSc Economics, Finance and Data Science for students entering in 2026: £42,700 a year (later years rise with inflation).",
@@ -182,7 +182,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/postgraduate-tuition-fees/2026-27/taught-postgraduate-programmes/faculty-of-engineering/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee of £45,000 for the one-year MSc Advanced Mechanical Engineering, 2026 entry.",
@@ -218,7 +218,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/postgraduate-tuition-fees/2026-27/taught-postgraduate-programmes/faculty-of-engineering/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee of £46,000 for the one-year MSc Computing, 2026 entry.",
@@ -254,7 +254,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/postgraduate-tuition-fees/2026-27/taught-postgraduate-programmes/faculty-of-natural-sciences/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee of £39,900 for the one-year MSc Statistics, 2026 entry.",
@@ -290,7 +290,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/postgraduate-tuition-fees/2026-27/taught-postgraduate-programmes/imperial-business-school/",
-      "lastVerified": "2026-09-23",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-27 faculty fee table: overseas fee of £47,000 for the one-year MSc Business Analytics, 2026 entry.",
@@ -326,7 +326,7 @@
         }
       },
       "sourceUrl": "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/faculty-of-medicine/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-01",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Imperial's 2026-entry overseas Medicine fee of £58,600 a year, one rate for both non-clinical and clinical years.",
