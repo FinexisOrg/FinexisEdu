@@ -181,22 +181,27 @@ sources:
     country: sg
     url: https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/uofa_master-of-business-administration
     parser: html
+    # Per-credit fees for the 2027 intake (January 2027 start, recorded as fee year 2026) times the
+    # 45 credits the page requires; a one-year programme, so the total is the annual fee.
     targets:
     - level: master
       field: business
       programme: Master of Business Administration
       tier: citizen
-      pattern: 2026.{0,235}?Fees \(incl\. GST\)\* S\$([\d,.\' ]*\d)
+      pattern: 'Programme Fees \(2027 intake onwards\) Local students: S\$([\d,.]+) / International students: S\$[\d,.]+ per credit'
+      multiplier: 45
     - level: master
       field: business
       programme: Master of Business Administration
       tier: pr
-      pattern: 2026.{0,235}?Fees \(incl\. GST\)\* S\$([\d,.\' ]*\d)
+      pattern: 'Programme Fees \(2027 intake onwards\) Local students: S\$([\d,.]+) / International students: S\$[\d,.]+ per credit'
+      multiplier: 45
     - level: master
       field: business
       programme: Master of Business Administration
       tier: international
-      pattern: 2026.{0,268}?\(Singaporean \& PR\) / S\$([\d,.\' ]*\d)
+      pattern: 'Programme Fees \(2027 intake onwards\) Local students: S\$[\d,.]+ / International students: S\$([\d,.]+) per credit'
+      multiplier: 45
   # Scraped from 2026-11 (was worked out by hand from this page; the multiplier repeats that sum). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: sim
@@ -883,25 +888,27 @@ sources:
     country: sg
     url: https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/uofa_bachelor-of-commerce
     parser: html
+    # Per-credit fees for the 2027 intake (January 2027 start, recorded as fee year 2026) times the
+    # 78 credits the page states, over 2 years: 39 credits a year.
     targets:
     - level: bachelor
       field: business
       programme: Bachelor of Commerce (Top-up)
       tier: citizen
-      pattern: 2026.{0,235}?Fees \(incl\. GST\)\* S\$([\d,.\' ]*\d)
-      multiplier: 0.5
+      pattern: 'Programme Fees \(2027 intake onwards\) Local students: S\$([\d,.]+) / International students: S\$[\d,.]+ per credit'
+      multiplier: 39
     - level: bachelor
       field: business
       programme: Bachelor of Commerce (Top-up)
       tier: pr
-      pattern: 2026.{0,235}?Fees \(incl\. GST\)\* S\$([\d,.\' ]*\d)
-      multiplier: 0.5
+      pattern: 'Programme Fees \(2027 intake onwards\) Local students: S\$([\d,.]+) / International students: S\$[\d,.]+ per credit'
+      multiplier: 39
     - level: bachelor
       field: business
       programme: Bachelor of Commerce (Top-up)
       tier: international
-      pattern: 2026.{0,268}?\(Singaporean \& PR\) / S\$([\d,.\' ]*\d)
-      multiplier: 0.5
+      pattern: 'Programme Fees \(2027 intake onwards\) Local students: S\$[\d,.]+ / International students: S\$([\d,.]+) per credit'
+      multiplier: 39
   # Scraped from 2026-11 (was read by hand from this page's fee table; any multiplier repeats the hand sum). The page gives no fee year beside
   # the figure, so this rule has no year check; it stops matching if the row's wording changes, and the refresh guard's limits still apply.
   - university: sim

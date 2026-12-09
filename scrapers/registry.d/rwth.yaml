@@ -1,6 +1,6 @@
 # RWTH Aachen University. No tuition; the semester contribution is published by the RWTH
 # student body (AStA), the page RWTH's own "Costs" page points to. Amounts are written
-# "375,19 €", so only the euro part is captured (the cents are below the change threshold).
+# "358,34 €" (decimal comma), which the scraper reads as 358.34.
 sources:
   - university: rwth
     country: de
@@ -9,8 +9,8 @@ sources:
     targets:
     # no level/field, so it also covers the Medizin (Staatsexamen) entry
     - key: annualCompulsoryFees
-      # first tab (most recent semester) of the "Semester contribution" section
-      pattern: 'Semester contribution WS\d\d/\d\d.*?Total (\d+),\d{2} €'
+      # first tab (most recent semester) of the "Semester fee" section
+      pattern: 'Semester fee WS\d\d/\d\d SS\d\d.*?Total (\d+,\d{2}) €'
       multiplier: 2
   - university: rwth
     country: de

@@ -34,6 +34,10 @@ sources:
     country: us
     url: https://gies.illinois.edu/msa/tuition
     parser: html
+    # Since 2026-12 the page gives only a programme total "tuition + campus fees" ($62,251), with no
+    # tuition line or year, so the fee is checked by hand. Remove `manual: true` if the
+    # breakdown returns.
+    manual: true
     targets:
     - level: master
       field: business

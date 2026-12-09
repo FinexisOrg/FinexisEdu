@@ -26,6 +26,9 @@ sources:
       pattern: 'Rooms in private housing including utilities: ([\d,]+) - ([\d,]+) euros'
       multiplier: 0.5
     - key: living.food
+      # The page's line includes health insurance, which living costs leave out: take off TUM's
+      # EUR 90-150 midpoint for Munich, as in the data's notes (500 - 120 = 380).
       pattern: 'Food, health insurance, leisure activities: approx\. ([\d,]+) euros'
+      subtract: 120
     - key: living.transport
       pattern: '\(public transportation\): ([\d,]+) euros'

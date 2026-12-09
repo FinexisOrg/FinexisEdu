@@ -18,7 +18,7 @@
       "personal": 164.67
     },
     "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/living-costs/living-costs-estimate-flatting",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-09",
     "sourceType": "official",
     "summary": "The university's own estimate for one student sharing a flat, over 12 months: rent, power, internet, food, transport, phone and insurance. Excludes bond, furnishings, books, parking and clothing.",
     "notes": "UC 'Flatting - estimate of costs' (page dated 15 July 2026; single person sharing a 4-bedroom house in Ilam), weekly x 52/12. Housing: rent $200 + power $20 + internet $8/wk. Food: $145/wk. Transport: $25/wk. Personal: mobile phone $8 + contents and liability insurance $10 + other/incidentals $20/wk. UC's weekly total is $436. Excludes one-off and annual extras (bond $800, rent in advance $400, furnishings $750, books $750, parking $560, clothing $750). UC's halls estimate is $525/wk."
@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$46,125 per 120 points (a full-time year) for the Bachelor of Data Science; the actual fee depends on courses chosen.",
@@ -93,7 +93,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$41,570 per 120 points for the Bachelor of Commerce as a whole; the actual fee depends on courses chosen.",
@@ -146,7 +146,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 first-year estimate of NZ$52,020 for the BE (Honours); years 2-4 use its higher published estimate of about NZ$56,890 a year.",
@@ -219,7 +219,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$47,230 per 120 points for the Bachelor of Science as a whole; the actual fee depends on courses chosen.",
@@ -272,7 +272,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$38,230 per 120 points for the Bachelor of Arts as a whole; the actual fee depends on courses chosen.",
@@ -325,7 +325,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Canterbury's 2028 whole-programme fee of NZ$75,000 for the Master of Computer Science, paid at the start, spread over 1.5 years (NZ$50,000 a year).",
@@ -378,7 +378,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Canterbury's 2028 whole-programme MBA fee of NZ$70,350, paid at the start, spread over 1.5 years (NZ$46,900 a year).",
@@ -431,7 +431,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 whole-programme fee of NZ$57,300 for the research Master of Engineering, paid at the start and counted as one year (it takes 12-18 months).",
@@ -484,7 +484,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$50,000 per 120 points for the 2-year Master of Science; the actual fee depends on courses chosen.",
@@ -537,7 +537,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 whole-programme fee of NZ$42,200 for the MA (Thesis), paid at the start and counted as one year (it takes 12-18 months).",
@@ -590,7 +590,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$42,280 per 120 points for the 4-year LLB; the actual fee depends on courses chosen.",
@@ -650,7 +650,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 whole-programme fee of NZ$48,100 for the thesis LLM, counted as one year; the International Law and Politics LLM is cheaper (NZ$39,600 in 2027).",
@@ -710,7 +710,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Canterbury's 2028 estimate of NZ$45,300 per 120 points for the Bachelor of Psychological Science; the actual fee depends on courses chosen.",
@@ -766,7 +766,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Psychology is a major of Canterbury's MSc, so the MSc's 2028 estimate of NZ$50,000 per 120 points is used (the same as the general MSc).",
@@ -822,7 +822,7 @@
         }
       },
       "sourceUrl": "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/masters",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Canterbury's 2028 Master of Professional Accounting special programme fee of NZ$62,400 for 180 points, spread over a 1.5-year programme. 2027 would be NZ$59,400 (NZ$39,600 a year).",

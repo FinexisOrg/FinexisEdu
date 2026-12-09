@@ -39,7 +39,7 @@ sources:
     - level: master
       field: business
       programme: Master of Business Administration
-      pattern: 'Master of Business Administration \(MBA\).*?2028 Special Programme Fee: \$([\d,]+) \(180 points\)'
+      pattern: 'Master of Business Administration \((?:MBA|EMBA)\).*?2028 Special Programme Fee: \$([\d,]+) \(180 points\)'
       multiplier: 0.6666666666666666
     - level: master
       field: engineering
@@ -77,7 +77,7 @@ sources:
     parser: html
     targets:
     - key: annualCompulsoryFees
-      pattern: For one year of study \(120 points\), this equates to \$[\d,]+(?:\.\d\d)? in 2026, and \$([\d,]+\.\d\d) in 2027
+      pattern: For one year of study \(120 points\), (?:this equates to|you will pay) \$[\d,]+(?:\.\d\d)? in 2026,? and \$([\d,]+\.\d\d) in 2027
   - university: canterbury
     country: nz
     url: https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/living-costs/living-costs-estimate-flatting

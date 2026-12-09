@@ -11,22 +11,22 @@ sources:
     targets:
     - level: bachelor
       field: computing
-      pattern: Computer Science All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)
+      pattern: 'Computer Science All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
     - level: bachelor
       field: business
-      pattern: Bachelor of Business Studies All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)
+      pattern: 'Bachelor of Business Studies All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
     - level: bachelor
       field: engineering
-      pattern: Mechanical and Manufacturing Engineering All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+, \(€[\d,]+ Year 5 Integrated Masters\) €([\d,]+) \(Year 1\)
+      pattern: 'Mechanical and Manufacturing Engineering All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+, \(€[\d,]+ Year 5 Integrated Masters\) €([\d,]+) \(Year 1\)'
     - level: bachelor
       field: sciences
-      pattern: Applied Physics All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)
+      pattern: 'Applied Physics All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
     - level: bachelor
       field: arts
-      pattern: 'Arts: Joint Honours \(Humanities\) All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)'
+      pattern: 'Arts: Joint Honours \(Humanities\) All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
     - level: bachelor
       field: law
-      pattern: Bachelor of Civil Law - BCL All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)
+      pattern: 'Bachelor of Civil Law - BCL All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
   # PG rows: name, (scholarship blurb for Engineering & Computing), description, EU FT, [EU PT], non-EU FT, [non-EU PT].
   - university: dcu
     country: ie
@@ -36,19 +36,19 @@ sources:
     targets:
     - level: master
       field: computing
-      pattern: MSc in Computing Faculty of Engineering & Computing International Scholarship.*?subject to an annual increase\. €[\d,]+ (?:See Modular Fees )?€([\d,]+)
+      pattern: 'MSc in Computing Faculty of Engineering & Computing International Scholarship.*?subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ (?:See Modular Fees )?€([\d,]+)'
     - level: master
       field: business
-      pattern: MSc in Management \(Business\) All programme fees are per annum and subject to an annual increase\. €[\d,]+ €([\d,]+)
+      pattern: 'MSc in Management \(Business\) All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €([\d,]+)'
     - level: master
       field: engineering
-      pattern: MEng in Mechanical and Manufacturing Engineering Faculty of Engineering & Computing International Scholarship.*?subject to an annual increase\. €[\d,]+ (?:See Modular Fees )?€([\d,]+)
+      pattern: 'MEng in Mechanical and Manufacturing Engineering Faculty of Engineering & Computing International Scholarship.*?subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ (?:See Modular Fees )?€([\d,]+)'
     - level: master
       field: arts
-      pattern: MA in History All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)
+      pattern: 'MA in History All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
     - level: master
       field: law
-      pattern: LLM All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €([\d,]+)
+      pattern: 'LLM All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €([\d,]+)'
     # Science & Health rows carry modular prices before the full-time totals: EU modular, EU FT, non-EU modular, non-EU FT.
     - level: master
       field: sciences
@@ -86,7 +86,7 @@ sources:
       field: psychology
       programme: BSc in Psychology (DC208)
       tier: international
-      pattern: €[\d,]+ Psychology All programme fees are per annum and subject to an annual increase\. €[\d,]+ €[\d,]+ €(\d{1,3}(?:,\d{3})+)(?![\d,])
+      pattern: '€[\d,]+ Psychology All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €[\d,]+ €(\d{1,3}(?:,\d{3})+)(?![\d,])'
   # Scraped from 2026-11 (was read by hand from this page's fee table; any multiplier repeats the hand sum). The pattern keeps the fee year literal,
   # so when the page moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: dcu
@@ -98,4 +98,4 @@ sources:
       field: psychology
       programme: MSc in Psychology (Conversion) (DC767)
       tier: international
-      pattern: 2027.{0,2636}?MSc in Psychology \(Conversion\) All programme fees are per annum and subject to an annual increase\. €[\d,]+ €(\d{1,3}(?:,\d{3})+)(?![\d,])
+      pattern: '2027.{0,2636}?MSc in Psychology \(Conversion\) All programme fees are per annum and subject to an annual increase\.(?: DCU offers a wide range of scholarships[^€]{0,250}?)? €[\d,]+ €(\d{1,3}(?:,\d{3})+)(?![\d,])'

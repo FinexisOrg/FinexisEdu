@@ -132,10 +132,17 @@ class Target(BaseModel):
     key: FeeKey | LivingKey = "annualTuition"
     # Regex run on whitespace-normalised page text. The amount is its capture group;
     # with several groups (fees listed as separate line items) they are summed.
+    # A named group `(?P<year>\d{4})` gives the year this figure is for, on pages that mix years
+    # (say, one course still on 2026/27 beside others already on 2027/28). For tuition it then
+    # replaces the source's year_pattern for the programmes this target sets; a compulsory or
+    # one-off fee with a year only goes to programmes whose fee year is that year.
     pattern: str
     # Multiply the captured amount, e.g. 0.5 when the page quotes a per-semester fee
     # or 1/1.5 when it quotes the total for a 1.5-year programme.
     multiplier: float = 1.0
+    # Then take this off, for a fixed amount the page states separately (say, a flat subsidy for
+    # Singapore Citizens and PRs, or health insurance folded into a living-cost line).
+    subtract: float = 0.0
 
 
 class Source(BaseModel):

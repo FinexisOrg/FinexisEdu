@@ -23,7 +23,7 @@ sources:
       field: computing
       programme: BSc Computer Science
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -35,7 +35,7 @@ sources:
       field: engineering
       programme: MEng Mechanical Engineering
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -47,7 +47,7 @@ sources:
       field: business
       programme: BSc Management
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -59,7 +59,7 @@ sources:
       field: sciences
       programme: BSc Physics
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -71,7 +71,7 @@ sources:
       field: arts
       programme: BAEcon Economics
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -83,7 +83,7 @@ sources:
       field: psychology
       programme: BSc Psychology
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -95,7 +95,7 @@ sources:
       field: nursing
       programme: BNurs Adult Nursing
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -107,7 +107,8 @@ sources:
       field: medicine
       programme: MBChB Medicine
       tier: international
-      pattern: for 2026/27 will be £([\d,.\' ]*\d)
+      # Years 1-2; the clinical-years fee (laterYears) is kept by hand, so the year stays literal.
+      pattern: Pre-Clinical part of the programme \(Years 1-2\) will be £([\d,.\' ]*\d) for the (?P<year>2027)/2028 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester
@@ -191,7 +192,7 @@ sources:
       field: business
       programme: BSc Accounting
       tier: international
-      pattern: 2027.{0,281}?students will be £([\d,.\' ]*\d)
+      pattern: Tuition fees for international students will be £([\d,.\' ]*\d) for the 2027/28 academic year
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: manchester

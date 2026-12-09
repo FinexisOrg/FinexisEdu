@@ -1,5 +1,6 @@
-# Trinity College Dublin. The fee schedules list every academic year, newest first, so an
-# unanchored pattern matches the newest row; year_pattern takes the largest year on the page.
+# Trinity College Dublin. The fee schedules list each course once, for the newest academic year,
+# with the year after the fees ("... €30,450.00 2027/28"); each pattern takes its row's own year
+# (the `year` group). Course codes were dropped from the tables in late 2026.
 sources:
   - university: tcd
     country: ie
@@ -9,26 +10,26 @@ sources:
     targets:
     - level: bachelor
       field: computing
-      pattern: Computer Science \(Year 5 is postgraduate\) UICS-ICSC-2F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+)
+      pattern: Computer Science \(Year 5 is postgraduate\) €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: bachelor
       field: business
-      pattern: Business, Economic and Social Studies \(B\.E\.S\.S\.\) UBBE-BESS-2F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+)
+      pattern: 'Trinity Business School Business, Economics? and Social Studies(?: \(B\.E\.S\.S\.\))? €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}'
     - level: bachelor
       field: engineering
-      pattern: Engineering with Management \(Year 5 is postgraduate\) UIEG-EMAN-2F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+)
+      pattern: Engineering with Management \(Year 5 is postgraduate\) €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: bachelor
       field: sciences
-      pattern: School of Natural Sciences Science UBSC-BCGP-2S/ UBSC-SCIE-1F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+)
+      pattern: School of Natural Sciences Science €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: bachelor
       field: arts
-      pattern: School of English English Studies UBEN-ENGS-2F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+)
+      pattern: School of English English Studies €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: bachelor
       field: law
-      pattern: School of Law Law UBLW-LAWS-2F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+)
+      pattern: School of Law Law €[\d,.]+ €[\d,.]+ €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     # the schedule quotes the medicine fee as a maximum
     - level: bachelor
       field: medicine
-      pattern: Medicine \(Year 5 is undergraduate\) UBMD-MEDI-3F UF_\d+ €[\d,.]+ €[\d,.]+ €[\d,.]+ Max €([\d,.]+)
+      pattern: Medicine \(Year 5 is undergraduate\) €[\d,.]+ €[\d,.]+ €[\d,.]+ Max €([\d,.]+) (?P<year>\d{4})/\d{2}
   - university: tcd
     country: ie
     url: https://www.tcd.ie/courses/postgraduate/fees/
@@ -37,22 +38,27 @@ sources:
     targets:
     - level: master
       field: computing
-      pattern: Masters in Computer Science PTCS-MCSC-1F PTCS-MCSC-1F Full-Time 1 €[\d,.]+ €([\d,.]+)
+      pattern: Masters in Computer Science Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: master
       field: business
-      pattern: Masters in Management PTBU-BMAN-2F PTBU-BMAN-2F Full-Time 1 €[\d,.]+ €([\d,.]+)
+      programme: M.Sc. Management
+      pattern: Masters in Management Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
+    - level: master
+      field: business
+      programme: Accounting and Analytics
+      pattern: Masters in Accounting (?:&|and) Analytics Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: master
       field: engineering
-      pattern: Masters in Engineering PTEG-ENGI-1F PTEG-ENGI-1F Full-Time 1 €[\d,.]+ €([\d,.]+)
+      pattern: Masters in Engineering Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: master
       field: sciences
-      pattern: Masters in Environmental Sciences PTNS-ENVS-1F PTNS-ENVS-1F Full-Time 1 €[\d,.]+ €([\d,.]+)
+      pattern: Masters in Environmental Sciences Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: master
       field: arts
-      pattern: Masters in Modern and Contemporary Literary Studies PTEN-MCLS-1F PTEN-MCLS-1F Full-Time 1 €[\d,.]+ €([\d,.]+)
+      pattern: Masters in Modern and Contemporary Literary Studies Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
     - level: master
       field: law
-      pattern: Masters in Law PTLW-LAWS-1F PTLW-LAWS-1F Full-Time 1 €[\d,.]+ €([\d,.]+)
+      pattern: Masters in Law Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}
   # Student Levies and Charges (SLC) table; full-time 4-year UG degree and 1-year PG degree rates.
   - university: tcd
     country: ie
@@ -83,8 +89,7 @@ sources:
     - key: living.personal
       pattern: (?=.*?Miscellaneous €([\d,]+))Miscellaneous €([\d,]+) .*?Personal & social €([\d,]+) [–-] €([\d,]+)
       multiplier: 0.05555555555555555
-  # Scraped from 2026-11 (was read by hand from this page's fee table; any multiplier repeats the hand sum). The pattern keeps the fee year literal,
-  # so when the page moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
+  # Scraped from 2026-11 (was read by hand from this page's fee table).
   - university: tcd
     country: ie
     url: https://www.tcd.ie/courses/postgraduate/fees/
@@ -94,4 +99,4 @@ sources:
       field: psychology
       programme: M.Sc. Applied Psychology
       tier: international
-      pattern: Masters in Applied Psychology PTPS-APSY-1F PTPS-APSY-1F Full-Time 1 €[\d,.]+ €(\d{1,3}(?:,\d{3})*\.\d\d)(?!\d) 2026/27
+      pattern: Masters in Applied Psychology Full-Time ?:? 1 €[\d,.]+ €([\d,.]+) (?P<year>\d{4})/\d{2}

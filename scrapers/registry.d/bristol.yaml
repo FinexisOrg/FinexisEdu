@@ -16,7 +16,7 @@ sources:
       field: engineering
       programme: BEng Mechanical Engineering (H305)
       tier: international
-      pattern: 2027.{0,680}?first year\. International students, £([\d,.\' ]*\d)
+      pattern: £[\d,.\' ]*\d International students Year Year 1 fee 2027/28 £([\d,.\' ]*\d)
   # Scraped from 2026-11 (was read by hand). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: bristol

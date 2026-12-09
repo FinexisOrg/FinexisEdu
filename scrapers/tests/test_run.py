@@ -182,3 +182,74 @@ def test_committed_registry_and_data_are_valid():
     for s in reg.sources:
         assert s.university in unis, s.university
         assert unis[s.university][1].country == s.country
+
+
+# ---------------------------------------------------------------------------
+# Per-row years, subtracted amounts and decimal commas (December 2026 fixes)
+# ---------------------------------------------------------------------------
+
+
+def _text_fetch(text):
+    return lambda url, parser: text
+
+
+def test_decimal_comma_is_read_as_cents():
+    assert extract_amount("Total 358,34 €", r"Total (\d+,\d{2}) €") == 358.34
+    assert extract_amount("€28,140 p.a.", r"€([\d,]+) p\.a\.") == 28140
+
+
+def test_year_group_is_not_added_to_the_amount():
+    from scrapers.run import extract_figure
+
+    assert extract_figure("€29,450 p.a. 2027/28", r"€([\d,]+) p\.a\. (?P<year>\d{4})/\d{2}") == (29450, 2027)
+
+
+def test_each_row_keeps_its_own_year(data_dir):
+    # The page-wide year is 2027, but this programme's own row is still for 2025/26.
+    text = "AY2027/28 elsewhere. Computing S$9,000 S$13,000 S$31,000 2025/26"
+    reg = registry(
+        targets=[
+            {"level": "bachelor", "field": "computing", "tier": "international",
+             "pattern": r"Computing S\$[\d,]+ S\$[\d,]+ S\$([\d,]+) (?P<year>\d{4})/\d{2}"},
+        ]
+    )
+    run(reg, data_dir, TODAY, fetch=_text_fetch(text), with_fx=False)
+    p = read_uni(data_dir)["programmes"][0]
+    assert p["feeYear"] == 2025
+    assert p["fees"]["international"]["annualTuition"] == 31000
+    assert not p.get("feeHistory")
+
+
+def test_subtract_takes_a_stated_amount_off(data_dir):
+    text = "AY2026/27 Computing S$40,000; S$5,000 subsidy for citizens"
+    reg = registry(
+        targets=[
+            {"level": "bachelor", "field": "computing", "tier": "citizen",
+             "pattern": r"Computing S\$([\d,]+); S\$5,000 subsidy", "subtract": 5000},
+        ]
+    )
+    run(reg, data_dir, TODAY, fetch=_text_fetch(text), with_fx=False)
+    assert read_uni(data_dir)["programmes"][0]["fees"]["citizen"]["annualTuition"] == 35000
+
+
+def test_compulsory_fee_for_a_year_only_goes_to_programmes_priced_for_it(data_dir):
+    reg = registry(
+        year_pattern=None,
+        targets=[{"tier": "citizen", "key": "annualCompulsoryFees",
+                  "pattern": r"In (?P<year>\d{4}) the fee is S\$([\d,]+)"}],
+    )
+    run(reg, data_dir, TODAY, fetch=_text_fetch("In 2026 the fee is S$600"), with_fx=False)
+    assert read_uni(data_dir)["programmes"][0]["fees"]["citizen"]["annualCompulsoryFees"] == 500
+    run(reg, data_dir, TODAY, fetch=_text_fetch("In 2025 the fee is S$600"), with_fx=False)
+    assert read_uni(data_dir)["programmes"][0]["fees"]["citizen"]["annualCompulsoryFees"] == 600
+
+
+def test_moving_to_a_new_year_keeps_last_years_later_year_fees_in_history(data_dir):
+    path = data_dir / "universities" / "sg" / "testu.json"
+    uni = json.loads(path.read_text())
+    uni["programmes"][0]["laterYears"] = [{"fromYear": 3, "annualTuition": 40000}]
+    path.write_text(json.dumps(uni))
+    run(registry(), data_dir, TODAY, fetch=fixture_fetch, with_fx=False)
+    p = read_uni(data_dir)["programmes"][0]
+    assert p["feeYear"] == 2026
+    assert all(h["laterYears"] == [{"fromYear": 3, "annualTuition": 40000}] for h in p["feeHistory"])

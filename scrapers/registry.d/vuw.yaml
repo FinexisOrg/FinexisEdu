@@ -7,6 +7,9 @@ sources:
     country: nz
     url: https://www.wgtn.ac.nz/students/money/fees/international
     parser: html
+    # Since 2026-12 this page answers automated requests with a bot-protection challenge, so it is
+    # checked by hand (getting past bot protection is off limits). Remove `manual: true` to retry.
+    manual: true
     year_pattern: International tuition fees for (2027)
     targets:
     - level: bachelor
@@ -84,6 +87,9 @@ sources:
     country: nz
     url: https://www.wgtn.ac.nz/students/money/fees/international
     parser: html
+    # Since 2026-12 this page answers automated requests with a bot-protection challenge, so it is
+    # checked by hand (getting past bot protection is off limits). Remove `manual: true` to retry.
+    manual: true
     targets:
     - level: bachelor
       field: psychology

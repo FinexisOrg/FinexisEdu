@@ -2,9 +2,10 @@ name: Refresh fee data
 
 # Scrapes the fee pages once a month. When every check passes (the website's own lint, type
 # checks, tests and build, the scraper tests, and the safety checks in scrapers/guard.py), the
-# new figures are committed straight to main and Vercel publishes them. Anything else is held on
-# the data/refresh branch for a person to review, as a pull request if GitHub allows Actions to
-# open one, otherwise as an issue with a link to the changes.
+# new figures are committed straight to main and Vercel publishes them. When only the safety
+# checks object, and only to some universities' files, everything else is still published and just
+# those files are held. Anything held waits on the data/refresh branch for a person to review, as a
+# pull request if GitHub allows Actions to open one, otherwise as an issue with a link to the changes.
 on:
   schedule:
     # 03:00 UTC on the 1st of every month (11:00 in Singapore)
@@ -81,20 +82,56 @@ jobs:
         if: env.CHANGED == 'true'
         run: |
           python -m scrapers.guard --before "$RUNNER_TEMP/data-before" --out "$RUNNER_TEMP/guard.md" \
-            || echo "HOLD=true" >> "$GITHUB_ENV"
+            --held "$RUNNER_TEMP/held.txt" || echo "GUARD_HELD=true" >> "$GITHUB_ENV"
           cat "$RUNNER_TEMP/checks.md" "$RUNNER_TEMP/guard.md" scrapers/out/summary.md > "$RUNNER_TEMP/body.md"
           cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
 
+      # One university's odd figure shouldn't stop every other update: when the website checks
+      # passed and the safety checks only object to some data files, those files go back to their
+      # old contents for publishing, and the full refresh is kept for review.
+      - name: Decide what to publish
+        if: env.CHANGED == 'true'
+        run: |
+          cp -r data "$RUNNER_TEMP/data-after"
+          if [ "$HOLD" = "true" ]; then
+            echo "Website or scraper checks failed: holding everything."
+            exit 0
+          fi
+          if [ "$GUARD_HELD" != "true" ]; then
+            echo "PUBLISH=true" >> "$GITHUB_ENV"
+            exit 0
+          fi
+          echo "HOLD=true" >> "$GITHUB_ENV"
+          if grep -qx "" "$RUNNER_TEMP/held.txt"; then
+            echo "Files were added or removed: holding everything."
+            exit 0
+          fi
+          while IFS= read -r rel; do
+            echo "Holding data/$rel"
+            cp "$RUNNER_TEMP/data-before/$rel" "data/$rel"
+          done < "$RUNNER_TEMP/held.txt"
+          if git diff --quiet -- data; then
+            echo "Every change needs review: holding everything."
+          else
+            echo "PUBLISH=true" >> "$GITHUB_ENV"
+            echo "PARTIAL=true" >> "$GITHUB_ENV"
+          fi
+
       - name: Publish to the live site
-        if: env.CHANGED == 'true' && env.HOLD != 'true'
+        if: env.CHANGED == 'true' && env.PUBLISH == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898231+github-actions[bot]@users.noreply.github.com"
           git add data
+          if [ "$PARTIAL" = "true" ]; then
+            note="These changes passed all website and scraper checks and the safety checks in scrapers/guard.py; the files those checks objected to were left out and held for review."
+          else
+            note="All website and scraper checks and the safety checks in scrapers/guard.py passed."
+          fi
           git commit -q -F - <<EOF
           data: monthly fee and exchange-rate refresh (published automatically)
 
-          All website and scraper checks and the safety checks in scrapers/guard.py passed.
+          $note
           Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           EOF
           # Someone may have changed main (say, through the editor) while this ran.
@@ -104,6 +141,9 @@ jobs:
             git pull --rebase origin main
           done
           sha=$(git rev-parse HEAD)
+          echo "PUBLISHED_SHA=$sha" >> "$GITHUB_ENV"
+          # Part of this refresh is held, so the review step updates the pull request or issue.
+          [ "$PARTIAL" = "true" ] && exit 0
           # An older refresh still waiting for review is out of date now.
           for pr in $(gh pr list --head "$REVIEW_BRANCH" --state open --json number --jq '.[].number'); do
             gh pr close "$pr" --delete-branch --comment "Superseded by this month's refresh, which passed every check and was published automatically in $sha." || true
@@ -118,9 +158,21 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898231+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$REVIEW_BRANCH"
+          rm -rf data && cp -r "$RUNNER_TEMP/data-after" data
           git add data
           git commit -q -m "data: monthly fee and exchange-rate refresh (held for review)"
           git push --force origin "$REVIEW_BRANCH"
+          if [ "$PARTIAL" = "true" ]; then
+            {
+              echo "Everything else in this refresh passed every check and was published in $PUBLISHED_SHA."
+              echo "Only the files below were held (listed under **Held for review**)."
+              echo
+              sed 's/^/- data\//' "$RUNNER_TEMP/held.txt"
+              echo
+              cat "$RUNNER_TEMP/body.md"
+            } > "$RUNNER_TEMP/body-partial.md"
+            mv "$RUNNER_TEMP/body-partial.md" "$RUNNER_TEMP/body.md"
+          fi
           existing=$(gh pr list --head "$REVIEW_BRANCH" --state open --json number --jq '.[0].number')
           if [ -n "$existing" ]; then
             gh pr edit "$existing" --body-file "$RUNNER_TEMP/body.md"
@@ -131,7 +183,11 @@ jobs:
             # "Allow GitHub Actions to create and approve pull requests" is on.
             compare="${{ github.server_url }}/${{ github.repository }}/compare/main...$REVIEW_BRANCH?expand=1"
             {
-              echo "This month's fee refresh was **not** published, because some checks did not pass."
+              if [ "$PARTIAL" = "true" ]; then
+                echo "Part of this month's fee refresh was **not** published, because some checks did not pass."
+              else
+                echo "This month's fee refresh was **not** published, because some checks did not pass."
+              fi
               echo "To publish it after checking: open [the changes]($compare), press **Create pull request**, then **Merge**."
               echo "To drop it, close this issue; next month's refresh replaces it."
               echo
@@ -152,7 +208,7 @@ jobs:
       # Scraper problems (pages that could not be read) keep the old figures and don't stop
       # publishing, but the run is marked failed so GitHub emails the repository owner.
       - name: Fail if any source had problems
-        if: env.SCRAPE_PROBLEMS == 'true'
+        if: always() && env.SCRAPE_PROBLEMS == 'true'
         run: |
           echo "::error::Some fee pages could not be scraped. See the run summary or scrapers/out/summary.md."
           exit 1

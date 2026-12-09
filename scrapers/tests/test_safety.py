@@ -111,7 +111,7 @@ def test_no_rule_reaches_a_hand_entered_programme():
     for name, url in reached["ntu"]:
         if name.startswith("Master of Arts") or name == "MSc in Accountancy":
             assert url == unis_ntu[name], name
-    assert not any(name == "Master of Professional Accounting" for name, _ in reached["vuw"])
+    assert not any(name == "Master of Professional Accounting" for name, _ in reached.get("vuw", set()))
     ntu = {name for name, _ in reached["ntu"]}
     # Fields whose only programme was hand-entered still have their scraped one.
     assert {"Nanyang MBA (full-time)", "MSc in Analytics (School of Physical and Mathematical Sciences)"} <= ntu
@@ -136,8 +136,8 @@ def test_galway_medicine_ignores_the_levy_only_cell():
 
 
 def test_saving_leaves_unchanged_files_as_they_were(tmp_path):
-    """Saving keeps key order, link spelling and fields the scraper doesn't know, so a refresh's
-    diff only shows real changes."""
+    """Saving keeps key order, link spelling, one-line objects and fields the scraper doesn't know,
+    so a refresh's diff only shows real changes."""
     for uni_id, (path, uni) in load_universities(DATA_DIR).items():
         out = tmp_path / path.name
         shutil.copy(path, out)
@@ -145,6 +145,7 @@ def test_saving_leaves_unchanged_files_as_they_were(tmp_path):
         before, after = json.loads(path.read_text()), json.loads(out.read_text())
         assert before == after, uni_id
         assert json.dumps(before) == json.dumps(after), f"{uni_id}: key order changed"
+        assert path.read_text() == out.read_text(), f"{uni_id}: layout changed"
 
 
 # ---------------------------------------------------------------------------
@@ -234,8 +235,42 @@ def test_one_rule_never_covers_programmes_priced_differently():
         for t in s.targets:
             if t.key.startswith("living."):
                 continue
-            values: dict[float, list[str]] = {}
+            # A compulsory fee given for a stated year only reaches programmes priced for that year,
+            # so programmes still on an earlier fee year may keep that year's figure.
+            by_year = t.key != "annualTuition" and "(?P<year>" in t.pattern
+            values: dict[tuple, list[str]] = {}
             for p in target_programmes(s, t, unis[s.university][1], hand_entered.get(s.university, set())):
                 if fees := getattr(p.fees, t.tier):
-                    values.setdefault(round(getattr(fees, t.key), 2), []).append(p.name)
-            assert len(values) <= 1, f"{s.university} {t.tier} {t.key} from {s.url}: {values}"
+                    key = (p.feeYear if by_year else None, round(getattr(fees, t.key), 2))
+                    values.setdefault(key, []).append(p.name)
+            years = [y for y, _ in values]
+            assert len(years) == len(set(years)), f"{s.university} {t.tier} {t.key} from {s.url}: {values}"
+
+
+def test_guard_names_only_the_files_that_need_review(before_after):
+    from scrapers.guard import check_by_file
+
+    before, after = before_after
+    _edit(after, lambda u: u["programmes"][0]["fees"]["international"].update(annualTuition=350))
+    held = check_by_file(before, after, _registry({}, MANUAL))
+    assert list(held) == ["universities/sg/testu.json"]
+
+
+def test_guard_holds_a_new_fee_year_with_last_years_later_year_fees(before_after):
+    before, after = before_after
+
+    def add_later(u):
+        u["programmes"][0]["laterYears"] = [{"fromYear": 3, "annualTuition": 40000}]
+
+    _edit(before, add_later)
+    _edit(after, add_later)
+
+    def move(u):
+        p = u["programmes"][0]
+        p["feeHistory"] = p.get("feeHistory", []) + [
+            {"feeYear": p["feeYear"], "tier": "international", "annualTuition": 30000}
+        ]
+        p["feeYear"] += 1
+
+    _edit(after, move)
+    assert any("later-year fees" in r for r in check(before, after, _registry({}, MANUAL)))

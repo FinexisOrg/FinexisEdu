@@ -25,6 +25,9 @@ sources:
     country: us
     url: https://gsas.harvard.edu/apply/cost-attendance-2026-2027
     parser: html
+    # Since 2026-12 this page answers automated requests with a bot-protection challenge, so it is
+    # checked by hand (getting past bot protection is off limits). Remove `manual: true` to retry.
+    manual: true
     year_pattern: Tuition Fee (\d{4})[–-]\d{4}
     targets:
     - level: master
