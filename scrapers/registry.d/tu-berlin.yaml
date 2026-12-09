@@ -7,10 +7,10 @@ sources:
     url: https://www.tu.berlin/en/studying/organizing-your-studies/topics-a-z/semester-fees
     parser: html
     manual: true
-  # Global Production Engineering M.Sc.: EUR 15,500 total (page undated)
+  # Global Production Engineering M.Sc.: EUR 16,000 total (page undated)
   - university: tu-berlin
     country: de
-    url: https://www.gpe.tu-berlin.de/study-program-general-information/
+    url: https://www.gpe.tu-berlin.de/costs-and-fundings.html
     parser: html
     manual: true
   # living-cost estimate (checked by hand; see livingCosts.notes in the data file)

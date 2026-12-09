@@ -38,7 +38,7 @@ sources:
   # living-cost estimate (checked by hand; see livingCosts.notes in the data file)
   - university: birmingham
     country: uk
-    url: https://www.birmingham.ac.uk/study/support/moneyadvice/living
+    url: https://www.birmingham.ac.uk/study/student-experience/advice-support/money-advice/living-costs
     parser: html
     manual: true
   - university: birmingham

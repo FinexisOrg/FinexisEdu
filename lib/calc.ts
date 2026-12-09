@@ -15,6 +15,8 @@ export interface CalcInput {
    * back to the international rate. Years without that tier count as missing.
    */
   strictTier?: boolean;
+  /** Year whose prices `tuitionAtBaseYear` is expressed in; defaults to `PRICE_BASE_YEAR`. */
+  priceBaseYear?: number;
 }
 
 export interface YearBreakdown {
@@ -28,8 +30,9 @@ export interface YearBreakdown {
   laterYear: boolean;
   tuition: number;
   /**
-   * The same year's tuition at 2026 prices: `tuition` with the fee rises
-   * since 2026 (published or projected) taken out. Never above `tuition`.
+   * The same year's tuition at base-year prices (this year's, see
+   * `CalcInput.priceBaseYear`): `tuition` with the fee rises since then
+   * (published or projected) taken out. Never above `tuition`.
    */
   tuitionAtBaseYear: number;
   compulsoryFees: number;
@@ -79,6 +82,7 @@ export function hasRateFor(country: string, programme: Programme, residency: Res
 }
 
 /** The year the Inflation comparison prices tuition at. */
+/** Earliest base year for "at today's prices"; the site passes the current year. */
 export const PRICE_BASE_YEAR = 2026;
 
 export interface YearFees {
@@ -160,7 +164,7 @@ export function calculate(input: CalcInput): CalcResult {
   let otherFeesFromCurrent = false;
   let laterYearFees = false;
   let laterYearsEstimated = false;
-  const base = baseYearTuition(programme, tier, feeIncrease);
+  const base = baseYearTuition(programme, tier, feeIncrease, input.priceBaseYear);
   for (let y = 0; y < Math.ceil(durationYears); y++) {
     const academicYear = startYear + y;
     const pricedYear = programme.cohortLocked ? startYear : academicYear;
@@ -182,7 +186,7 @@ export function calculate(input: CalcInput): CalcResult {
     }
     const fraction = Math.min(1, durationYears - y);
     const tuition = (later?.annualTuition ?? yf.fees.annualTuition) * fraction * growth;
-    // Scale by how the first-year fee moved between 2026 and the priced year,
+    // Scale by how the first-year fee moved between the base year and the priced year,
     // so a later year's own fee (e.g. clinical years) keeps its premium.
     const priced = yf.fees.annualTuition * growth;
     const tuitionAtBaseYear =
@@ -217,16 +221,21 @@ export function calculate(input: CalcInput): CalcResult {
 }
 
 /**
- * The first-year tuition for `PRICE_BASE_YEAR`: published for that year, else
+ * The first-year tuition for `baseYear` (default `PRICE_BASE_YEAR`): published for that year, else
  * the nearest published fee moved by `feeIncrease` a year (forward from an
  * older fee, backward from a newer one). Undefined when there is none.
  */
-export function baseYearTuition(programme: Programme, tier: Tier, feeIncrease: number): number | undefined {
-  const yf = feesForYear(programme, tier, PRICE_BASE_YEAR);
+export function baseYearTuition(
+  programme: Programme,
+  tier: Tier,
+  feeIncrease: number,
+  baseYear: number = PRICE_BASE_YEAR,
+): number | undefined {
+  const yf = feesForYear(programme, tier, baseYear);
   if (yf) return yf.fees.annualTuition * Math.pow(1 + feeIncrease, yf.yearsAhead);
   const current = programme.fees[tier];
   if (!current) return undefined;
-  return current.annualTuition / Math.pow(1 + feeIncrease, programme.feeYear - PRICE_BASE_YEAR);
+  return current.annualTuition / Math.pow(1 + feeIncrease, programme.feeYear - baseYear);
 }
 
 /** Converts an amount in `currency` to SGD. Rates are units of currency per 1 SGD. */

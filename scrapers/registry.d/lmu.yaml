@@ -14,7 +14,7 @@ sources:
   # Studierendenwerk basic-fee statute, cited for the 2025 fee history only
   - university: lmu
     country: de
-    url: https://www.studierendenwerk-muenchen-oberbayern.de/fileadmin/studierendenwerk-muenchen-oberbayern/bereiche/ueber_uns/dateien/Satzung/20250930_Grundbeitragssatzung_web_AKTUELL_gez.pdf
+    url: https://www.studierendenwerk-muenchen-oberbayern.de/fileadmin/studierendenwerk-muenchen-oberbayern/bereiche/ueber_uns/dateien/Satzung/20250930_Grundbeitragssatzung_web_vom_01102025_bis_31102026_gez.pdf
     parser: pdf
     manual: true
   - university: lmu

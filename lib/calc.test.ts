@@ -293,6 +293,19 @@ describe("tuition at 2026 prices", () => {
     expect(r.years[2].tuition).toBeCloseTo(60000 * 1.1 ** 3);
   });
 
+  it("holds prices at a later base year when one is given", () => {
+    const p = Programme.parse({
+      ...ucl,
+      feeYear: 2027,
+      fees: { international: { annualTuition: 42000 } },
+      feeHistory: [{ feeYear: 2026, tier: "international", annualTuition: 40000 }],
+    });
+    expect(baseYearTuition(p, "international", 0.03, 2027)).toBe(42000);
+    const r = calculate({ programme: p, currency: "GBP", residency: "international", startYear: 2028, feeIncrease: 0.05, priceBaseYear: 2027 });
+    for (const y of r.years) expect(y.tuitionAtBaseYear).toBeCloseTo(42000);
+    expect(r.years[0].tuition).toBeCloseTo(42000 * 1.05);
+  });
+
   it("never counts a fee cut as negative inflation", () => {
     const p = Programme.parse({
       ...ucl,

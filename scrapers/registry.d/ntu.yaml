@@ -309,7 +309,7 @@ sources:
   # so when the page moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: ntu
     country: sg
-    url: https://www.ntu.edu.sg/media/docs/nielibraries/gpl-documents/graduate-tuition-fees/graduate-fees-ay2026-2027/research-fees-ay2026_new-intakes.pdf?sfvrsn=fa819c4a_1
+    url: https://www.ntu.edu.sg/media/docs/nielibraries/gpl-documents/graduate-tuition-fees/graduate-fees-ay2026-2027/research-fees-ay2026_new-intakesa8359830-95c5-49f7-a69c-89e4ab89a63e.pdf?sfvrsn=8e7d3b2e_1
     parser: pdf
     targets:
     - level: master

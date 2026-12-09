@@ -8,5 +8,5 @@ sources:
   # Managing-your-finances page: ranged monthly budget, midpoints computed by hand
   - university: unine
     country: ch
-    url: "https://www.unine.ch/etudier/en/a-good-start/managing-your-finances/"
+    url: "https://www.unine.ch/etudier/en/a-good-start/private-life/managing-your-finances/"
     manual: true
