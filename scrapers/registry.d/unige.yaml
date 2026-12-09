@@ -5,6 +5,9 @@ sources:
     country: ch
     url: https://www.unige.ch/immatriculations/informations/taxes
     parser: html
+    # Since 2026-12 this page answers automated requests with a bot-protection challenge, so it is
+    # checked by hand (getting past bot protection is off limits). Remove `manual: true` to retry.
+    manual: true
     targets:
     - pattern: Les taxes s’élèvent à CHF ([\d’']+)\.- par semestre
       multiplier: 2
@@ -27,6 +30,9 @@ sources:
     country: ch
     url: https://www.unige.ch/exchange/incoming/pourquoi-venir-lunige/etudiants/mobilite-monde-etudiants/4-preparer-son-sejour/budget
     parser: html
+    # Since 2026-12 this page answers automated requests with a bot-protection challenge, so it is
+    # checked by hand (getting past bot protection is off limits). Remove `manual: true` to retry.
+    manual: true
     targets:
     - key: living.housing
       pattern: Loyer CHF ([\d’']+)\.- Electricité/téléphone CHF ([\d’']+)\.-

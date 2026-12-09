@@ -4,7 +4,9 @@
 # AY2025 intake; one fee for all nationalities. The page lists one block per intake year
 # ('Tuition fee for AY2026-2027 (based on minimum candidature) S$57,232 Tuition fee per semester
 # S$28,616 S$14,308'); only the newest block is followed by 'Important things to note', which the
-# pattern anchors on. year_pattern takes the largest year on the page.
+# pattern anchors on. year_pattern takes the largest year on the page. Citizen and PR fees take
+# off the S$5,000 subsidy the page states for Singaporeans and PRs; if that sentence goes, they stop
+# matching rather than become the full fee.
 # The 2024-intake (MOE-subsidised) history rows come from the NTU Graduate Admissions AY2026-2027
 # coursework fee PDF, table B1.3a, which registry.yaml already scrapes for the RSIS M.Sc.
 sources:
@@ -18,12 +20,16 @@ sources:
       field: engineering
       programme: Civil Engineering
       tier: citizen
-      pattern: \(based on minimum candidature\) S\$([\d,.]+) Tuition fee per semester S\$[\d,.]+ S\$[\d,.]+ Important things to note
+      pattern: \(based on minimum candidature\) S\$([\d,.]+) Tuition fee per semester S\$[\d,.]+ S\$[\d,.]+ Important things to note.*?Singaporeans and permanent residents who enrol in self-funded master’s by coursework programmes at NTU will enjoy a \$5,000 subsidy
+      # NTU's S$5,000 subsidy for Singaporeans and PRs, stated on the same page
+      subtract: 5000
     - level: master
       field: engineering
       programme: Civil Engineering
       tier: pr
-      pattern: \(based on minimum candidature\) S\$([\d,.]+) Tuition fee per semester S\$[\d,.]+ S\$[\d,.]+ Important things to note
+      pattern: \(based on minimum candidature\) S\$([\d,.]+) Tuition fee per semester S\$[\d,.]+ S\$[\d,.]+ Important things to note.*?Singaporeans and permanent residents who enrol in self-funded master’s by coursework programmes at NTU will enjoy a \$5,000 subsidy
+      # NTU's S$5,000 subsidy for Singaporeans and PRs, stated on the same page
+      subtract: 5000
     - level: master
       field: engineering
       programme: Civil Engineering
@@ -204,7 +210,7 @@ sources:
       field: engineering
       programme: MSc (School of EEE self-financed coursework programme, e.g. MSc Communications Engineering)
       tier: international
-      pattern: Aug 2027\) S\$[\d,.\' ]*\d\* S\$[\d,.\' ]*\d\* S\$([\d,.\' ]*\d)
+      pattern: The minimum programme tuition fee for the August 2027 and January 2028 intakes is S\$([\d,.]+)
   # Scraped from 2026-11 (was worked out by hand from this page; the multiplier repeats that sum). The pattern keeps the fee year literal, so when the page
   # moves to a new year it stops matching and is listed for a manual check instead of mislabelling the fee.
   - university: ntu

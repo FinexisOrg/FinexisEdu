@@ -14,6 +14,8 @@ is the kind the scraper is meant to make and is small enough to be believable:
 - no Singapore Citizen or PR fee changed sides relative to the international fee (say, a
   subsidised rate becoming the full fee);
 - a fee year only moved on by one year, and last year's figures were kept as history;
+- a programme with separate later-year fees (which the scraper doesn't read) didn't move to a new
+  fee year with last year's later-year fees;
 - no country's default yearly increase moved by more than one percentage point;
 - no exchange rate moved by more than 10%.
 
@@ -92,6 +94,8 @@ def _check_programme(uni_id: str, before: dict, after: dict, scrapable: bool) ->
         out.append(f"{label}: fee history added without a move to the next fee year")
     if new_year != old_year and not added:
         out.append(f"{label}: fee year moved on without keeping last year's fees as history")
+    if new_year != old_year and before.get("laterYears") and before.get("laterYears") == after.get("laterYears"):
+        out.append(f"{label}: fee year moved on but its later-year fees (not scraped) are still last year's")
 
     def order(fees: dict, tier: str) -> int | None:
         """-1, 0 or 1: whether this tier's tuition is below, equal to or above the international one."""
@@ -172,31 +176,40 @@ def _check_fx(before: dict, after: dict) -> list[str]:
     return out
 
 
-def check(before_dir: Path, after_dir: Path, registry: Registry) -> list[str]:
-    """Every reason the refresh in `after_dir` needs a person to look at it; empty when it's safe."""
-    reasons: list[str] = []
+def check_by_file(before_dir: Path, after_dir: Path, registry: Registry) -> dict[str, list[str]]:
+    """Every reason the refresh in `after_dir` needs a person to look at it, by data file (relative
+    to data/; "" for a problem with the set of files itself). Empty when it's all safe."""
+    reasons: dict[str, list[str]] = {}
     before_files, after_files = _files(before_dir), _files(after_dir)
     if added := after_files - before_files:
-        reasons.append("files added: " + ", ".join(sorted(added)))
+        reasons[""] = ["files added: " + ", ".join(sorted(added))]
     if removed := before_files - after_files:
-        reasons.append("files removed: " + ", ".join(sorted(removed)))
+        reasons.setdefault("", []).append("files removed: " + ", ".join(sorted(removed)))
     for rel in sorted(before_files & after_files):
         old_text, new_text = (before_dir / rel).read_bytes(), (after_dir / rel).read_bytes()
         if old_text == new_text:
             continue
+        found: list[str] = []
         if not rel.endswith(".json"):
-            reasons.append(f"{rel}: changed, and the scraper never edits this file")
-            continue
-        old, new = json.loads(old_text), json.loads(new_text)
-        if rel.startswith("universities/"):
-            reasons += _check_university(old.get("id", rel), old, new, registry)
-        elif rel.startswith("countries/"):
-            reasons += _check_country(old.get("name", rel), old, new)
-        elif rel == "fx-fallback.json":
-            reasons += _check_fx(old, new)
+            found.append(f"{rel}: changed, and the scraper never edits this file")
         else:
-            reasons.append(f"{rel}: changed, and the scraper never edits this file")
+            old, new = json.loads(old_text), json.loads(new_text)
+            if rel.startswith("universities/"):
+                found = _check_university(old.get("id", rel), old, new, registry)
+            elif rel.startswith("countries/"):
+                found = _check_country(old.get("name", rel), old, new)
+            elif rel == "fx-fallback.json":
+                found = _check_fx(old, new)
+            else:
+                found.append(f"{rel}: changed, and the scraper never edits this file")
+        if found:
+            reasons[rel] = found
     return reasons
+
+
+def check(before_dir: Path, after_dir: Path, registry: Registry) -> list[str]:
+    """Every reason the refresh in `after_dir` needs a person to look at it; empty when it's safe."""
+    return [r for found in check_by_file(before_dir, after_dir, registry).values() for r in found]
 
 
 def report(reasons: list[str]) -> str:
@@ -211,13 +224,22 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--before", type=Path, required=True, help="copy of data/ taken before the scrape")
     ap.add_argument("--after", type=Path, default=DATA_DIR, help="data/ after the scrape (default: data/)")
     ap.add_argument("--out", type=Path, help="also write the Markdown report here")
+    ap.add_argument(
+        "--held",
+        type=Path,
+        help="write the data files (relative to data/) that need review here, one per line, so the "
+        "rest can be published without them",
+    )
     args = ap.parse_args(argv)
 
-    reasons = check(args.before, args.after, load_registry())
+    by_file = check_by_file(args.before, args.after, load_registry())
+    reasons = [r for found in by_file.values() for r in found]
     text = report(reasons)
     print(text)
     if args.out:
         args.out.write_text(text)
+    if args.held:
+        args.held.write_text("".join(f"{rel}\n" for rel in by_file))
     return 1 if reasons else 0
 
 

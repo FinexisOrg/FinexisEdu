@@ -88,20 +88,44 @@ class Report:
 # ---------------------------------------------------------------------------
 
 
-def extract_amount(text: str, pattern: str) -> float | None:
-    """The amount matched by `pattern`. With several capture groups the amounts
-    are added up, for fees published as separate line items."""
+# "358,34" (a decimal comma, as on German pages) as opposed to "28,140" (a thousands comma).
+_DECIMAL_COMMA = re.compile(r"^\d{1,3}(?:[.\u2019' ]\d{3})*,\d{2}$")
+
+
+def _number(group: str) -> float | None:
+    group = group.strip()
+    if _DECIMAL_COMMA.match(group):
+        group = re.sub(r"[^\d,]", "", group).replace(",", ".")
+    digits = re.sub(r"[^\d.]", "", group)
+    try:
+        return float(digits)
+    except ValueError:
+        return None
+
+
+def extract_figure(text: str, pattern: str) -> tuple[float, int | None] | None:
+    """The amount matched by `pattern`, and the year its named `year` group gives (or None).
+    With several unnamed capture groups the amounts are added up, for fees published as
+    separate line items."""
     m = re.search(pattern, text, re.IGNORECASE)
     if not m:
         return None
+    named = set(m.re.groupindex.values())
     total = 0.0
-    for group in m.groups():
-        digits = re.sub(r"[^\d.]", "", group or "")
-        try:
-            total += float(digits)
-        except ValueError:
+    for i, group in enumerate(m.groups(), start=1):
+        if i in named:
+            continue
+        value = _number(group or "")
+        if value is None:
             return None
-    return total
+        total += value
+    year = m.groupdict().get("year")
+    return total, (int(year) if year and year.isdigit() else None)
+
+
+def extract_amount(text: str, pattern: str) -> float | None:
+    figure = extract_figure(text, pattern)
+    return None if figure is None else figure[0]
 
 
 def extract_year(text: str, pattern: str) -> int | None:
@@ -162,15 +186,20 @@ def apply_source(
 ) -> None:
     """Updates `uni` in place from one source page's text."""
     hand_entered = hand_entered or set()
-    found: list[tuple[Programme, str, str, float]] = []
+    # (programme, tier, key, amount, year the figure is for or None)
+    found: list[tuple[Programme, str, str, float, int | None]] = []
     for t in source.targets:
-        amount = extract_amount(text, t.pattern)
+        figure = extract_figure(text, t.pattern)
         label = f"{uni.id} {t.level or '*'}/{t.field or '*'} {t.tier} {t.key}"
-        if amount is None:
+        if figure is None:
             report.problems.append(f"{label}: pattern not found on {source.url}")
             continue
+        amount = round(figure[0] * t.multiplier - t.subtract, 2)
+        if amount < 0:
+            report.problems.append(f"{label}: figure on {source.url} is smaller than the amount to subtract")
+            continue
         if t.key.startswith("living."):
-            apply_living(uni, t.key.removeprefix("living."), round(amount * t.multiplier, 2), today, report)
+            apply_living(uni, t.key.removeprefix("living."), amount, today, report)
             continue
         progs = target_programmes(source, t, uni, hand_entered)
         if not progs:
@@ -178,39 +207,63 @@ def apply_source(
                 report.problems.append(f"{label}: no programme in data/ matches this target")
             continue
         for p in progs:
-            found.append((p, t.tier, t.key, round(amount * t.multiplier, 2)))
+            found.append((p, t.tier, t.key, amount, figure[1]))
 
     page_year = extract_year(text, source.year_pattern) if source.year_pattern else None
     touched = {id(p): p for p, *_ in found}
+    # The year each programme's tuition on this page is for: its own row's year where the
+    # pattern gives one, else the page's.
+    row_years: dict[int, set[int]] = {}
+    for p, _tier, key, _amount, year in found:
+        if key == "annualTuition" and year:
+            row_years.setdefault(id(p), set()).add(year)
+    new_year: dict[int, int | None] = {}
+    for pid, p in touched.items():
+        years = row_years.get(pid)
+        if years and len(years) > 1:
+            report.problems.append(f"{uni.id} {p.name}: tiers on {source.url} give different years {sorted(years)}; skipped")
+            new_year[pid] = -1
+        else:
+            new_year[pid] = next(iter(years)) if years else page_year
 
-    for p in touched.values():
-        if page_year and page_year < p.feeYear:
+    for pid, p in touched.items():
+        year = new_year[pid]
+        if year == -1:
+            continue
+        if year and year < p.feeYear:
             report.problems.append(
-                f"{uni.id} {p.name}: page shows {page_year} fees but data already has {p.feeYear}; skipped"
+                f"{uni.id} {p.name}: page shows {year} fees but data already has {p.feeYear}; skipped"
             )
             continue
-        if page_year and page_year > p.feeYear:
+        if year and year > p.feeYear:
             # New academic year: keep last year's figures as history before overwriting.
             history = list(p.feeHistory)
             for tier in ("citizen", "pr", "international"):
                 fees = getattr(p.fees, tier)
                 if fees is not None:
-                    history.append(
-                        FeeHistoryEntry(
-                            feeYear=p.feeYear,
-                            tier=tier,
-                            annualTuition=fees.annualTuition,
-                            annualCompulsoryFees=fees.annualCompulsoryFees,
-                            oneOffFees=fees.oneOffFees,
-                            sourceUrl=p.sourceUrl,
-                        )
+                    entry = FeeHistoryEntry(
+                        feeYear=p.feeYear,
+                        tier=tier,
+                        annualTuition=fees.annualTuition,
+                        annualCompulsoryFees=fees.annualCompulsoryFees,
+                        oneOffFees=fees.oneOffFees,
+                        sourceUrl=p.sourceUrl,
                     )
+                    # Last year's later-year fees stay with last year's intake.
+                    if later := getattr(p, "laterYears", None):
+                        entry.laterYears = later
+                    history.append(entry)
             p.feeHistory = history
-            report.notes.append(f"{uni.id} {p.name}: fee year {p.feeYear} -> {page_year}")
-            p.feeYear = page_year
+            report.notes.append(f"{uni.id} {p.name}: fee year {p.feeYear} -> {year}")
+            p.feeYear = year
 
-    for p, tier, key, amount in found:
-        if page_year and page_year < p.feeYear:
+    verified: set[int] = set()
+    for p, tier, key, amount, year in found:
+        year_now = new_year[id(p)]
+        if year_now == -1 or (year_now and year_now < p.feeYear):
+            continue
+        # A compulsory or one-off fee for a stated year only belongs to programmes priced for it.
+        if key != "annualTuition" and year and year != p.feeYear:
             continue
         fees = getattr(p.fees, tier)
         if fees is None:
@@ -221,9 +274,10 @@ def apply_source(
             report.changes.append(Change(uni.id, p.name, f"{tier} {key}", old, amount))
             setattr(fees, key, amount)
         p.lastVerified = today
+        verified.add(id(p))
 
-    for p in touched.values():
-        if p.lastVerified == today:
+    for pid, p in touched.items():
+        if pid in verified:
             report.verified.append(f"{uni.id}: {p.name}")
 
 
@@ -288,11 +342,82 @@ def _keep_layout(old, new):
     return new
 
 
+def _inline_containers(text: str) -> dict[tuple, bool]:
+    """For each object or array in a JSON text, by path, whether it was written on one line."""
+    styles: dict[tuple, bool] = {}
+    decoder = json.JSONDecoder()
+    i = 0
+
+    def skip(i):
+        while text[i] in " \t\r\n":
+            i += 1
+        return i
+
+    def value(i, path):
+        i = skip(i)
+        c = text[i]
+        if c in "{[":
+            start = i
+            close = "}" if c == "{" else "]"
+            i = skip(i + 1)
+            n = 0
+            if text[i] != close:
+                while True:
+                    if c == "{":
+                        key, i = decoder.raw_decode(text, i)
+                        i = skip(i)
+                        assert text[i] == ":"
+                        i = value(i + 1, path + (key,))
+                    else:
+                        i = value(i, path + (n,))
+                    n += 1
+                    i = skip(i)
+                    if text[i] == ",":
+                        i = skip(i + 1)
+                        continue
+                    break
+            assert text[i] == close
+            styles[path] = "\n" not in text[start:i]
+            return i + 1
+        _, end = decoder.raw_decode(text, i)
+        return end
+
+    value(0, ())
+    return styles
+
+
+def _dumps(v, styles: dict[tuple, bool], path=(), indent=0, inline=False) -> str:
+    if not isinstance(v, (dict, list)):
+        return json.dumps(v, ensure_ascii=False)
+    if not v:
+        return "{}" if isinstance(v, dict) else "[]"
+    if not inline:
+        inline = styles.get(path)
+        if inline is None and path and isinstance(path[-1], int):
+            inline = styles.get(path[:-1] + (0,), False)  # a new list item looks like the first one
+    items = v.items() if isinstance(v, dict) else enumerate(v)
+    parts = [
+        (json.dumps(k, ensure_ascii=False) + ": " if isinstance(v, dict) else "")
+        + _dumps(x, styles, path + (k,), indent + 1, bool(inline))
+        for k, x in items
+    ]
+    if inline:
+        return "{ " + ", ".join(parts) + " }" if isinstance(v, dict) else "[" + ", ".join(parts) + "]"
+    pad = "  " * (indent + 1)
+    open_, close = ("{", "}") if isinstance(v, dict) else ("[", "]")
+    return open_ + "\n" + ",\n".join(pad + p for p in parts) + "\n" + "  " * indent + close
+
+
 def save_university(path: Path, uni: University) -> None:
     data = _tidy(uni.model_dump(mode="json", exclude_none=True, exclude_unset=True))
+    styles: dict[tuple, bool] = {}
     if path.exists():
-        data = _keep_layout(json.loads(path.read_text()), data)
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+        text = path.read_text()
+        data = _keep_layout(json.loads(text), data)
+        # Objects and lists written on one line (as the editor writes fees) stay on one line, so
+        # the saved file only differs where a value changed.
+        styles = _inline_containers(text)
+    path.write_text(_dumps(data, styles) + "\n")
 
 
 FX_CODES = json.loads((ROOT / "lib" / "fx-imf.json").read_text())
@@ -493,7 +618,10 @@ def run(
     pages: dict[str, str] = {}
     hand_entered = manual_only_urls(registry)
 
-    for source in registry.sources:
+    # Pages that set tuition first, so a compulsory fee given for a stated year (which only goes to
+    # programmes priced for that year) sees each programme's fee year after this run's moves.
+    sources = sorted(registry.sources, key=lambda s: not any(t.key == "annualTuition" for t in s.targets))
+    for source in sources:
         if only and source.university != only:
             continue
         if source.university not in unis:

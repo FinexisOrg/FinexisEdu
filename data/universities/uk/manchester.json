@@ -38,7 +38,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the BSc Computer Science: £39,700 a year.",
@@ -80,7 +80,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03921/meng-mechanical-engineering/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the MEng Mechanical Engineering: £37,500 a year.",
@@ -123,7 +123,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03519/bsc-management/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the BSc Management: £35,300 a year.",
@@ -166,7 +166,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00638/bsc-physics/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the BSc Physics: £40,300 a year.",
@@ -208,7 +208,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/05134/baecon-economics/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the BAEcon Economics: £33,100 a year.",
@@ -252,7 +252,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00653/bsc-psychology/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the BSc Psychology: £35,800 a year.",
@@ -295,7 +295,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/10971/bnurs-adult-nursing/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the BNurs Adult Nursing: £35,300 a year.",
@@ -329,22 +329,22 @@
       "field": "medicine",
       "name": "MBChB Medicine",
       "durationYears": 5,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 39900,
+          "annualTuition": 41900,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "Manchester's published 2026/27 MBChB rates: £39,900 a year for pre-clinical years 1–2 and £60,900 a year for clinical years 3–5; both are used.",
+      "feeBasis": "Manchester's published 2027/28 MBChB rates: £41,900 a year for pre-clinical years 1–2 and £63,900 a year for clinical years 3–5; both are used.",
       "feeChoice": "Pre-clinical years 1-2 and clinical years 3-5 have their own rates, each used for its own years.",
-      "summary": "Years 1 and 2 (pre-clinical) cost £39,900 a year at 2026-27 rates; years 3 to 5 (clinical) cost £60,900 a year at the rate set when you enter year 3. Manchester may raise fees by up to 7% a year. No separate compulsory fees.",
-      "notes": "The 2027-entry course page quotes the 2026/27 rates: pre-clinical (Years 1-2) GBP 39,900 per year for students starting in September 2026; clinical (Years 3-5) GBP 60,900 for students entering the clinical part in 2026, set at the rate applicable when entering Year 3. First-year (pre-clinical) fee used per the calculator's medicine rule. 5-year programme, open to overseas applicants. Read 2026-10-07. The 2025-entry URL redirects to the 2027 page, so no earlier figure. Manchester states that for subsequent academic years it reserves the right to increase the tuition fee by up to 7% each year, so cohortLocked is false. Manchester says fees cover registration, tuition, examinations and graduation, with no separate compulsory fees. laterYears added 2026-10-08 from the figures above; annualTuition is now the year-1 figure. 2024 row (2026-10-13, official): the 2024-entry 'all-content' course page states 'Tuition fees for international students, including EU, will be £38,000 for years 1 and 2 of study' (clinical fees for students entering Year 3 in 2024: £58,000); year-1 figure used. 2025 still unfilled: the 2025 'all-content' URL also redirects. Round 3 (2026-10-13): the module-suffix, course-details and postgraduate-diploma copies of the course page and the Student Support tuition-fee search (a form whose results cannot be fetched) gave no earlier-year figure. Round 4 (2026-10-13): the 2025 all-content module URLs and the masters course/?code= route redirect to current-entry content; still unfilled. Round 5 (2026-10-13): the University's Student Support tuition fee search (studentsupport.manchester.ac.uk tuition-fee-search, action=Display, plan 01428, September admit year = academic year, full-time) gives 'Fees for international students': 2025 entry £38,000; rows added (official); 2024 £38,000 and 2026 £39,900 match the existing row and current fee. Archive links 2026-10-15 (the original page is gone or now shows a later year): 2024 row: Common Crawl capture of 2024-04-24 (CC-MAIN-2024-18; the link is the Common Crawl index entry for that capture, no readable Wayback copy was found), figure re-checked in it. Follow-up 2026-10-15: a Wayback Machine copy with the same timestamp as a Common Crawl capture of that crawl was then found, so the row links that readable copy instead of the Common Crawl index entry.",
+      "summary": "Years 1 and 2 (pre-clinical) cost £41,900 a year at 2027-28 rates; years 3 to 5 (clinical) cost £63,900 a year at the rate set when you enter year 3. Manchester may raise fees by up to 7% a year. No separate compulsory fees.",
+      "notes": "The 2027-entry course page quotes the 2026/27 rates: pre-clinical (Years 1-2) GBP 39,900 per year for students starting in September 2026; clinical (Years 3-5) GBP 60,900 for students entering the clinical part in 2026, set at the rate applicable when entering Year 3. First-year (pre-clinical) fee used per the calculator's medicine rule. 5-year programme, open to overseas applicants. Read 2026-10-07. The 2025-entry URL redirects to the 2027 page, so no earlier figure. Manchester states that for subsequent academic years it reserves the right to increase the tuition fee by up to 7% each year, so cohortLocked is false. Manchester says fees cover registration, tuition, examinations and graduation, with no separate compulsory fees. laterYears added 2026-10-08 from the figures above; annualTuition is now the year-1 figure. 2024 row (2026-10-13, official): the 2024-entry 'all-content' course page states 'Tuition fees for international students, including EU, will be £38,000 for years 1 and 2 of study' (clinical fees for students entering Year 3 in 2024: £58,000); year-1 figure used. 2025 still unfilled: the 2025 'all-content' URL also redirects. Round 3 (2026-10-13): the module-suffix, course-details and postgraduate-diploma copies of the course page and the Student Support tuition-fee search (a form whose results cannot be fetched) gave no earlier-year figure. Round 4 (2026-10-13): the 2025 all-content module URLs and the masters course/?code= route redirect to current-entry content; still unfilled. Round 5 (2026-10-13): the University's Student Support tuition fee search (studentsupport.manchester.ac.uk tuition-fee-search, action=Display, plan 01428, September admit year = academic year, full-time) gives 'Fees for international students': 2025 entry £38,000; rows added (official); 2024 £38,000 and 2026 £39,900 match the existing row and current fee. Archive links 2026-10-15 (the original page is gone or now shows a later year): 2024 row: Common Crawl capture of 2024-04-24 (CC-MAIN-2024-18; the link is the Common Crawl index entry for that capture, no readable Wayback copy was found), figure re-checked in it. Follow-up 2026-10-15: a Wayback Machine copy with the same timestamp as a Common Crawl capture of that crawl was then found, so the row links that readable copy instead of the Common Crawl index entry. Update 2026-12-09: the 2027-entry course page now quotes 2027/2028 rates: pre-clinical (Years 1-2) GBP 41,900; clinical part GBP 63,900 for students entering it in 2027. feeYear moved to 2027 with laterYears 63,900; the 2026/27 figures (39,900 and 60,900) are kept as the 2026 history row.",
       "feeHistory": [
         {
           "feeYear": 2025,
@@ -358,12 +358,26 @@
           "tier": "international",
           "annualTuition": 38000,
           "sourceUrl": "https://web.archive.org/web/20240424212547/https://www.manchester.ac.uk/study/undergraduate/courses/2024/01428/mbchb-medicine/all-content/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 39900,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/",
+          "laterYears": [
+            {
+              "fromYear": 3,
+              "annualTuition": 60900
+            }
+          ]
         }
       ],
       "laterYears": [
         {
           "fromYear": 3,
-          "annualTuition": 60900
+          "annualTuition": 63900
         }
       ],
       "sgRecognition": {
@@ -388,7 +402,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the MSc Advanced Computer Science: £41,400 a year.",
@@ -432,7 +446,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/masters/courses/list/04342/msc-mechanical-engineering-design/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the MSc Mechanical Engineering Design: £40,300 a year.",
@@ -477,7 +491,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/masters/courses/list/12805/msc-international-business-and-management/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the MSc International Business and Management: £34,800 a year.",
@@ -559,7 +573,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/masters/courses/list/01380/msc-economics/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the MSc Economics: £35,300 a year.",
@@ -604,7 +618,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/masters/courses/list/08070/msc-clinical-and-health-psychology/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The international fee on Manchester's 2027-entry course page for the MSc Clinical and Health Psychology: £35,300 a year.",
@@ -649,7 +663,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/18749/msc-adult-nursing/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The £28,900 a year international fee for September 2026 entry from Manchester's course page for this two-year nursing master's; 2027 fees are not yet set.",
@@ -687,7 +701,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/07808/bsc-accounting/",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The 2027-entry international fee (GBP 34,800 a year) on Manchester's course page for BSc Accounting, which matches its student support fee search. The Management (Accounting and Finance) degree costs GBP 35,300.",
@@ -732,7 +746,7 @@
         }
       },
       "sourceUrl": "https://www.manchester.ac.uk/study/masters/courses/list/02061/msc-accounting-and-finance/",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The 2027-entry international fee of GBP 39,700 on Manchester's course page for the one-year MSc Accounting and Finance, matching the university's tuition fee search.",

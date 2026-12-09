@@ -18,7 +18,7 @@
       "personal": 190
     },
     "sourceUrl": "https://www.rwth-aachen.de/go/id/bqmo/lidx/1",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-09",
     "sourceType": "official",
     "summary": "The university's own estimate of rent, food and personal costs for 12 months a year. Transport is covered by the semester contribution. Excludes health insurance.",
     "notes": "RWTH 'Costs' page / 'Costs of Studying in Aachen 2026': budget at least EUR 1,100 a month. Midpoints of the published ranges: accommodation and associated costs 400-600 -> 500; food 200-300 -> 250; personal = study materials 20-40 + internet and mobile phone 20-50 + additional costs (clothing, hygiene) 50-200 -> 30 + 35 + 125 = 190. Transport 0 because the Deutschlandsemesterticket is part of the semester contribution. Health insurance (100-150) excluded."
@@ -33,18 +33,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German (some English).",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German (some English).",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -73,18 +73,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German (some English).",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German (some English).",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -113,18 +113,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, including a transport ticket. The standard length is three and a half years.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German. Standard period of study 7 semesters (210 ECTS).",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German. Standard period of study 7 semesters (210 ECTS).",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -153,18 +153,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German.",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German.",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -193,18 +193,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: English.",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: English.",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -233,18 +233,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German and English. RWTH's fully English-taught management master's (RWTH Business School) are privately financed with their own tuition, so the standard faculty programme is used.",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: German and English. RWTH's fully English-taught management master's (RWTH Business School) are privately financed with their own tuition, so the standard faculty programme is used.",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -273,18 +273,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: English. 3-semester programme (90 ECTS).",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: English. 3-semester programme (90 ECTS).",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -313,18 +313,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a Germany-wide public transport ticket.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: English.",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Language of instruction: English.",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -353,18 +353,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, including a transport ticket, over about six and a half years. Admission is restricted.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Undergraduate-entry state examination degree (model curriculum), standard period 13 semesters per RWTH's programme page. Admission restricted (NC). Language of instruction: German. Not on the Singapore Medical Council's list of registrable basic medical qualifications (1 Sep 2022 edition).",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA, a statutory body of the university) on the page RWTH's own 'Costs' page refers to for the breakdown. History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Undergraduate-entry state examination degree (model curriculum), standard period 13 semesters per RWTH's programme page. Admission restricted (NC). Language of instruction: German. Not on the Singapore Medical Council's list of registrable basic medical qualifications (1 Sep 2022 edition).",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -400,18 +400,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a transport ticket. Taught in German, with places limited by grade.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA). History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Same page and figures as RWTH's existing programmes, whose history rows are copied. Programme: Psychology (polyvalent) B.Sc., https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bohu/psychologie-polyvalent-b-sc/?lidx=1 (read through the r.jina.ai reader as direct requests to rwth-aachen.de were reset): 6 semesters, 180 ECTS, winter start, language German (proof of German required at enrolment), admission restricted (NC for WS 2026; BaPsy-DGPs test counts from 2025/26); includes the internships required for psychotherapist licensure.",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA). History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Same page and figures as RWTH's existing programmes, whose history rows are copied. Programme: Psychology (polyvalent) B.Sc., https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bohu/psychologie-polyvalent-b-sc/?lidx=1 (read through the r.jina.ai reader as direct requests to rwth-aachen.de were reset): 6 semesters, 180 ECTS, winter start, language German (proof of German required at enrolment), admission restricted (NC for WS 2026; BaPsy-DGPs test counts from 2025/26); includes the internships required for psychotherapist licensure.",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -440,18 +440,18 @@
       "fees": {
         "international": {
           "annualTuition": 0,
-          "annualCompulsoryFees": 750.38,
+          "annualCompulsoryFees": 716.68,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.asta.rwth-aachen.de/en/about-us/finance/",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 375.19 x 2 semesters, the same for every programme.",
+      "feeBasis": "RWTH Aachen charges no tuition for any degree; the figure is just the winter 2026/27 semester contribution of EUR 358.34 x 2 semesters, the same for every programme.",
       "feeChoice": "No tuition is charged for this degree, so only the compulsory semester contribution is counted.",
       "summary": "No tuition, including for international students. The figure is only the compulsory semester contribution, which includes a transport ticket. Taught in German, with about 37 places a year.",
-      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 375.19 x2 (student body 12.62 + mobility 234.57 incl. Deutschlandsemesterticket 226.80 and Zuid-Limburg add-on + Studierendenwerk social contribution 128.00), published by the RWTH student body (AStA). History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Same page and figures as RWTH's existing programmes, whose history rows are copied. Programme: Master Psychology (M.Sc. Psychologie), Institute of Psychology, https://www.psych.rwth-aachen.de/cms/psy/studium/~ijeb/master/?lidx=1: 'all courses in the Master's program are held in German'; four semesters (three lecture semesters plus master's thesis), research-oriented with cognitive, work, personnel, organisational and health psychology; 37 places each winter semester, requires a psychology B.Sc.; application deadline 15 July (institute pages, via search index and reader).",
+      "notes": "No tuition fees at RWTH Aachen (also for international students; RWTH International Student Center FAQ). Compulsory fees = semester contribution for winter semester 2026/27 EUR 358.34 x2 (student body 13.77 + mobility 216.57 incl. Semesterticket 208.80 and Zuid-Limburg add-on 7.77 + Studierendenwerk social contribution 128.00; the AStA page revised it from the EUR 375.19 read earlier, re-read 2026-12-09), published by the RWTH student body (AStA). History: winter 2025/26 EUR 338.05, winter 2024/25 EUR 304.47 per semester (same page). Same page and figures as RWTH's existing programmes, whose history rows are copied. Programme: Master Psychology (M.Sc. Psychologie), Institute of Psychology, https://www.psych.rwth-aachen.de/cms/psy/studium/~ijeb/master/?lidx=1: 'all courses in the Master's program are held in German'; four semesters (three lecture semesters plus master's thesis), research-oriented with cognitive, work, personnel, organisational and health psychology; 37 places each winter semester, requires a psychology B.Sc.; application deadline 15 July (institute pages, via search index and reader).",
       "feeHistory": [
         {
           "feeYear": 2024,

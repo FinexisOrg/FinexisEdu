@@ -18,7 +18,7 @@
       "personal": 555.56
     },
     "sourceUrl": "https://www.tcd.ie/study/international/welcome/cost-of-living/",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-09",
     "sourceType": "official",
     "summary": "Trinity's own estimate for international undergraduates: housing, bills, food, transport and personal costs, spread over 9 months. Excludes immigration fees, health insurance and flights.",
     "notes": "Trinity's 'Cost of Living' page for international students (updated 16 July 2026) gives annual ranges; each is taken at its midpoint and divided by 9 months. Housing = average of Trinity Hall (EUR 7,227, Sept-June) and Kavanagh Court (EUR 12,350) undergraduate accommodation plus utilities EUR 1,000-2,000; food = meals EUR 3,000-5,000; transport = commuting EUR 1,000; personal = miscellaneous EUR 2,500 (personal items, leisure, course materials) plus personal and social EUR 2,000-3,000. Excludes immigration fees, health insurance and airfares. Trinity's own total undergraduate estimate is EUR 19,937-29,050 a year."
@@ -29,16 +29,16 @@
       "field": "computing",
       "name": "Computer Science (BA, integrated MAI)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 29570,
+          "annualTuition": 30450,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to Computer Science (BA, integrated MAI) in 2026/27: €29,570, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -61,6 +61,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 29570,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ]
     },
@@ -69,16 +77,16 @@
       "field": "business",
       "name": "Business, Economic and Social Studies (B.E.S.S.)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 22580,
+          "annualTuition": 23250,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to Business, Economic and Social Studies (B.E.S.S.) in 2026/27: €22,580, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -101,6 +109,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 22580,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ]
     },
@@ -109,16 +125,16 @@
       "field": "engineering",
       "name": "Engineering with Management (BAI, integrated MAI)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 29570,
+          "annualTuition": 30450,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to Engineering with Management (BAI, integrated MAI) in 2026/27: €29,570, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -141,6 +157,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 29570,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ]
     },
@@ -149,16 +173,16 @@
       "field": "sciences",
       "name": "Science (Common Entry)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 29570,
+          "annualTuition": 30450,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to Science (Common Entry) in 2026/27: €29,570, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -181,6 +205,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 29570,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ]
     },
@@ -189,16 +221,16 @@
       "field": "arts",
       "name": "English Studies",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 22580,
+          "annualTuition": 23250,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to English Studies in 2026/27: €22,580, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -221,6 +253,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 22580,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ]
     },
@@ -229,16 +269,16 @@
       "field": "computing",
       "name": "M.Sc. Computer Science",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 27790,
+          "annualTuition": 28760,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU fee of €27,790 for the one-year M.Sc. Computer Science (2026/27 entry), plus €314 in student levies.",
@@ -261,6 +301,14 @@
           "annualCompulsoryFees": 311,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 27790,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     },
@@ -269,16 +317,16 @@
       "field": "business",
       "name": "M.Sc. Management",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 24000,
+          "annualTuition": 24600,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU fee of €24,000 for the one-year M.Sc. Management (2026/27 entry), plus €314 in student levies.",
@@ -301,6 +349,14 @@
           "annualCompulsoryFees": 311,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 24000,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     },
@@ -309,7 +365,7 @@
       "field": "engineering",
       "name": "M.Sc. Engineering",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
           "annualTuition": 27780,
@@ -318,7 +374,7 @@
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU fee of €27,780 for the one-year M.Sc. Engineering (2026/27 entry), plus €314 in student levies.",
@@ -341,6 +397,14 @@
           "annualCompulsoryFees": 311,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 27780,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     },
@@ -349,16 +413,16 @@
       "field": "sciences",
       "name": "M.Sc. Environmental Sciences",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 22520,
+          "annualTuition": 23300,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU fee of €22,520 for the one-year M.Sc. Environmental Sciences (2026/27 entry), plus €314 in student levies.",
@@ -381,6 +445,14 @@
           "annualCompulsoryFees": 311,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 22520,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     },
@@ -389,16 +461,16 @@
       "field": "arts",
       "name": "M.Phil. Modern and Contemporary Literary Studies",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 18180,
+          "annualTuition": 18810,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU fee of €18,180 for this one-year M.Phil. (2026/27 entry), plus €314 in student levies.",
@@ -421,6 +493,14 @@
           "annualCompulsoryFees": 311,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 18180,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     },
@@ -429,16 +509,16 @@
       "field": "law",
       "name": "Law (LL.B.)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 22580,
+          "annualTuition": 23250,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to Law (LL.B.) in 2026/27: €22,580, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -461,6 +541,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 22580,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ],
       "sgRecognition": {
@@ -476,16 +564,16 @@
       "field": "medicine",
       "name": "Medicine (M.B., B.Ch., B.A.O.)",
       "durationYears": 5,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 60000,
+          "annualTuition": 62000,
           "annualCompulsoryFees": 212.75,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's 2026/27 non-EU Medicine fee, shown in its schedule as a maximum of €60,000 a year, plus about €213 in levies; rises 2.33% a year.",
@@ -508,6 +596,14 @@
           "annualCompulsoryFees": 209.75,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 60000,
+          "annualCompulsoryFees": 212.75,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/"
         }
       ],
       "sgRecognition": {
@@ -523,16 +619,16 @@
       "field": "law",
       "name": "LL.M. (Masters in Law)",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 22430,
+          "annualTuition": 23210,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU fee of €22,430 for the one-year LL.M. (2026/27), plus €314 in levies; the specialised LL.M. streams cost the same.",
@@ -553,6 +649,14 @@
           "tier": "international",
           "annualTuition": 21780,
           "annualCompulsoryFees": 311,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 22430,
+          "annualCompulsoryFees": 314,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
@@ -579,7 +683,7 @@
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's official non-EU first-year fee for new entrants to Psychology (B.A.) in 2026/27: €22,580, plus about €213 in student levies; later years rise 2.33% a year.",
@@ -610,16 +714,16 @@
       "field": "psychology",
       "name": "M.Sc. Applied Psychology",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 23100,
+          "annualTuition": 23910,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's €23,100 non-EU fee for the one-year M.Sc. Applied Psychology (2026/27), plus €314 in levies; chosen as its broad taught psychology master's.",
@@ -642,6 +746,14 @@
           "annualCompulsoryFees": 311,
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 23100,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     },
@@ -650,16 +762,16 @@
       "field": "business",
       "name": "M.Sc. Accounting and Analytics (PTBU-AAYT-1F)",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 24000,
+          "annualTuition": 24600,
           "annualCompulsoryFees": 314,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "Trinity's 2026/27 non-EU fee for the Master's in Accounting & Analytics, from its postgraduate fees page, plus student levies and charges of EUR 314.",
@@ -684,6 +796,14 @@
           "oneOffFees": 0,
           "sourceUrl": "https://www.tcd.ie/business/programmes/masters-programmes/msc-in-accounting-and-analytics-/fees/",
           "sourceType": "official"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 24000,
+          "annualCompulsoryFees": 314,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.tcd.ie/courses/postgraduate/fees/"
         }
       ]
     }

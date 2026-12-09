@@ -16,17 +16,22 @@ sources:
     - key: annualCompulsoryFees
       pattern: The current semester fee is €([\d.]+) at Heidelberg University
       multiplier: 2
-  # DAAD national average student expenses (no itemised Heidelberg estimate published)
+  # Heidelberg's own monthly cost ranges for international students; the middle of each range,
+  # as in the data (health insurance left out).
   - university: heidelberg
     country: de
     url: https://www.uni-heidelberg.de/en/study-financing-for-international-students
     parser: html
     targets:
     - key: living.housing
-      pattern: 'Rent \(including utility costs\): EUR ([\d,]+)'
+      pattern: 'Rent: approx\. €([\d,]+) \(student housing\) [–-] approx\. €([\d,]+) \(private market\)'
+      multiplier: 0.5
     - key: living.food
-      pattern: 'Food: EUR ([\d,]+)'
+      pattern: 'Food: approx\. €([\d,]+) [–-] approx\. €([\d,]+)'
+      multiplier: 0.5
     - key: living.transport
-      pattern: 'Transportation costs \(car/public transport\): EUR ([\d,]+)'
+      pattern: 'Public transportation: €([\d,]+) [–-] €([\d,]+)'
+      multiplier: 0.5
     - key: living.personal
-      pattern: 'Recreation, culture and sports: EUR ([\d,]+) Clothing: EUR ([\d,]+) Semester contribution: EUR [\d,]+ Working materials \(books etc\.\): EUR ([\d,]+) Telephone/Internet/radio and TV licence, postage: EUR ([\d,]+) Other expenses: EUR ([\d,]+)'
+      pattern: 'Leisure, clothing, etc\.: approx\. €([\d,]+) [–-] approx\. €([\d,]+)'
+      multiplier: 0.5

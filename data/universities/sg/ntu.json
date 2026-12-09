@@ -31,7 +31,7 @@
         "international": { "annualTuition": 21400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 'All Programmes' tuition rate, one rate for every engineering major. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -59,7 +59,7 @@
         "international": { "annualTuition": 21400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 'All Programmes' tuition rate, fixed for the degree. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -87,7 +87,7 @@
         "international": { "annualTuition": 21800, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 Accountancy/Business tuition rate, one rate for all business majors. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -115,7 +115,7 @@
         "international": { "annualTuition": 58403.07, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/msc/financial-matters",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The EEE school's minimum total for its self-financed MSc, AY2027 one-year intake. Citizen/PR figures are estimated as S$5,000 off the published total; international students pay the full total (incl. GST).",
@@ -139,27 +139,30 @@
       "field": "engineering",
       "name": "MSc (Civil Engineering) (School of Civil and Environmental Engineering)",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
-        "citizen": { "annualTuition": 52232, "annualCompulsoryFees": 0, "oneOffFees": 0 },
-        "pr": { "annualTuition": 52232, "annualCompulsoryFees": 0, "oneOffFees": 0 },
-        "international": { "annualTuition": 57232, "annualCompulsoryFees": 0, "oneOffFees": 0 }
+        "citizen": { "annualTuition": 54524, "annualCompulsoryFees": 0, "oneOffFees": 0 },
+        "pr": { "annualTuition": 54524, "annualCompulsoryFees": 0, "oneOffFees": 0 },
+        "international": { "annualTuition": 59524, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The published AY2026-27 fee for the one-year full-time MSc, incl. GST, the same for all nationalities (MOE subsidy ended from AY2025). Citizen/PR figures take off NTU's S$5,000 subsidy; international students pay the full fee.",
       "feeChoice": "This master's has one published fee for all students before subsidies, which covers the whole one-year programme.",
       "summary": "Total tuition for the one-year programme, including 9% GST. Citizens and PRs pay S$5,000 less (NTU's subsidy for self-financed master's, already taken off); there is no MOE subsidy. Miscellaneous fees are extra.",
-      "notes": "Full-time normal candidature 1 year (2 semesters), 30 AUs; a part-time track also exists. This was NTU's MOE-subsidised engineering master's by coursework: the CEE programme page states MOE subsidy remains available to Singaporeans/PRs in the AY2024 intake but 'will not be available from AY2025 onwards', so all students admitted from AY2025 pay the non-subsidised fee. Current figures: 'Tuition fee for AY2026-2027 (based on minimum candidature)' S$57,232 full-time, incl. prevailing 9% GST, one fee for all nationalities (international row). Fix 2026-10-16: the citizen and PR rows were S$57,232 with no subsidy, because the NTU Graduate Admissions financial-matters page names only the academic years starting in 2024 and 2025; but the programme page (re-read 2026-10-16) states under 'Financial Aid (Applicable only from AY2025 Aug Intake)', with no end date and next to the AY2026-2027 fee, that Singaporeans and PRs in self-funded master's by coursework 'will enjoy a $5,000 subsidy', and every sibling self-financed master's in this file applies it for 2026. Citizen and PR rows are now DERIVED as S$57,232 - S$5,000 = S$52,232. History: 2025 intake from the same page, 'Tuition fee for AY2025-2026' S$55,030.78 incl. GST for all nationalities (international row); the 2025 citizen and PR rows are DERIVED as S$55,030.78 minus the S$5,000 NTU subsidy for Singaporeans and PRs enrolling in self-financed master's by coursework programmes, which the NTU Graduate Admissions financial-matters page states applies 'for academic year starting in 2025' = S$50,030.78 (deducted from the GST-inclusive total). 2024 intake (MOE-subsidised) from the NTU Graduate Admissions 'Tuition Fees for Graduate (Coursework)' AY2026-2027 PDF, table B1.3a (Full-Time Students Admitted in AY2024-2025, School of Civil and Environmental Engineering, M.Sc. (Civil Eng.)): Singapore Citizen S$9,750 and PR S$17,400 per academic year, subsidised, excl. GST (GST borne by MOE); the subsidised international fee is 'N.A.', so the 2024 international row is the non-subsidised fee S$48,940 incl. 9% GST. Checked 2026-10-16 against that PDF (table B1.3a, Laboratory Based, School of Civil and Environmental Engineering, M.Sc. (Civil Eng.): Non-Subsidised S$48,940, Singapore Citizen S$9,750, Singapore PR S$17,400, International N.A.): the S$9,750 citizen figure is correct. It is the MOE-subsidised AY2024 rate (the same S$9,750 appears for AY2022 and AY2023 entrants), so the jump to S$50,030.78 in 2025 is the end of MOE subsidy for this programme, not a data error. Excludes miscellaneous fees. Fix 2026-10-15: GST uncertainty resolved, figures confirmed. The CEE programme page states 'Fees listed are inclusive of the prevailing Goods and Services Tax (GST)' and, under 'Financial Aid (Applicable only from AY2025 Aug Intake)', that Singaporeans and PRs in self-funded master's by coursework programmes 'will enjoy a $5,000 subsidy'; NTU's Post-graduate Incentives page says the subsidy is disbursed to 'offset the tuition fees charged' each semester, i.e. a flat S$5,000 against the GST-inclusive bill (NTU labels only the alumni 10% rebate as before GST). The AY2025 citizen/PR rows (S$55,030.78 - 5,000 = S$50,030.78) stand. Sources: https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering and https://www.ntu.edu.sg/admissions/graduate/financialmatters/ntupgi (read 2026-10-15). URL fix 2026-10-15: the CEE school page (ntu.edu.sg/cee/admissions/programmes/graduate-programmes/detail/...) now returns 404; the programme moved to the College of Engineering programme page (sourceUrl), which shows the same AY2025-2026 S$55,030.78 and AY2026-2027 S$57,232 blocks and now also AY2027-2028 S$59,524 (not yet used).",
+      "notes": "Full-time normal candidature 1 year (2 semesters), 30 AUs; a part-time track also exists. This was NTU's MOE-subsidised engineering master's by coursework: the CEE programme page states MOE subsidy remains available to Singaporeans/PRs in the AY2024 intake but 'will not be available from AY2025 onwards', so all students admitted from AY2025 pay the non-subsidised fee. Current figures: 'Tuition fee for AY2026-2027 (based on minimum candidature)' S$57,232 full-time, incl. prevailing 9% GST, one fee for all nationalities (international row). Fix 2026-10-16: the citizen and PR rows were S$57,232 with no subsidy, because the NTU Graduate Admissions financial-matters page names only the academic years starting in 2024 and 2025; but the programme page (re-read 2026-10-16) states under 'Financial Aid (Applicable only from AY2025 Aug Intake)', with no end date and next to the AY2026-2027 fee, that Singaporeans and PRs in self-funded master's by coursework 'will enjoy a $5,000 subsidy', and every sibling self-financed master's in this file applies it for 2026. Citizen and PR rows are now DERIVED as S$57,232 - S$5,000 = S$52,232. History: 2025 intake from the same page, 'Tuition fee for AY2025-2026' S$55,030.78 incl. GST for all nationalities (international row); the 2025 citizen and PR rows are DERIVED as S$55,030.78 minus the S$5,000 NTU subsidy for Singaporeans and PRs enrolling in self-financed master's by coursework programmes, which the NTU Graduate Admissions financial-matters page states applies 'for academic year starting in 2025' = S$50,030.78 (deducted from the GST-inclusive total). 2024 intake (MOE-subsidised) from the NTU Graduate Admissions 'Tuition Fees for Graduate (Coursework)' AY2026-2027 PDF, table B1.3a (Full-Time Students Admitted in AY2024-2025, School of Civil and Environmental Engineering, M.Sc. (Civil Eng.)): Singapore Citizen S$9,750 and PR S$17,400 per academic year, subsidised, excl. GST (GST borne by MOE); the subsidised international fee is 'N.A.', so the 2024 international row is the non-subsidised fee S$48,940 incl. 9% GST. Checked 2026-10-16 against that PDF (table B1.3a, Laboratory Based, School of Civil and Environmental Engineering, M.Sc. (Civil Eng.): Non-Subsidised S$48,940, Singapore Citizen S$9,750, Singapore PR S$17,400, International N.A.): the S$9,750 citizen figure is correct. It is the MOE-subsidised AY2024 rate (the same S$9,750 appears for AY2022 and AY2023 entrants), so the jump to S$50,030.78 in 2025 is the end of MOE subsidy for this programme, not a data error. Excludes miscellaneous fees. Fix 2026-10-15: GST uncertainty resolved, figures confirmed. The CEE programme page states 'Fees listed are inclusive of the prevailing Goods and Services Tax (GST)' and, under 'Financial Aid (Applicable only from AY2025 Aug Intake)', that Singaporeans and PRs in self-funded master's by coursework programmes 'will enjoy a $5,000 subsidy'; NTU's Post-graduate Incentives page says the subsidy is disbursed to 'offset the tuition fees charged' each semester, i.e. a flat S$5,000 against the GST-inclusive bill (NTU labels only the alumni 10% rebate as before GST). The AY2025 citizen/PR rows (S$55,030.78 - 5,000 = S$50,030.78) stand. Sources: https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering and https://www.ntu.edu.sg/admissions/graduate/financialmatters/ntupgi (read 2026-10-15). URL fix 2026-10-15: the CEE school page (ntu.edu.sg/cee/admissions/programmes/graduate-programmes/detail/...) now returns 404; the programme moved to the College of Engineering programme page (sourceUrl), which shows the same AY2025-2026 S$55,030.78 and AY2026-2027 S$57,232 blocks and now also AY2027-2028 S$59,524 (not yet used). Update 2026-12-09: moved to feeYear 2027 from the same page, 'Tuition fee for AY2027-2028 (based on minimum candidature)' S$59,524 incl. GST (international row). The page still states under Financial Aid that Singaporeans and PRs in self-funded master's by coursework 'will enjoy a $5,000 subsidy', so the citizen and PR rows stay DERIVED as S$59,524 - S$5,000 = S$54,524 (the scraper rule now takes the subsidy off and stops matching if that sentence goes). The 2026 figures are kept as history.",
       "feeHistory": [
         { "feeYear": 2025, "tier": "citizen", "annualTuition": 50030.78, "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering" },
         { "feeYear": 2025, "tier": "pr", "annualTuition": 50030.78, "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering" },
         { "feeYear": 2025, "tier": "international", "annualTuition": 55030.78, "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering" },
         { "feeYear": 2024, "tier": "citizen", "annualTuition": 9750, "sourceUrl": "https://www.ntu.edu.sg/media/docs/default-source/graduate-admissions/coursework/fees/ay2026-2027coursework-fees.pdf?sfvrsn=a85bcafb_1" },
         { "feeYear": 2024, "tier": "pr", "annualTuition": 17400, "sourceUrl": "https://www.ntu.edu.sg/media/docs/default-source/graduate-admissions/coursework/fees/ay2026-2027coursework-fees.pdf?sfvrsn=a85bcafb_1" },
-        { "feeYear": 2024, "tier": "international", "annualTuition": 48940, "sourceUrl": "https://www.ntu.edu.sg/media/docs/default-source/graduate-admissions/coursework/fees/ay2026-2027coursework-fees.pdf?sfvrsn=a85bcafb_1" }
+        { "feeYear": 2024, "tier": "international", "annualTuition": 48940, "sourceUrl": "https://www.ntu.edu.sg/media/docs/default-source/graduate-admissions/coursework/fees/ay2026-2027coursework-fees.pdf?sfvrsn=a85bcafb_1" },
+        { "feeYear": 2026, "tier": "citizen", "annualTuition": 52232, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering" },
+        { "feeYear": 2026, "tier": "pr", "annualTuition": 52232, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering" },
+        { "feeYear": 2026, "tier": "international", "annualTuition": 57232, "annualCompulsoryFees": 0, "oneOffFees": 0, "sourceUrl": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-civil-engineering" }
       ]
     },
     {
@@ -174,7 +177,7 @@
         "international": { "annualTuition": 65748.8, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The published AY2027 total for the one-year MSAI (incl. GST). Citizen/PR figures are estimated: the published S$5,000 NTU subsidy plus S$5,000 school study grant are taken off; international students pay the full total.",
@@ -205,7 +208,7 @@
         "international": { "annualTuition": 92955.2, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/business/admissions/graduate-studies/nanyang-mba/admissions",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The published AY2027 Nanyang MBA tuition plus 9% GST for the 12-month programme. Citizen/PR figures are estimated as 90% of it (10% study grant); international students pay the full fee.",
@@ -236,7 +239,7 @@
         "international": { "annualTuition": 91250, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 'Medicine' tuition rate, the same in all five years. Singaporeans and PRs pay the much lower MOE-subsidised rate, international students the far higher rate (incl. GST).",
@@ -271,7 +274,7 @@
         "international": { "annualTuition": 21400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 'All Programmes' tuition rate, which covers every humanities and social-science major. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -299,7 +302,7 @@
         "international": { "annualTuition": 21400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 'All Programmes' tuition rate, which covers every science major. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -327,7 +330,7 @@
         "international": { "annualTuition": 15800, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/media/docs/default-source/graduate-admissions/coursework/fees/ay2026-2027coursework-fees.pdf?sfvrsn=a85bcafb_1",
-      "lastVerified": "2026-10-01",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026-27 subsidised fee for RSIS's one-year MSc programmes (International Relations and three sister MScs share it). Citizens and PRs pay slightly different subsidised rates; international students pay more (incl. GST).",
@@ -355,7 +358,7 @@
         "international": { "annualTuition": 64841.92, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-analytics",
-      "lastVerified": "2026-10-02",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "The published AY2027/28 fee for the one-year MSc Analytics (incl. GST). Citizen/PR figures are estimated by deducting the published study grants (larger for Citizens than PRs); international students pay the full fee.",
@@ -386,7 +389,7 @@
         "international": { "annualTuition": 21400, "annualCompulsoryFees": 0, "oneOffFees": 0 }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-05",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "Psychology pays NTU's 'All Programmes' tuition rate for AY2026/27. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -430,7 +433,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "bachelor",
       "field": "arts",
@@ -460,7 +463,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "bachelor",
       "field": "sciences",
@@ -490,7 +493,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "bachelor",
       "field": "sciences",
@@ -519,7 +522,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -549,7 +552,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -578,7 +581,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "psychology",
@@ -607,7 +610,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -636,7 +639,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -665,7 +668,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -694,7 +697,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -723,7 +726,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -752,7 +755,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "psychology",
@@ -781,7 +784,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -810,7 +813,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "sciences",
@@ -839,7 +842,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "sciences",
@@ -868,7 +871,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "sciences",
@@ -897,7 +900,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "sciences",
@@ -926,7 +929,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "arts",
@@ -955,7 +958,7 @@
     {
       "partner": "nie",
       "sourceType": "official",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "cohortLocked": true,
       "level": "master",
       "field": "sciences",
@@ -1005,7 +1008,7 @@
         }
       },
       "sourceUrl": "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's AY2026/27 Accountancy tuition rate (shares the Business row), fixed for the degree. Singaporeans and PRs pay the MOE-subsidised rate, international students the higher rate (incl. GST).",
@@ -1075,7 +1078,7 @@
         }
       },
       "sourceUrl": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-accountancy/admissions",
-      "lastVerified": "2026-10-15",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": true,
       "feeBasis": "NTU's published 2027-intake programme fee for the 12-month MSc in Accountancy (incl. GST), the same for all nationalities. Citizens and PRs get a S$5,000 grant; a one-time S$610 fee is extra for all.",

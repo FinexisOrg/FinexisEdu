@@ -88,16 +88,6 @@ sources:
       pattern: Medicine \$ ?[\d,]+ \$ ?[\d,]+ \$ ?[\d,]+ \$ ?([\d,]+)
   - university: ntu
     country: sg
-    url: https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/msc/financial-matters
-    parser: html
-    targets:
-    - level: master
-      field: engineering
-      programme: School of EEE
-      tier: international
-      pattern: AY ?\d{4} \(from Aug \d{4}\) S\$[\d,.]+ ?\* S\$[\d,.]+ ?\* S\$([\d,.]+) ?\* \*Inclusive
-  - university: ntu
-    country: sg
     url: https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence
     parser: html
     year_pattern: The tuition fees for Academic Year (\d{4})/\d{4}
@@ -519,6 +509,9 @@ sources:
     country: au
     url: https://ask.unimelb.edu.au/faq/5570/student-services-and-amenities-fee-ssaf/
     parser: html
+    # Since 2026-12 this redirects to students.unimelb.edu.au, which answers automated requests with
+    # a bot-protection challenge, so it is checked by hand. Remove `manual: true` to retry.
+    manual: true
     targets:
     - key: annualCompulsoryFees
       pattern: International fee-paying student No \$ ?([\d,.]+)
@@ -567,12 +560,16 @@ sources:
     - level: bachelor
       field: medicine
       pattern: to complete degree \$ ?[\d,]+\* Fees \d{4} Indicative first year full fee \$ ?([\d,]+)
-  # UNSW has no standalone LLB; the law programme uses the international undergraduate LAWS per-UOC
-  # rate x 48 UOC. The undergraduate table comes first on the page, so the first LAWS row is the one.
+  # UNSW has no standalone LLB; the law programme's later years use the international undergraduate
+  # LAWS per-UOC rate x 48 UOC, but its first year is UNSW's indicative Arts/Law first-year fee, which
+  # this page doesn't give. A scraped LAWS figure would overwrite that year-1 fee, and the page now
+  # has a 2026 and a 2027 tab, so the first LAWS row is no longer the newest year (December 2026:
+  # 2026 A$1,185, 2027 A$1,245 per UOC). Kept up to date by hand.
   - university: unsw
     country: au
     url: https://www.unsw.edu.au/student/managing-your-studies/fees/international
     parser: html
+    manual: true
     year_pattern: (\d{4}) tuition fees Personalise
     targets:
     - level: bachelor
@@ -1171,13 +1168,14 @@ sources:
     parser: html
     targets:
     - key: annualCompulsoryFees
-      pattern: In 2026 the fee is \$ ?([\d.]+) per point
+      # The year goes only to programmes whose fees are for that year.
+      pattern: In (?P<year>\d{4}) the fee is \$ ?([\d.]+) per point
       multiplier: 120
       # 180 points over 15 months, so 144 points a year
       exclude: [Master of Professional Accounting]
     - key: annualCompulsoryFees
       programme: Master of Professional Accounting
-      pattern: In 2026 the fee is \$ ?([\d.]+) per point
+      pattern: In (?P<year>\d{4}) the fee is \$ ?([\d.]+) per point
       multiplier: 144
   - university: auckland
     country: nz

@@ -18,7 +18,7 @@
       "personal": 460
     },
     "sourceUrl": "https://www.universityofgalway.ie/global-galway/studyinireland/feesfinance/non-eupostgraduate/",
-    "lastVerified": "2026-09-30",
+    "lastVerified": "2026-12-09",
     "sourceType": "official",
     "summary": "The university's own monthly budget for international students (rent, bills, food, books, personal costs) for 9 months. It has no transport line and its rent figure is well below current Galway rents.",
     "notes": "University of Galway Global 'Average Monthly Cost of Living' table for international students: accommodation EUR 400 + utilities EUR 80 = housing; food EUR 260; personal = books and study materials EUR 60 + clothes/laundry EUR 60 + recreation EUR 180 + other EUR 160; total EUR 1,200 a month. The table has no transport line, so transport is 0. The page is undated (read 2026-09-30) and its accommodation figure is far below current Galway rents; the university's accommodation service says a single room in a shared house is c. EUR 700-1,200 a month. The university's separate cost-of-living page lists only item prices, not a budget."
@@ -29,16 +29,16 @@
       "field": "computing",
       "name": "BSc Computer Science and Information Technology (GY350)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 27640,
+          "annualTuition": 29550,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU fee for the BSc Computer Science and Information Technology (GY350) in University of Galway's official 2026/27 fee table: €27,640 a year, including the €140 student levy.",
@@ -61,6 +61,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20241209032143/https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 27640,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
         }
       ]
     },
@@ -69,16 +77,16 @@
       "field": "business",
       "name": "Bachelor of Commerce (GY201)",
       "durationYears": 3,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 19390,
+          "annualTuition": 20650,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU fee for the Bachelor of Commerce (GY201) in University of Galway's official 2026/27 fee table: €19,390 a year, including the €140 student levy.",
@@ -101,6 +109,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20240221210207/https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 19390,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
         }
       ]
     },
@@ -109,16 +125,16 @@
       "field": "engineering",
       "name": "Bachelor and Master of Engineering (Civil) (GY402)",
       "durationYears": 5,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 27640,
+          "annualTuition": 29550,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU fee for the Bachelor and Master of Engineering (Civil) (GY402) in University of Galway's official 2026/27 fee table: €27,640 a year, including the €140 student levy.",
@@ -141,6 +157,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20241209032143/https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 27640,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
         }
       ]
     },
@@ -149,16 +173,16 @@
       "field": "sciences",
       "name": "Bachelor of Science (GY301)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 27640,
+          "annualTuition": 29550,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU fee for the undenominated Bachelor of Science (GY301) in Galway's official 2026/27 fee table: €27,640 a year, including the €140 student levy.",
@@ -181,6 +205,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20241209032143/https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 27640,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
         }
       ]
     },
@@ -189,16 +221,16 @@
       "field": "arts",
       "name": "Bachelor of Arts (Joint-Honours) (GY101)",
       "durationYears": 3,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 19390,
+          "annualTuition": 20650,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU fee for the Bachelor of Arts (Joint-Honours) (GY101) in University of Galway's official 2026/27 fee table: €19,390 a year, including the €140 student levy.",
@@ -221,6 +253,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20241209032143/https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 19390,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
         }
       ]
     },
@@ -229,22 +269,22 @@
       "field": "computing",
       "name": "MSc Computer Science - Data Analytics",
       "durationYears": 1,
-      "feeYear": 2025,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 28140,
+          "annualTuition": 29450,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
-      "lastVerified": "2026-10-07",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €28,140 non-EU fee for 2025/26 (levy included) for the one-year MSc Computer Science – Data Analytics in Galway's fee table; the 2026/27 fee is not yet out.",
       "feeChoice": "This master's own fee from the latest published table is used, as the newer fee is not yet out.",
       "summary": "Tuition for the 1-year full-time master's for international (non-EU) students, including the EUR 140 student levy. The 2026/27 fee is not yet published.",
-      "notes": "University of Galway postgraduate fee table, non-EU column, re-checked 2026-10-07: 'Computer Science - Data Analytics (MSc)' (PAC MSC-CSD) is still listed only at EUR 28,140 p.a. 2025/2026, levy-inclusive; 1 year full-time. No 2026/27 figure is published yet. The EUR 28,640 previously recorded here as 2026/27 is the 2026/27 fee of the separate Computer Science-Artificial Intelligence MSc (MSC-MAI). The 2025/26 figure matches the Postgraduate Prospectus 2025 (PDF), 'Non-EU Fees' column, EUR 28,000 p.a. plus the EUR 140 student levy. 2024/25 row: Wayback Machine capture of 9 Aug 2024 of the official postgraduate fee table, International (non-EU) fee column: MSC-CSD 'Computer Science—Data Analytics (MSc)' 'EUR 27,000 p.a. (EUR 27,140 p.a. including levy) 2024/25'; levy-inclusive figure recorded. Archive links 2026-10-15 (the original page is gone or now shows a later year): 2024 row: Wayback Machine copy dated 2023-12-04, the same capture (same timestamp) as the Common Crawl copy (CC-MAIN-2023-50) in which the figure was re-checked.",
+      "notes": "University of Galway postgraduate fee table, non-EU column, re-checked 2026-10-07: 'Computer Science - Data Analytics (MSc)' (PAC MSC-CSD) is still listed only at EUR 28,140 p.a. 2025/2026, levy-inclusive; 1 year full-time. No 2026/27 figure is published yet. The EUR 28,640 previously recorded here as 2026/27 is the 2026/27 fee of the separate Computer Science-Artificial Intelligence MSc (MSC-MAI). The 2025/26 figure matches the Postgraduate Prospectus 2025 (PDF), 'Non-EU Fees' column, EUR 28,000 p.a. plus the EUR 140 student levy. 2024/25 row: Wayback Machine capture of 9 Aug 2024 of the official postgraduate fee table, International (non-EU) fee column: MSC-CSD 'Computer Science—Data Analytics (MSc)' 'EUR 27,000 p.a. (EUR 27,140 p.a. including levy) 2024/25'; levy-inclusive figure recorded. Archive links 2026-10-15 (the original page is gone or now shows a later year): 2024 row: Wayback Machine copy dated 2023-12-04, the same capture (same timestamp) as the Common Crawl copy (CC-MAIN-2023-50) in which the figure was re-checked. Update 2026-12-09: the postgraduate fee table now lists 1CSD1 'Computer Science - Data Analytics (MSc)' at EUR 29,450 p.a. 2027/28 (non-EU, incl. levy), so feeYear moved from 2025 to 2027; Galway never published a separate 2026/27 figure for this course, so there is no 2026 row (the calculator projects that year).",
       "feeHistory": [
         {
           "feeYear": 2024,
@@ -253,6 +293,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20231204063955/https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
+        },
+        {
+          "feeYear": 2025,
+          "tier": "international",
+          "annualTuition": 28140,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
         }
       ]
     },
@@ -270,7 +318,7 @@
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €21,640 non-EU fee (levy included) for the one-year MSc Business Analytics in Galway's 2026/27 postgraduate fee table.",
@@ -301,16 +349,16 @@
       "field": "engineering",
       "name": "ME Civil Engineering",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 28640,
+          "annualTuition": 29450,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €28,640 non-EU fee (levy included) for the one-year ME Civil Engineering in Galway's 2026/27 postgraduate fee table.",
@@ -333,6 +381,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20231204063955/https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 28640,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
         }
       ]
     },
@@ -341,16 +397,16 @@
       "field": "sciences",
       "name": "MSc Biomedical Genomics",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 28640,
+          "annualTuition": 29450,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €28,640 non-EU fee (levy included) for the one-year MSc Biomedical Genomics in Galway's 2026/27 postgraduate fee table.",
@@ -373,6 +429,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20231204063955/https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 28640,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
         }
       ]
     },
@@ -381,16 +445,16 @@
       "field": "arts",
       "name": "MA English",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 19440,
+          "annualTuition": 19950,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €19,440 non-EU fee (levy included) for the one-year MA English in Galway's 2026/27 postgraduate fee table.",
@@ -413,6 +477,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20231204063955/https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 19440,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
         }
       ]
     },
@@ -421,16 +493,16 @@
       "field": "law",
       "name": "Law (BCL) (GY251)",
       "durationYears": 4,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 19390,
+          "annualTuition": 20650,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/",
-      "lastVerified": "2026-09-30",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The non-EU fee for the Law (BCL) (GY251) in University of Galway's official 2026/27 fee table: €19,390 a year, including the €140 student levy.",
@@ -453,6 +525,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20241209032143/https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 19390,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/undergraduate-fees/"
         }
       ],
       "sgRecognition": {
@@ -515,16 +595,16 @@
       "field": "law",
       "name": "LLM (General) (1ML28)",
       "durationYears": 1,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 20540,
+          "annualTuition": 21150,
           "annualCompulsoryFees": 0,
           "oneOffFees": 0
         }
       },
       "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/",
-      "lastVerified": "2026-10-04",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
       "feeBasis": "The €20,540 non-EU fee (levy included) for the one-year LLM (General) in Galway's 2026/27 postgraduate fee table.",
@@ -547,6 +627,14 @@
           "annualCompulsoryFees": 0,
           "oneOffFees": 0,
           "sourceUrl": "https://web.archive.org/web/20231204063955/https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
+        },
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 20540,
+          "annualCompulsoryFees": 0,
+          "oneOffFees": 0,
+          "sourceUrl": "https://www.universityofgalway.ie/student-fees/how-much/postgraduate-fees/"
         }
       ],
       "sgRecognition": {
