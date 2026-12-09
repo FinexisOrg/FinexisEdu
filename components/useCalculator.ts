@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import {
   calculate,
   hasRateFor,
+  PRICE_BASE_YEAR,
   toSgd,
   type CalcResult,
   type Residency,
@@ -75,8 +76,10 @@ export interface Selection extends Option {
     oneOffFees: number;
     living: number;
   };
-  /** Tuition at 2026 prices; `yearsSgd.tuition` minus this is the expected price rises. */
+  /** Tuition at `priceBaseYear` prices; `yearsSgd.tuition` minus this is the expected price rises. */
   tuitionAtBaseYearSgd: number;
+  /** The year whose prices the Inflation comparison holds tuition at: the current year. */
+  priceBaseYear: number;
   /** Living costs, when included and the university has an estimate. */
   living: LivingResult | null;
   /** Why living costs are missing when they were asked for. */
@@ -347,6 +350,8 @@ export function useCalculator({
   const thisYear = Number(today.slice(0, 4));
   // A degree can't start in a year that has already gone.
   const minStartYear = Math.max(MIN_START_YEAR, thisYear);
+  // "At today's prices" in the Inflation comparison: this year's prices.
+  const priceBaseYear = Math.max(PRICE_BASE_YEAR, thisYear);
   const countryByCode = useMemo(
     () => new Map(countries.map((c) => [c.code, c])),
     [countries],
@@ -481,6 +486,7 @@ export function useCalculator({
         startYear,
         feeIncrease,
         strictTier: o.university.country === "sg",
+        priceBaseYear,
       });
       const sgd = (n: number) => toSgd(n, o.university.currency, fx);
       const sum = (pick: (y: CalcResult["years"][number]) => number) =>
@@ -541,6 +547,7 @@ export function useCalculator({
           living: living?.totalSgd ?? 0,
         },
         tuitionAtBaseYearSgd: sum((y) => y.tuitionAtBaseYear),
+        priceBaseYear,
         living,
         livingNote,
       };

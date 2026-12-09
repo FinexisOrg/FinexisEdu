@@ -9,6 +9,6 @@ sources:
   # living-cost estimate (checked by hand; see livingCosts.notes in the data file)
   - university: ude
     country: de
-    url: https://www.study-in-germany.de/en/plan-your-studies/requirements/proof-of-financial-resources/
+    url: https://www.study-in-germany.com/en/plan-your-studies/requirements/proof-of-financing/
     parser: html
     manual: true

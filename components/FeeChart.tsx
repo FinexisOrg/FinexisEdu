@@ -17,7 +17,7 @@ export const SEGMENTS = [
 export type SegmentKey = (typeof SEGMENTS)[number]["key"];
 /**
  * What the bars compare: the whole total (stacked), one part of it, or
- * tuition split into its 2026 price and the expected rises since.
+ * tuition split into its price this year and the expected rises after.
  */
 export type CompareCategory = "total" | SegmentKey | "inflation";
 
@@ -34,21 +34,28 @@ const segmentPart = (seg: (typeof SEGMENTS)[number]): ChartPart => ({
   value: (s) => s.yearsSgd[seg.key],
 });
 
+/** The year the Inflation comparison holds prices at: this year, carried on each selection. */
+export function baseYearOf(selections: Selection[]): number {
+  return selections[0]?.priceBaseYear ?? PRICE_BASE_YEAR;
+}
+
 /** Tuition split for the Inflation comparison. */
-export const INFLATION_PARTS: ChartPart[] = [
-  {
-    key: "base",
-    label: `Tuition at ${PRICE_BASE_YEAR} prices`,
-    color: "bg-series-1",
-    value: (s) => s.tuitionAtBaseYearSgd,
-  },
-  {
-    key: "rise",
-    label: "Expected price increase",
-    color: "bg-series-5",
-    value: (s) => Math.max(0, s.yearsSgd.tuition - s.tuitionAtBaseYearSgd),
-  },
-];
+export function inflationParts(year: number): ChartPart[] {
+  return [
+    {
+      key: "base",
+      label: `Tuition at ${year} prices`,
+      color: "bg-series-1",
+      value: (s) => s.tuitionAtBaseYearSgd,
+    },
+    {
+      key: "rise",
+      label: "Expected price increase",
+      color: "bg-series-5",
+      value: (s) => Math.max(0, s.yearsSgd.tuition - s.tuitionAtBaseYearSgd),
+    },
+  ];
+}
 
 /** The pieces each bar is drawn from, and the cost parts any selection has. */
 export function chartParts(selections: Selection[], category: CompareCategory) {
@@ -59,7 +66,7 @@ export function chartParts(selections: Selection[], category: CompareCategory) {
     category === "total"
       ? used
       : category === "inflation"
-        ? INFLATION_PARTS
+        ? inflationParts(baseYearOf(selections))
         : SEGMENTS.filter((seg) => seg.key === category).map(segmentPart);
   return { used, segments };
 }
@@ -81,16 +88,18 @@ export function valueFor(s: Selection, category: CompareCategory): number {
   return s.yearsSgd[category];
 }
 
-export function chartTitle(category: CompareCategory, includeLiving: boolean): string {
+export function chartTitle(category: CompareCategory, includeLiving: boolean, year = PRICE_BASE_YEAR): string {
   if (category === "total") return includeLiving ? "Total cost in SGD" : "Total fees in SGD";
-  if (category === "inflation") return `Tuition in SGD: ${PRICE_BASE_YEAR} prices and expected rises`;
+  if (category === "inflation") return `Tuition in SGD: ${year} prices and expected rises`;
   return `${SEGMENTS.find((seg) => seg.key === category)?.label ?? ""} in SGD`;
 }
 
 const percent = (x: number) => `${Number((x * 100).toFixed(1))}%`;
 
 /** One line under the Inflation chart saying what the two colours mean. */
-export const INFLATION_CAPTION = `Tuition held at ${PRICE_BASE_YEAR} prices, plus the rises expected by each year of study. Rises a university has already published for later years count as rises.`;
+export function inflationCaption(year: number): string {
+  return `Tuition held at ${year} prices, plus the rises expected by each year of study. Rises a university has already published for later years count as rises.`;
+}
 
 /** What one bar is made of, for the hover tooltip and the tap-to-open breakdown. */
 export function Breakdown({
@@ -103,8 +112,9 @@ export function Breakdown({
   used: ChartPart[];
 }) {
   const inflation = category === "inflation";
-  const rows = inflation ? INFLATION_PARTS : used;
-  const rise = INFLATION_PARTS[1].value(s);
+  const parts = inflationParts(s.priceBaseYear);
+  const rows = inflation ? parts : used;
+  const rise = parts[1].value(s);
   return (
     <>
       {rows.map((part) => (
@@ -129,7 +139,7 @@ export function Breakdown({
           <dd>
             {percent(rise / s.yearsSgd.tuition)} of the tuition is expected price rises. Fees
             are projected to rise {percent(s.feeIncrease)} a year; rises a university has
-            already published for years after {PRICE_BASE_YEAR} count as price rises too.
+            already published for years after {s.priceBaseYear} count as price rises too.
           </dd>
         </div>
       )}
@@ -153,7 +163,7 @@ export default function FeeChart({
   const [hover, setHover] = useState<string | null>(null);
   const { used, segments } = chartParts(selections, category);
   const max = Math.max(...selections.map((s) => valueFor(s, category)), 1);
-  const title = chartTitle(category, includeLiving);
+  const title = chartTitle(category, includeLiving, baseYearOf(selections));
   const hovered = selections.find((s) => s.key === hover);
   const hoveredAt = selections.findIndex((s) => s.key === hover);
   const column = "w-full max-w-44 min-w-0";
@@ -174,7 +184,7 @@ export default function FeeChart({
           </span>
         )}
       </figcaption>
-      {category === "inflation" && <p className="mt-1 text-xs text-muted">{INFLATION_CAPTION}</p>}
+      {category === "inflation" && <p className="mt-1 text-xs text-muted">{inflationCaption(baseYearOf(selections))}</p>}
 
       <div className="relative mt-8">
         {/* Plot: a fixed-height area whose bottom edge is the shared baseline. */}

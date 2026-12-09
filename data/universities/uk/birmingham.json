@@ -12,16 +12,16 @@
     "year": 2026,
     "months": 10,
     "monthly": {
-      "housing": 650.0,
-      "food": 260.0,
+      "housing": 693.33,
+      "food": 387.83,
       "transport": 108.33,
-      "personal": 346.67
+      "personal": 446.33
     },
-    "sourceUrl": "https://www.birmingham.ac.uk/study/support/moneyadvice/living",
-    "lastVerified": "2026-10-08",
+    "sourceUrl": "https://www.birmingham.ac.uk/study/student-experience/advice-support/money-advice/living-costs",
+    "lastVerified": "2026-12-09",
     "sourceType": "official",
-    "summary": "The university's own weekly budget for a 42-week year: a self-catered university room with bills included, food and toiletries, travel, course costs and social spending. Deposits, insurance and the TV licence are left out.",
-    "notes": "Rung A. University of Birmingham Money Advice 'Living costs' page, 'Essential weekly costs (based on a 42-week academic session)' and 'Variable weekly costs (average)'. Weekly figures converted to monthly at 52/12 (x4.3333); months = 10 because 42 weeks is 9.7 months. Housing = 'Self Catered (Univ.)' rent GBP 150/week with gas, electric, water and Wi-Fi included (meal-plan halls are 175 incl. food; a private house is 100 rent + 11 gas/electric + 3 water). Food = food 50 + toiletries 5 + laundry 5 = 60/week. Transport = 'Travel' 25/week. Personal = course costs 18 + social/memberships 50 + clothing 10 + mobile 2 = 80/week (internet 5 excluded because the page says it is not needed in university accommodation). Excluded: one-off initial costs (deposit up to 550, bedding, possessions insurance 80, TV licence 154.50, police registration 34). The page states no academic year; some one-off items (police registration, TV licence 154.50) are pre-2022 rates, so the page may not have been refreshed recently; year set to the current 2026/27 page."
+    "summary": "The university's own weekly budget for a 42-week year: a university room with a shared bathroom and bills included, food and toiletries, travel, course costs and social spending. Deposits, insurance and the TV licence are left out.",
+    "notes": "Rung A. University of Birmingham 'Student living costs' page (money advice; the old /study/support/moneyadvice/living page returns 404 from 2026-12), read 2026-12-09: 'Weekly living costs in University accommodation' table (42-week contract) plus the 'Typical weekly cost' table for other costs; ranges, midpoints used (living-cost method). Weekly figures converted to monthly at 52/12 (x4.3333); months = 10 because 42 weeks is 9.7 months. Housing = shared-bathroom University room GBP 107-213/week (midpoint 160), bills and Wi-Fi included (en-suite 189-261). Food = groceries/eating out 50-100 (75) + toiletries 5-10 (7.5) + laundry 7 = 89.5/week. Transport = travel 20-30 (25)/week. Personal = course material 10-30 (20) + socialising and memberships 60 + clothing 15-25 (20) + mobile 3 = 103/week. Excluded: one-off costs (deposit, bedding 25-40, contents insurance about 80/year, TV licence 180). Previous figures (page read 2026-10-08): rent 150, food 60, travel 25, personal 80 a week."
   },
   "programmes": [
     {

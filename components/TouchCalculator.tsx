@@ -16,7 +16,7 @@ import {
 } from "@/lib/format";
 import { FIELDS, LEVELS, type Field, type Partner } from "@/lib/schema";
 import type { Lifestyle } from "@/lib/living";
-import { Breakdown, INFLATION_CAPTION, barLabel, chartParts, valueFor, type CompareCategory } from "./FeeChart";
+import { Breakdown, barLabel, baseYearOf, chartParts, inflationCaption, valueFor, type CompareCategory } from "./FeeChart";
 import InfoTip from "./InfoTip";
 import RateInput from "./RateInput";
 import ResultDetail, { FOCUS } from "./ResultDetail";
@@ -494,7 +494,7 @@ function Bars({
           ))}
         </p>
       )}
-      {category === "inflation" && <p className="text-xs text-muted">{INFLATION_CAPTION}</p>}
+      {category === "inflation" && <p className="text-xs text-muted">{inflationCaption(baseYearOf(selections))}</p>}
     </div>
   );
 }

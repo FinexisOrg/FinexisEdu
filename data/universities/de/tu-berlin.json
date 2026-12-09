@@ -387,36 +387,40 @@
       "field": "engineering",
       "name": "Global Production Engineering M.Sc.",
       "durationYears": 2,
-      "feeYear": 2026,
+      "feeYear": 2027,
       "fees": {
         "international": {
-          "annualTuition": 7750,
+          "annualTuition": 8000,
           "annualCompulsoryFees": 758.12,
           "oneOffFees": 0
         }
       },
-      "sourceUrl": "https://www.gpe.tu-berlin.de/study-program-general-information/",
-      "lastVerified": "2026-10-13",
+      "sourceUrl": "https://www.gpe.tu-berlin.de/costs-and-fundings.html",
+      "lastVerified": "2026-12-09",
       "sourceType": "official",
       "cohortLocked": false,
-      "feeBasis": "This fee-charging TU Berlin master's publishes one total of EUR 15,500; the calculator spreads it over 2 years (EUR 7,750 a year) and adds the TU semester fee.",
+      "feeBasis": "This fee-charging TU Berlin master's publishes one total of EUR 16,000; the calculator spreads it over 2 years (EUR 8,000 a year) and adds the TU semester fee.",
       "feeChoice": "One total is published for the whole programme, spread evenly over its 2 years, with the semester fee added.",
-      "summary": "Yearly tuition for this two-year fee-charging master's (EUR 15,500 in total), plus the TU Berlin semester fee.",
-      "notes": "GPE programme information page: '15.500EUR for the entire study program (1 installment at 6.200EUR & 3 installments at 3.100EUR)', 4 semesters, English-taught, October start, plus about EUR 320 per semester semester fee. The page carries no year label; read 2026-10-13 as the current programme fee, treated as the 2026 intake. annualTuition = 15,500 / 2. Compulsory fees use the exact TU semester fee. Compulsory fees = semester fee for winter semester 2026/27, EUR 379.06 per semester x2 = 758.12: administration fee 50 + student body 14.56 + studierendenWERK 85 + Semesterticket (Deutschlandsemesterticket) 226.80 + social fund 2.70 (TU 'Semester fees' page). History: TU 'Semester fees of previous semesters' page: WS 2025/26 EUR 360.49 (x2 = 720.98); WS 2024/25 EUR 299.35 = 63 + 50 + 9.95 + 176.40 (x2 = 598.70). Winter rate x2 follows the convention used for other Berlin universities in this dataset. No history found. Round 7 (2026-10-13, Common Crawl captures of official pages): There is no year label on the page. The Feb and May 2024 captures fall in the Oct 2023-Mar 2024 application window for the October 2024 intake, so this is the October 2024 intake fee: 15,500 / 2 = 7,750. Same figure in the 2023 captures and in the 2026 rows. There is no year label; the year comes from when the page was captured within the application window. October 2025 intake: 15,500 / 2 = 7,750.",
+      "summary": "Yearly tuition for this two-year fee-charging master's (EUR 16,000 in total), plus the TU Berlin semester fee.",
+      "notes": "2026-12-09: the old programme information page (gpe.tu-berlin.de/study-program-general-information/) returns 404; the GPE 'Costs and fundings' page now reads 'Tuition 16.000 EUR for full intake ... (1 installment at 6.400EUR & 3 installments at 3.200EUR)' and 'University Fees Around 370 EUR per semester, including semester ticket', undated. The October 2026 intake had already started at EUR 15,500, so the new total is taken as the October 2027 intake: annualTuition = 16,000 / 2 = 8,000; compulsory fees kept at the WS 2026/27 semester fee (758.12) until TU publishes WS 2027/28. The 2026 row below keeps 15,500 / 2. The history rows carry no source link because both old GPE pages (study-program-general-information, and web.gpe.tu-berlin.de/global-production-engineering/study/study-outlines-requirements/ for 2024-25) now return 404. Earlier note: GPE programme information page: '15.500EUR for the entire study program (1 installment at 6.200EUR & 3 installments at 3.100EUR)', 4 semesters, English-taught, October start, plus about EUR 320 per semester semester fee. The page carries no year label; read 2026-10-13 as the current programme fee, treated as the 2026 intake. annualTuition = 15,500 / 2. Compulsory fees use the exact TU semester fee. Compulsory fees = semester fee for winter semester 2026/27, EUR 379.06 per semester x2 = 758.12: administration fee 50 + student body 14.56 + studierendenWERK 85 + Semesterticket (Deutschlandsemesterticket) 226.80 + social fund 2.70 (TU 'Semester fees' page). History: TU 'Semester fees of previous semesters' page: WS 2025/26 EUR 360.49 (x2 = 720.98); WS 2024/25 EUR 299.35 = 63 + 50 + 9.95 + 176.40 (x2 = 598.70). Winter rate x2 follows the convention used for other Berlin universities in this dataset. No history found. Round 7 (2026-10-13, Common Crawl captures of official pages): There is no year label on the page. The Feb and May 2024 captures fall in the Oct 2023-Mar 2024 application window for the October 2024 intake, so this is the October 2024 intake fee: 15,500 / 2 = 7,750. Same figure in the 2023 captures and in the 2026 rows. There is no year label; the year comes from when the page was captured within the application window. October 2025 intake: 15,500 / 2 = 7,750.",
       "feeHistory": [
+        {
+          "feeYear": 2026,
+          "tier": "international",
+          "annualTuition": 7750,
+          "annualCompulsoryFees": 758.12
+        },
         {
           "feeYear": 2025,
           "tier": "international",
           "annualTuition": 7750,
-          "annualCompulsoryFees": 720.98,
-          "sourceUrl": "https://web.gpe.tu-berlin.de/global-production-engineering/study/study-outlines-requirements/"
+          "annualCompulsoryFees": 720.98
         },
         {
           "feeYear": 2024,
           "tier": "international",
           "annualTuition": 7750,
-          "annualCompulsoryFees": 598.7,
-          "sourceUrl": "https://web.gpe.tu-berlin.de/global-production-engineering/study/study-outlines-requirements/"
+          "annualCompulsoryFees": 598.7
         }
       ]
     },
