@@ -11,7 +11,8 @@
     "reason": "Graduates earn the most of the broad course groups in the national graduate survey.",
     "figure": "S$5,500 median monthly pay for 2025 graduates",
     "sourceLabel": "MOE",
-    "sourceUrl": "https://www.moe.gov.sg/media/files/post-secondary/ges-2025/Joint%20Web%20Publication%20GES%202025.pdf"
+    "sourceUrl": "https://www.moe.gov.sg/media/files/post-secondary/ges-2025/Joint%20Web%20Publication%20GES%202025.pdf",
+    "includes": "TEST"
   },
   {
     "field": "business",
